@@ -1,5 +1,4 @@
 
-
 - 導入が非常に楽。
 - 管理者を増やすのが楽。オーナーと音信不通になってもコミュニティを継続できる。（と思う）
   - 誰でも編集できるwikiにしたい場合 Settings > Restrict editing to collaborators only  のチェックを外す
@@ -8,6 +7,20 @@
   - 下記を参考に　MultiReplace を使って置換すると楽そう
     - [PukiWiki の文書を Markdown に変換するワンライナー](https://qiita.com/yuki-takei/items/152e20f4421333ae8fd9)
     - [PukiWiki のページファイル名の変換と、Pukiwiki 記法から Markdown 記法へ変換する雑なスクリプト ](https://gist.github.com/yukung/740495067cd117461715a41d9c30455d)
+
+
+- [正規表現チェッカー](https://weblabo.oscasierra.net/tools/regex/)を見ながら[MultiReplace](https://www.vector.co.jp/soft/win95/util/se419681.html)用の記述を作った
+
+```\[#[0-9a-z]+]/
+\*\*\*/###
+\*\*/##
+\*/#
+\#title\(.+\)/
+-- +/--
+^---/    - 
+^--/  - 
+\|~/|
+```
 
 - 情報がやや少ない
   - とはいえPukiwikiの情報もほぼほぼ古い情報に頼っているだけで、新しい記事は無いのだけど
