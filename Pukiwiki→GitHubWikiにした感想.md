@@ -6,8 +6,8 @@
 
 - 当然だけど記法が異なる。でもPukiwiki記法もいい加減古いのでこの際Markdownに慣れるいい機会だと思う
   - 下記を参考に　MultiReplace を使って置換すると楽そう
-     - [PukiWiki の文書を Markdown に変換するワンライナー](https://qiita.com/yuki-takei/items/152e20f4421333ae8fd9)
-     - [PukiWiki のページファイル名の変換と、Pukiwiki 記法から Markdown 記法へ変換する雑なスクリプト ](https://gist.github.com/yukung/740495067cd117461715a41d9c30455d)
+    - [PukiWiki の文書を Markdown に変換するワンライナー](https://qiita.com/yuki-takei/items/152e20f4421333ae8fd9)
+    - [PukiWiki のページファイル名の変換と、Pukiwiki 記法から Markdown 記法へ変換する雑なスクリプト ](https://gist.github.com/yukung/740495067cd117461715a41d9c30455d)
 
 - 情報がやや少ない
   - とはいえPukiwikiの情報もほぼほぼ古い情報に頼っているだけで、新しい記事は無いのだけど
