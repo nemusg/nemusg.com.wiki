@@ -10,6 +10,7 @@
 
 
 - [正規表現チェッカー](https://weblabo.oscasierra.net/tools/regex/)を見ながら[MultiReplace](https://www.vector.co.jp/soft/win95/util/se419681.html)用の記述を作った
+  - テーブルはどうしても手で直す必要がありそう
 
 ```\[#[0-9a-z]+]/
 \*\*\*/###
