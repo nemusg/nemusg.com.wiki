@@ -1,13 +1,26 @@
 
+## よいこと
+
 - 導入が非常に楽。
 - 管理者を増やすのが楽。オーナーと音信不通になってもコミュニティを継続できる。（と思う）
   - 誰でも編集できるwikiにしたい場合 Settings > Restrict editing to collaborators only  のチェックを外す
+
+## 微妙なところ
 
 - 当然だけど記法が異なる。でもPukiwiki記法もいい加減古いのでこの際Markdownに慣れるいい機会だと思う
   - 下記を参考に　MultiReplace を使って置換すると楽そう
     - [PukiWiki の文書を Markdown に変換するワンライナー](https://qiita.com/yuki-takei/items/152e20f4421333ae8fd9)
     - [PukiWiki のページファイル名の変換と、Pukiwiki 記法から Markdown 記法へ変換する雑なスクリプト ](https://gist.github.com/yukung/740495067cd117461715a41d9c30455d)
 
+- 情報がやや少ない
+  - とはいえPukiwikiの情報もほぼほぼ古い情報に頼っているだけで、新しい記事は無いのだけど
+  - [マニュアルはある](https://docs.github.com/ja/communities/documenting-your-project-with-wikis)
+- GoogleAnalyticsとかAdsenseとかは当然貼れない。footerとかsidebarにアフィリエイトリンクとかは貼れそうだけど、その辺の自由度を求めるならGitHub Pagesのがよいかも。（もはやWikiではない）
+
+- 画像の添付は少し敷居が高い
+  - ブラウザからでなくクローンしてコミット＆プッシュが必要 [参考 : GitHubのWikiに画像を貼付ける際にちょっと迷ったのでメモ。](https://qiita.com/jollyjoester/items/55a863d6b53f8ffd2d48)
+
+## ほか
 
 - [正規表現チェッカー](https://weblabo.oscasierra.net/tools/regex/)を見ながら[MultiReplace](https://www.vector.co.jp/soft/win95/util/se419681.html)用の記述を作った
   - テーブルはどうしても手で直す必要がありそう
@@ -23,7 +36,3 @@
 \|~/|
 ```
 
-- 情報がやや少ない
-  - とはいえPukiwikiの情報もほぼほぼ古い情報に頼っているだけで、新しい記事は無いのだけど
-  - [マニュアルはある](https://docs.github.com/ja/communities/documenting-your-project-with-wikis)
-- GoogleAnalyticsとかAdsenseとかは当然貼れない。footerとかsidebarにアフィリエイトリンクとかは貼れそうだけど、その辺の自由度を求めるならGitHub Pagesのがよいかも。（もはやWikiではない）
