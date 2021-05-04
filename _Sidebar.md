@@ -6,7 +6,7 @@
 
 ### ゲーム
 
-- [[AoC AthBlood]]
+- [[Age of Empires 2]]
 - [[古いRTA用メモ]]
 - [[所さんのまもるもせめるも]]
 
