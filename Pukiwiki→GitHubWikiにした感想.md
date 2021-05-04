@@ -5,6 +5,10 @@
 - 管理者を増やすのが楽。オーナーと音信不通になってもコミュニティを継続できる。（と思う）
   - 誰でも編集できるwikiにしたい場合 Settings > Restrict editing to collaborators only  のチェックを外す
 
+- 検索すれば大抵のことは解決する
+  - [マニュアルはある](https://docs.github.com/ja/communities/documenting-your-project-with-wikis)
+  - [GitHub Wiki のページ内リンクについて ](https://gist.github.com/ymt117/cfe391c57c77d537887f8d5f971d5dbc)
+
 ## 微妙なところ
 
 - 当然だけど記法が異なる。でもPukiwiki記法もいい加減古いのでこの際Markdownに慣れるいい機会だと思う
@@ -12,13 +16,10 @@
     - [PukiWiki の文書を Markdown に変換するワンライナー](https://qiita.com/yuki-takei/items/152e20f4421333ae8fd9)
     - [PukiWiki のページファイル名の変換と、Pukiwiki 記法から Markdown 記法へ変換する雑なスクリプト ](https://gist.github.com/yukung/740495067cd117461715a41d9c30455d)
 
-- 情報がやや少ない
-  - とはいえPukiwikiの情報もほぼほぼ古い情報に頼っているだけで、新しい記事は無いのだけど
-  - [マニュアルはある](https://docs.github.com/ja/communities/documenting-your-project-with-wikis)
-- GoogleAnalyticsとかAdsenseとかは当然貼れない。footerとかsidebarにアフィリエイトリンクとかは貼れそうだけど、その辺の自由度を求めるならGitHub Pagesのがよいかも。（もはやWikiではない）
-
 - 画像の添付は少し敷居が高い
   - ブラウザからでなくクローンしてコミット＆プッシュが必要 [参考 : GitHubのWikiに画像を貼付ける際にちょっと迷ったのでメモ。](https://qiita.com/jollyjoester/items/55a863d6b53f8ffd2d48)
+
+- GoogleAnalyticsとかAdsenseとかは当然貼れない。footerとかsidebarにアフィリエイトリンクとかは貼れそうだけど、その辺の自由度を求めるならGitHub Pagesのがよいかも。（もはやWikiではない）
 
 ## ほか
 
