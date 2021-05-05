@@ -4,6 +4,8 @@
 
 ### 設定
 
+- [[hosts設定]]
+
 ### ゲーム
 
 - [[Age of Empires 2]]
