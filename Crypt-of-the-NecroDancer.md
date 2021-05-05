@@ -8,8 +8,8 @@
   - ビギナーが書くネクロダンサーの攻略 初心者編
 - https://ch.nicovideo.jp/frozensnowflake/blomaga/ar973487
   - ビギナーが書くネクロダンサーの攻略 中級者編
-  - https://www.nicovideo.jp/watch/sm28251045
-- （ニコ動）[初心者向け]Crypt of the NecroDancer地下探索講座
+- https://www.nicovideo.jp/watch/sm28251045
+  - （ニコ動）[初心者向け]Crypt of the NecroDancer地下探索講座
 
 ### アリア向け
 
