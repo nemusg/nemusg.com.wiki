@@ -6,16 +6,21 @@
 
 自由に使ってください
 
-- [segapad_mini]
+### segapad_mini
+
   - サターンパッド専用の小ささを求めたスキン
   - sample : ![](https://github.com/nemusg/nemusg.com/wiki/images/padlight/segapad_mini.png)
   - download : [segapad_mini.zip](https://github.com/nemusg/nemusg.com/wiki/images/padlight/segapad_mini.zip)
-- [segapad_mini2]
+
+### segapad_mini2
+
   - segapad_miniが小さすぎたので少し拡大したもの。
   - segapad_mini2_psは一応PS2コントローラーに対応したものだった気がします。
   - sample : ![](https://github.com/nemusg/nemusg.com/wiki/images/padlight/segapad_mini2.png)
   - download : [segapad_mini2.zip](https://github.com/nemusg/nemusg.com/wiki/images/padlight/segapad_mini2.zip)
-- [lemon1_ps]
+
+### lemon1_ps
+
   - 忘れ物さんがレモンちゃんと呼ばれてた頃に作ったスキン。（2007年末ごろ）
   - sample : ![](https://github.com/nemusg/nemusg.com/wiki/images/padlight/lemon1_ps.png)
   - download : [lemon1_ps.zip](https://github.com/nemusg/nemusg.com/wiki/images/padlight/lemon1_ps.zip)
