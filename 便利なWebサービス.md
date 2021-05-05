@@ -12,6 +12,7 @@
   - [difff](https://difff.jp/)
   - [Diffchecker](https://www.diffchecker.com/diff)
 - 正規表現チェッカー
+  - [正規表現チェッカー | WEB ARCH LABO](https://weblabo.oscasierra.net/tools/regex/)
   - [ブラウザから手軽にチェックできる正規表現テストツールまとめ](https://nelog.jp/regular-expression-online-tools)
 
 ## 監視
