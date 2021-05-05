@@ -56,11 +56,13 @@ sudo kill -HUP `cat /var/run/lookupd.pid`
 
 用途は限られてくるが、ドメイン単位でのアクセスを制限するのにも使える。
 
-- 127.0.0.1 www.youtube.com
-- 127.0.0.1 twitter.com
-- 127.0.0.1 ja-jp.facebook.com
-- 127.0.0.1 mixi.jp
-- 127.0.0.1 www.nicovideo.jp
+```
+127.0.0.1 www.youtube.com
+127.0.0.1 twitter.com
+127.0.0.1 ja-jp.facebook.com
+127.0.0.1 mixi.jp
+127.0.0.1 www.nicovideo.jp
+```
 
 ### Windowsのhostsを元に戻す
 
