@@ -17,10 +17,12 @@
     - [PukiWiki のページファイル名の変換と、Pukiwiki 記法から Markdown 記法へ変換する雑なスクリプト ](https://gist.github.com/yukung/740495067cd117461715a41d9c30455d)
 
 - 画像の添付は少し敷居が高い
-  - ブラウザからでなくクローンしてコミット＆プッシュが必要 [参考 : GitHubのWikiに画像を貼付ける際にちょっと迷ったのでメモ。](https://qiita.com/jollyjoester/items/55a863d6b53f8ffd2d48)
+  - ブラウザからでなくクローンしてコミット＆プッシュが必要
+    - [参考 : GitHubのWikiに画像を貼付ける際にちょっと迷ったのでメモ。](https://qiita.com/jollyjoester/items/55a863d6b53f8ffd2d48)
 
 - GoogleAnalyticsとかAdsenseとかは当然貼れない。footerとかsidebarにアフィリエイトリンクとかは貼れそうだけど、その辺の自由度を求めるならGitHub Pagesのがよいかも。（もはやWikiではない）
-  - アクセス数は Insights > Traffic で確認可能 [参考 : Add Google Analytics to Github wiki pages - Stack Overflow](https://stackoverflow.com/questions/4376560/add-google-analytics-to-github-wiki-pages)
+  - アクセス数は Insights > Traffic で確認可能
+    - [参考 : Add Google Analytics to Github wiki pages - Stack Overflow](https://stackoverflow.com/questions/4376560/add-google-analytics-to-github-wiki-pages)
 
 ## ほか
 
