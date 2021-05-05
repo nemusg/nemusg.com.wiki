@@ -12,7 +12,6 @@
 - [[Apex Legends]]
 - [[Crypt of the NecroDancer]]
 - [[Megamari]]
-- [[MegaMari]]
 - [[Splatoon2]]
 - [[古いRTA用メモ]]
 - [[所さんのまもるもせめるも]]
