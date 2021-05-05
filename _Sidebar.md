@@ -9,6 +9,7 @@
 ### ゲーム
 
 - [[Age of Empires 2]]
+- [[Crypt of the NecroDancer]]
 - [[Splatoon2]]
 - [[古いRTA用メモ]]
 - [[所さんのまもるもせめるも]]
