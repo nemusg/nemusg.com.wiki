@@ -9,7 +9,7 @@
 ### ゲーム
 
 - [[Age of Empires 2]]
-- [[ApexLegends]]
+- [[Apex Legends]]
 - [[Crypt of the NecroDancer]]
 - [[Splatoon2]]
 - [[古いRTA用メモ]]
