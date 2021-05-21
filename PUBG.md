@@ -132,8 +132,6 @@
 
 ### クラッシュ対策（2018年5月）
 
-https://twitter.com/nemusg/status/997130423791566849
-
 - [PUBGがクラッシュする時の対処法、GTX 1070](https://tech.damonge.com/?p=933) ゲーム中のクラッシュはグラボをGTX1060にしてから増えたのでこれが有力
 - [メモリーエラーのクラッシュを解決する](http://ggjpn.com/archives/2181) どれもそんなに効果なさそうだが、試してもいいかも
 - [クラッシュデータを削除してSSD/HDDの容量を空けよう](https://pubg.jp/archives/20807) 余談
