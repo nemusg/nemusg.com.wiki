@@ -22,6 +22,7 @@
 - [[MegamanX]]
 - [[MegamanHack]]
 - [[Megamari]]
+- [[PUBG]]
 - [[Splatoon2]]
 - [[メルプールランドStories]]
 - [[古いRTA用メモ]]
