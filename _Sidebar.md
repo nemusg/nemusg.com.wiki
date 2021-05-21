@@ -17,6 +17,7 @@
 - [[Age of Empires 2]]
 - [[Apex Legends]]
 - [[Crypt of the NecroDancer]]
+- [[Megaman]]
 - [[Megamari]]
 - [[Splatoon2]]
 - [[古いRTA用メモ]]
