@@ -15,6 +15,10 @@
 ## マルチプレイするには
 
 - Realms 無料期間あり。非常に楽
+- [Aternos](https://aternos.org/:ja/)という無料サーバーもあるが、非常に重くブロックがうまく壊せない事が多い
+- 公開サーバーへの参加
+  - [Hypixel](https://w.atwiki.jp/hypixeljp/)
+- Hamachiを使ったマルチプレイは、VPNによって参加者が全員に自身のネットワークに参加することになるのでリスクがありそう
 
 
 ## 日本語入力がオンになって動けなくなる問題
@@ -49,7 +53,53 @@ Minecraft Alpha v1.2.1_01 (2010/11/7)
 - バケツ（鉄3つ）
 
 
+
+
+## マイクラサーバー構築（Windows10）
+
+- Javaのインストール
+  - [Wiki](https://minecraft-ja.gamepedia.com/%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB/%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97#Java)を見る限りだと、OpenJDKのほうが良さそう。
+  - [OpenJDK](http://jdk.java.net/) JDK 15 > Windows / x64
+    - 解凍して下記に置く 
+ `C:\java\jdk-15.0.2`
+- 環境変数を設定する
+  - 検索窓「環境変数」と入力しコントロールパネルを開く > 環境変数
+    - 「ユーザー環境変数」のPathを編集 > 新規 > `%JAVA_HOME%\bin`
+    - 「システム環境変数」の新規 > 変数名 JAVA_HOME , 変数値 `C:\java\jdk-15.0.2`
+  - ここまでが成功していればコマンドプロンプトで `java -version` と入力してバージョンが表示される
+
+- [server.jar](https://www.minecraft.net/ja-jp/download/server)のダウンロード、下記に保存
+ `C:\minecraft_server\vanilla1.16.5\server.jar`
+  - `servar.dat` を作成し、同階層に置く
+ ```
+ @echo off
+ java -Xmx1024M -Xms1024M -jar server.jar nogui
+ pause
+ ```
+  - `server.dat` を起動するとエラーになるが、いくつかのファイルが生成される
+    - `eula.txt` を開いて `false`を`true`にする
+
+```
+[21:36:59] [Server thread/INFO]: Time elapsed: 55540 ms
+[21:36:59] [Server thread/INFO]: Done (74.272s)! For help, type "help"
+[21:37:02] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2056ms or 41 ticks behind
+help
+```
+
+が出るのはメモリが少ないからだと思う多分。
+
+- サーバーを止めるときは `stop` [minecraft_server停止方法](https://minecraft.server-memo.net/minecraft-stop/)
+- 再開するときは `server.dat`を起動する
+
+
+
+
+
+
+
 ## 参考
 
 - [【マイクラ】スポーンチャンクの特性と活用法を知ろう！](https://kazzblog.com/2017/04/22/post-1374/)
 - [システムMOD - Minecraft Japan Wiki【1/2更新】 - atwiki（アットウィキ）](https://w.atwiki.jp/minecraft/pages/934.html)
+- [【2020年最新】ハマチも使わない！新時代のマルチサーバー立て方（MOD鯖対応） - YouTube](https://www.youtube.com/watch?v=sVprPkBIVDw)
+
