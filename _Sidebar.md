@@ -24,6 +24,7 @@
 - [[Megamari]]
 - [[PUBG]]
 - [[Splatoon2]]
+- [[The Tower of Druaga]]
 - [[メルプールランドStories]]
 - [[古いRTA用メモ]]
 - [[所さんのまもるもせめるも]]
