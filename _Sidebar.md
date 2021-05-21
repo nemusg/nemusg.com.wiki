@@ -22,10 +22,13 @@
 - [[MegamanX]]
 - [[MegamanHack]]
 - [[Megamari]]
+- [[PUBG]]
 - [[Splatoon2]]
+- [[The Tower of Druaga]]
 - [[メルプールランドStories]]
-- [[古いRTA用メモ]]
 - [[所さんのまもるもせめるも]]
+- [[不思議のダンジョン]]
+- [[古いRTA用メモ]]
 - [[ゲーム配信ガイドライン]]
 
 ### その他
