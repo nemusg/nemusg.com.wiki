@@ -18,6 +18,7 @@
 - [[Apex Legends]]
 - [[Crypt of the NecroDancer]]
 - [[Megaman]]
+- [[MegamanX]]
 - [[MegamanHack]]
 - [[Megamari]]
 - [[Splatoon2]]
