@@ -2,6 +2,7 @@
 
 - [[便利なWebサービス]]
 - [[Pukiwiki]]
+- [[Photoshop]]
 
 ### 設定
 
