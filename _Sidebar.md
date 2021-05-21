@@ -3,7 +3,7 @@
 - [[便利なWebサービス]]
 - [[Pukiwiki]]
 - [[Photoshop]]
-- [[web素材]]
+- [[Web素材]]
 
 ### 設定
 
