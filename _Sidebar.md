@@ -10,10 +10,12 @@
 ### 設定
 
 - [[Chromecast設定]]
-- [[hosts設定]]
 - [[DNS設定]]
-- [[UserAgent設定]]
+- [[hosts設定]]
+- [[iPhone設定]]
 - [[Mac PaperCutMFの削除]]
+- [[UserAgent設定]]
+
 
 ### ゲーム
 
