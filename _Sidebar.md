@@ -9,6 +9,7 @@
 
 ### 設定
 
+- [[Chromecast設定]]
 - [[hosts設定]]
 - [[DNS設定]]
 - [[UserAgent設定]]
