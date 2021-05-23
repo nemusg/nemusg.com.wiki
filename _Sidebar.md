@@ -12,6 +12,7 @@
 - [[hosts設定]]
 - [[DNS設定]]
 - [[UserAgent設定]]
+- [[Mac PaperCutMFの削除]]
 
 ### ゲーム
 
