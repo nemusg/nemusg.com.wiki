@@ -196,3 +196,78 @@ wp_footer()はwp-includes/general-template.phpを編集すればいい。
 - [【wordpress】画像ページを自動生成させないようにする](https://qiita.com/m_t_of/items/e0933ee257d8623b18a8)
 - [attachment・メディアページを無効・削除 リンクも削除する方法 【WordPress】 | 9ineBB](https://9-bb.com/attachment%E3%83%BB%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E7%84%A1%E5%8A%B9%E3%83%BB%E5%89%8A%E9%99%A4-%E3%83%AA%E3%83%B3%E3%82%AF%E3%82%82%E5%89%8A%E9%99%A4%E3%81%99/)
 ​
+
+## カスタマイズ
+
+### テーマの編集をする
+
+- 編集したいphpファイルのパーミッションを666にする
+- [ファイルパーミッションの変更](http://wpdocs.sourceforge.jp/Changing_File_Permissions)
+
+### 記事を書いたらツイートする
+
+- Simple Tweet
+  - シンプル＆国産。[Simple Tweet OAuth 設定](http://wppluginsj.sourceforge.jp/simple-tweet/simple-tweet-oauth/)
+
+### Twitterタイムラインを表示させる
+
+- [WordPressとTwitterを連携するプラグイン8選](http://wordpress.e-joho.jp/archives/311)
+- [好きなスタイルでツイートを表示できるWordPressプラグイン「Twitter Widget Pro」を試してみた。](http://fujitaiju.com/blog/wordpress/%E5%A4%AA%E5%A5%BD%E3%81%8D%E3%81%AA%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB%E3%81%A7%E3%83%84%E3%82%A4%E3%83%BC%E3%83%88%E3%82%92%E8%A1%A8%E7%A4%BA%E3%81%A7%E3%81%8D%E3%82%8Bwordpress%E3%83%97%E3%83%A9/)
+  - [【WordPress】 Twitter Widget ProでAuthorize New Accountの話](http://www.time-tunnel.jp/02/articles/news/20130330twitter-widget-pro)
+    - しかし `You need to authorize your Twitter accounts.` でアカウント追加しようとしてもトークンが無効といわれて進まない・・・。
+
+### Amazonアソシエイトを表示する
+
+- [AmazonJS](http://blog.makotokw.com/portfolio/wordpress/amazonjs/)
+  - [WordPressプラグインでAmazonアフィリエイトを簡単に設置する](http://blog.g-fellows.com/web/wordpress/1278/)
+
+### GoogleAdsenseを表示する
+
+- [AdSense Managerを使い任意の位置に広告を挿入させる方法](http://whitehatseo.jp/adsense-manager%E3%81%A7%E5%A5%BD%E3%81%8D%E3%81%AA%E4%BD%8D%E7%BD%AE%E3%81%AB%E3%82%A2%E3%83%89%E3%82%BB%E3%83%B3%E3%82%B9%E3%82%92%E6%8C%BF%E5%85%A5%E3%81%95%E3%81%9B%E3%82%8B%E6%96%B9%E6%B3%95/)
+- [WordPressに『AdSense Manager』を導入する方法](http://www.ideaxidea.com/archives/2009/11/how_to_introduce_adsense_manager_to_wordpress.html)
+
+### セキュリティ関連
+
+- [WordPressへの不正アクセスログを記録して見せてくれるプラグインCrazyBone](http://www.msng.info/archives/2013/05/wordpress-crazy-bone.php)
+- [WordPressのセキュリティ対策に2要素認証を使う](http://blog.candycane.jp/archives/1963)
+
+
+### 固定ページをブログのトップにする
+
+- 設定 > 表示設定 > フロントページの表示 で 固定ページを選択する
+
+### 固定ページで全てのHTMLを入稿したい
+
+page.php
+
+```
+<?php if(have_posts(`: the_post(); ?>
+<?php remove_filter ('the_content', 'wpautop'); ?>
+<?php the_content(); ?>
+<?php endif; ?>
+```
+
+そもそもCMSの意味が半減してしまうのでなるべくbodyの中だけを入稿できるようにしたほうがいい。
+更に、入稿する場合は特権管理者になっている必要がある。
+
+参考：[WordPressの怪 - 投稿画面から一部のタグや属性が消えてしまう現象 - | MONSTER DIVE](https://www.monster-dive.com/blog/web_system/20170728_000323.php)
+
+### PDFなどのメディアのアップ先を変更する
+​
+デフォルトだと下記のようになる。
+
+```
+http://◯◯.com/wp-content/uploads/2015/09/××.png
+```
+
+最初は変えたかったが、コンテンツとしての画像アップロードをする分にはデフォルトでも大きな問題はないと思えてきた。
+テーマで使うような画像（ヘッダーで使うロゴなど）をアップロードしたい場合は、テーマとしてアップロードするか別の環境にアップするのが分かりやすい。
+
+- [WordPressのメディア（画像）URLから年月を消す方法 | affilabo.com](https://affilabo.com/wordpress/13757/)
+- [WordPress 画像の保存先を変更する | ULノマド](http://ulnomad.com/2015/09/wordpress%E7%94%BB%E5%83%8F%E3%81%AE%E4%BF%9D%E5%AD%98%E5%85%88%E3%82%92%E5%A4%89%E6%9B%B4%E3%81%99%E3%82%8B/)
+
+​設定＞メディアの「アップロードしたファイルを年月ベースのフォルダに整理」
+のチェックがマルチサイトになると無くなるような...
+
+ちなみに、`upload_path,upload_url_path` を変更すると、それ以降のアップ場所が変更されるため途中から変更する場合は注意。
+​
