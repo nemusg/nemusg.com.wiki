@@ -23,7 +23,7 @@
 - 候補1 [iiyama G-MASTER GB2760QSU](https://www.iiyama.co.jp/products/lcd/27/GB2760QSU/spec.html)
   - [1msにならないという口コミあり](http://bbs.kakaku.com/bbs/K0001111568/#22301505)
 - 候補2 [Dell Sシリーズ S2719DGF](https://www.dell.com/ja-jp/shop/accessories/apd/210-aqod/dell-s2719dgf-monitor)　
-  - スピーカーがないというぐらい。（基本いらなそう）
+  - 欠点はTN液晶・スピーカーがない
 
 ## 参考
 
