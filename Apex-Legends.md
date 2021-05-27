@@ -40,7 +40,7 @@
 ## 起動オプション
 
 ```
--fullscreen -preload -noff +gfx_nvnUseLowLatency 1 -dev -numworkerthreads 4
+-fullscreen -preload -noff +gfx_nvnUseLowLatency 1 -dev
 ```
 
 - -novid 起動時のムービーなし（効果なし）
