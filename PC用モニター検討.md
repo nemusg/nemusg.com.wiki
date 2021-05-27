@@ -12,7 +12,7 @@
 - [S2421HSX](https://kakaku.com/item/K0001282293/spec/) 値段重視。Type-Cなし
 
 
-## ゲーミングモニタ（2019/2/3購入）
+## ゲーミングモニタ（2019年2月3日購入）
 
 旧モニタ（現在子ども用） [iiyama ProLite X2382HS](https://www.iiyama.co.jp/products/lcd/23/X2382HS/spec.html)<br>
 比較用、職場で使っていたモニタ [PD2700Q](http://www.benq.co.jp/product/monitor/pd2700q/)<br>
