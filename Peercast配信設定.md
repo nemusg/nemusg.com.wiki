@@ -4,7 +4,7 @@
 ## 必要なもの
 
 - [PeerCastStation](http://www.pecastation.org/)
-  - ポート開放が難しい場合は[PeercastGateway](https://pcgw.pgw.jp/) を使う。
+  - ポート開放が難しい場合は [PeercastGateway](https://pcgw.pgw.jp/) を使う。
   - その場合は RTMPサーバーが `rtmp://pcgw.pgw.jp/live` RTMPキーが `00000など` になる
   - [PeercastGatewayのヘルプ](https://pcgw.pgw.jp/doc) にOBS設定案内もあります
 - [PeCaRecorder](http://pecatv.s25.xrea.com/) 視聴に必要
