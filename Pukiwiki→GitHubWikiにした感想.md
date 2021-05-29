@@ -4,7 +4,6 @@
 - 導入が非常に楽。初期費用も維持費も無料。
 - 管理者を増やすのが楽。オーナーと音信不通になってもコミュニティを継続できる。（と思う）
   - 誰でも編集できるwikiにしたい場合 Settings > Restrict editing to collaborators only  のチェックを外す
-
 - 検索すれば大抵のことは解決する
   - [マニュアルはある](https://docs.github.com/ja/communities/documenting-your-project-with-wikis)
   - [GitHub Wiki のページ内リンクについて ](https://gist.github.com/ymt117/cfe391c57c77d537887f8d5f971d5dbc)
@@ -15,11 +14,9 @@
   - 下記を参考に　MultiReplace を使って置換すると楽そう
     - [PukiWiki の文書を Markdown に変換するワンライナー](https://qiita.com/yuki-takei/items/152e20f4421333ae8fd9)
     - [PukiWiki のページファイル名の変換と、Pukiwiki 記法から Markdown 記法へ変換する雑なスクリプト ](https://gist.github.com/yukung/740495067cd117461715a41d9c30455d)
-
 - 画像の添付は少し敷居が高い
   - ブラウザからでなくクローンしてコミット＆プッシュが必要
     - [参考 : GitHubのWikiに画像を貼付ける際にちょっと迷ったのでメモ。](https://qiita.com/jollyjoester/items/55a863d6b53f8ffd2d48)
-
 - GoogleAnalyticsとかAdsenseとかは当然貼れないので収益化はできなくなる。footerとかsidebarにアフィリエイトリンクとかは貼れそうだけど、その辺の自由度を求めるならGitHub PagesのがよいかもしれないがもはやWikiではない。
   - アクセス数は Insights > Traffic で確認可能
     - [参考 : Add Google Analytics to Github wiki pages - Stack Overflow](https://stackoverflow.com/questions/4376560/add-google-analytics-to-github-wiki-pages)
