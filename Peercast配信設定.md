@@ -12,8 +12,10 @@
 
 ## OBS設定
 
-配信タブやプラグインを利用するときは `(RMTPサーバー)サーバー : rtmp://localhost/live` `(SMTPキー)ストリームキー : livestream` にそれぞれ入力。<br>
-プラグインを使わず録画タブを使う場合は、種別：`カスタム出力(FFmpeg)` `URLに出力` で `rtmp://localhost/live/livestream` のようにサーバーとストリームキーをまとめて入力する
+- 配信タブやプラグインを利用するときは下記のように入力
+  - (RTMPサーバー) サーバー : `rtmp://localhost/live`
+  - (RTMPキー) ストリームキー : `livestream`
+- プラグインを使わず録画タブを使う場合は、種別：`カスタム出力(FFmpeg)` `URLに出力` で `rtmp://localhost/live/livestream` のようにサーバーとストリームキーをまとめて入力する
 
 同時配信 > 編集（プラグイン利用）<br>
 ![](https://github.com/nemusg/nemusg.com/wiki/images/peercast/plugin.png)
