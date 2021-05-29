@@ -16,7 +16,8 @@
 - [[iPhone設定]]
 - [[Mac PaperCutMFの削除]]
 - [[UserAgent設定]]
-
+- [[Twitch配信設定]]
+- [[Peercast配信設定]]
 
 ### ゲーム
 
