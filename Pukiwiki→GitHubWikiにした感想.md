@@ -20,7 +20,7 @@
   - ブラウザからでなくクローンしてコミット＆プッシュが必要
     - [参考 : GitHubのWikiに画像を貼付ける際にちょっと迷ったのでメモ。](https://qiita.com/jollyjoester/items/55a863d6b53f8ffd2d48)
 
-- GoogleAnalyticsとかAdsenseとかは当然貼れない。footerとかsidebarにアフィリエイトリンクとかは貼れそうだけど、その辺の自由度を求めるならGitHub Pagesのがよいかも。（もはやWikiではない）
+- GoogleAnalyticsとかAdsenseとかは当然貼れないので収益化はできなくなる。footerとかsidebarにアフィリエイトリンクとかは貼れそうだけど、その辺の自由度を求めるならGitHub PagesのがよいかもしれないがもはやWikiではない。
   - アクセス数は Insights > Traffic で確認可能
     - [参考 : Add Google Analytics to Github wiki pages - Stack Overflow](https://stackoverflow.com/questions/4376560/add-google-analytics-to-github-wiki-pages)
 
