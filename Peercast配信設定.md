@@ -13,7 +13,7 @@
 ## OBS設定
 
 配信タブやプラグインを利用するときは `サーバー` `ストリームキー` にそれぞれ入力。<br>
-プラグインを使わず録画タブを使う場合は、種別：`カスタム出力(FFmpeg)` `URLに出力` で `rtmp://localhost/live/00000` のように設定する
+プラグインを使わず録画タブを使う場合は、種別：`カスタム出力(FFmpeg)` `URLに出力` で `rtmp://localhost/live/00000` のようにサーバーとストリームキーをまとめて入力する
 
 同時配信 > 編集（プラグイン利用）<br>
 ![](https://github.com/nemusg/nemusg.com/wiki/images/peercast/plugin.png)
