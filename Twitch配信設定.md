@@ -83,15 +83,15 @@ NVIDIA Broadcastはノイズ軽減効果が大きいが、GPUを使用する仕�
   - コンプレッサー 急に大きい声になったときに音量を制限する
   - 参考 : [ライブ配信向けOBSのサウンド設定（Win/Mac共通） - はん@highemerlyの日記](https://highemerly.hatenadiary.jp/entry/2020/08/17/014420)
 
-#
+# コメント
 
-##を配信画面に表示させる
+## コメントを配信画面に表示させる
 
 - https://streamlabs.com/dashboard にログインする
 - All Widgets > Chat Box で設定を行い、Widget URL を取得する
 - OBS でソース追加 > ブラウザ > URLに Widget URL をペーストする
 
-##を読み上げる
+## コメントを読み上げる
 
 手軽にやりたい場合は [棒読みちゃんなどのインストール無しで簡単にTwitchチャットの読み上げを行う](https://blog.misosi.ru/2019/01/28/twitch-read-out-only-web-browser/) 
 
@@ -99,7 +99,7 @@ NVIDIA Broadcastはノイズ軽減効果が大きいが、GPUを使用する仕�
 
 [【Twitch】棒読みちゃんでコメントを読み上げるための設定方法 - 新・VIPで初心者がゲーム実況するには](https://vip-jikkyo.net/twitch-bouyomichan)
 
-##に翻訳BOTを導入する
+## コメントに翻訳BOTを導入する
 
 - BOT用Twitchアカウントを作り、[https://twitchapps.com/tmi/](https://twitchapps.com/tmi/)に飛んで認証コードを入手する
 - [twitchTransFreeNext](https://github.com/sayonari/twitchTransFreeNext) をダウンロードしてOBS用PCで展開
