@@ -10,8 +10,10 @@
 
 ### 設定
 
+- [[Atom設定]]
 - [[Chromecast設定]]
 - [[DNS設定]]
+- [[Git設定]]
 - [[hosts設定]]
 - [[iPhone設定]]
 - [[Mac PaperCutMFの削除]]
