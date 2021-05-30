@@ -22,6 +22,7 @@
 - [[UserAgent設定]]
 - [[Twitch配信設定]]
 - [[Peercast配信設定]]
+- [[SublimeText設定]]
 
 ### ゲーム
 
