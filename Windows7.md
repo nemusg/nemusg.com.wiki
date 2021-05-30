@@ -8,7 +8,7 @@
 - [Lhaplus](http://www.vector.co.jp/soft/win95/util/se169348.html)
 - [EmEditor Free](http://jp.emeditor.com/modules/download2/rewrite/tc_5.html)
 - Microsoft Office
-- [TortoiseSVN+Language packs](http://tortoisesvn.net/downloads.html) [設定>Setting/SVN)
+- [TortoiseSVN+Language packs](http://tortoisesvn.net/downloads.html) (設定>Setting/SVN)
 - Photoshop
   - アクションパネル＞「アクションの保存」で書き出したatnファイルを、「アクションの読み込み」でインポートする
   - [フォルダ内の画像を一括でリサイズする](http://www.dispatch-base.com/design/photoshop/1katsuResize.html)
