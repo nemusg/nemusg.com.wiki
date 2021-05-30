@@ -1,6 +1,7 @@
 ### Web
 
 - [[便利なWebサービス]]
+- [[便利なソフトウェア]]
 - [[Pukiwiki]]
 - [[Photoshop]]
 - [[Web素材]]
