@@ -1,4 +1,4 @@
-[[Twitch配信設定]]と同時にPeercastでも配信する場合。
+Twitch（[[Twitch配信設定]]）と同時にPeercastでも配信する場合。
 今回はビットレートをTwitchは6000Kbps、Peercastは1660Kbpsで配信する。
 
 ## 必要なもの
