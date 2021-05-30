@@ -13,6 +13,8 @@
 - [[Atom設定]]
 - [[Chromecast設定]]
 - [[DNS設定]]
+- [[EmEditor設定]]
+- [[GHUB設定]]
 - [[Git設定]]
 - [[hosts設定]]
 - [[iPhone設定]]
