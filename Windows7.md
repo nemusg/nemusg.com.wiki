@@ -1,6 +1,6 @@
 ## Windows7
 
-- Firefox [設定>Setting/Firefox)
+- Firefox (設定>Setting/Firefox)
 - AVG Free 2013
 - [akamoni](http://park8.wakwak.com/~akabei/)
 - [Gmail Notifier](http://toolbar.google.com/gmail-helper/notifier_windows.html)
