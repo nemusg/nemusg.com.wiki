@@ -18,6 +18,12 @@
   - [正規表現チェッカー | WEB ARCH LABO](https://weblabo.oscasierra.net/tools/regex/)
   - [ブラウザから手軽にチェックできる正規表現テストツールまとめ](https://nelog.jp/regular-expression-online-tools)
 
+コード比較はMacならXcode付属のFileMarge使う派も根強いはず
+
+- XcodeをApp StoreでインストールするとFileMerge.appが含まれている。
+- Xcodeの「パッケージの内容を表示」> Contents > Applications > FileMerge.app
+- 2ファイル選んで比較する、逆に言うとファイルに保存していないものは比較できない。
+
 ## 監視
 
 - [モニタリングプラス](https://www.monitoring-plus.jp/) 
