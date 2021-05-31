@@ -1,13 +1,3 @@
-
-## 効率的に移行するには
-
-- Pukiwikiのwikiフォルダのファイルをそのまま移行するのが早そう
-- ファイル名 `46726F6E7450616765.txt`（実際のページ名は `FrontPage` ） の変換はツールで対応可能
-  - Web上で変換 [pukiwikiファイル名逆変換ツール - インターネットIT技術Tips](http://it技術.com/%E3%83%84%E3%83%BC%E3%83%AB/pukiwiki%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E5%90%8D%E9%80%86%E5%A4%89%E6%8F%9B%E3%83%84%E3%83%BC%E3%83%AB)
-  - 【おすすめ】ソフトウェアで一括変換 [PukiWikiファイル名変換の詳細情報 : Vector](https://www.vector.co.jp/soft/dl/winnt/net/se399805.html)
-  - 拡張子は `.txt` から `.md` にする必要がある。（例）GitHubWiki のトップページは `Home.md` 
-    - [テキスト型リネームツールの詳細情報 : Vector](https://www.vector.co.jp/soft/winnt/util/se317503.html)
-
 ## よいこと
 
 - 導入が非常に楽。初期費用も維持費も無料。
@@ -33,7 +23,16 @@
   - アクセス数は Insights > Traffic で確認可能
     - [参考 : Add Google Analytics to Github wiki pages - Stack Overflow](https://stackoverflow.com/questions/4376560/add-google-analytics-to-github-wiki-pages)
 
-## ほか
+## 効率的に移行するには
+
+- Pukiwikiのwikiフォルダのファイルをそのまま移行するのが早そう
+- ファイル名 `46726F6E7450616765.txt`（実際のページ名は `FrontPage` ） の変換はツールで対応可能
+  - Web上で変換 [pukiwikiファイル名逆変換ツール - インターネットIT技術Tips](http://it技術.com/%E3%83%84%E3%83%BC%E3%83%AB/pukiwiki%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E5%90%8D%E9%80%86%E5%A4%89%E6%8F%9B%E3%83%84%E3%83%BC%E3%83%AB)
+  - 【おすすめ】ソフトウェアで一括変換 [PukiWikiファイル名変換の詳細情報 : Vector](https://www.vector.co.jp/soft/dl/winnt/net/se399805.html)
+  - 拡張子は `.txt` から `.md` にする必要がある。（例）GitHubWiki のトップページは `Home.md` 
+    - [テキスト型リネームツールの詳細情報 : Vector](https://www.vector.co.jp/soft/winnt/util/se317503.html)
+
+### 正規表現まわり
 
 - [正規表現チェッカー](https://weblabo.oscasierra.net/tools/regex/)を見ながら[MultiReplace](https://www.vector.co.jp/soft/win95/util/se419681.html)用の記述を作った
   - ~~テーブルはどうしても手で直す必要がありそう~~ もうちょっと考える
