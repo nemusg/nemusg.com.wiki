@@ -11,7 +11,7 @@
 ## 微妙なところ
 
 - Pukiwikiで便利だったプラグインが使えない。
-  - [number.inc.php](https://pukiwiki.osdn.jp/?%E8%87%AA%E4%BD%9C%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3/number.inc.php)はテーブル内で自動で連番を付けてくれるもので、PeercastRecordなどではこれがあるとないでは更新の手間が大きく違う。テーブルを使うことを諦めて番号付きリストで代用する手もあるが……。
+  - 例えば[number.inc.php](https://pukiwiki.osdn.jp/?%E8%87%AA%E4%BD%9C%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3/number.inc.php)はテーブル内で自動で連番を付けてくれるもので、PeercastRecordなどではこれがあるとないでは更新の手間が大きく違う。テーブルを使うことを諦めて番号付きリストで代用する手もあるが……。
 - 当然だけど記法が異なる。でもPukiwiki記法もいい加減古いのでこの際Markdownに慣れるいい機会だと思う
   - 下記を参考に　MultiReplace を使って置換すると楽そう
     - [PukiWiki の文書を Markdown に変換するワンライナー](https://qiita.com/yuki-takei/items/152e20f4421333ae8fd9)
