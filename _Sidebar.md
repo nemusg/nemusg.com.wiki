@@ -2,6 +2,7 @@
 
 - [[便利なWebサービス]]
 - [[便利なソフトウェア]]
+- [[.htaccess]]
 - [[HTML]]
 - [[CSS]]
 - [[MovableType]]
@@ -21,11 +22,13 @@
 - [[Git設定]]
 - [[hosts設定]]
 - [[iPhone設定]]
+- [[MacOS設定]]
 - [[Mac PaperCutMFの削除]]
 - [[UserAgent設定]]
 - [[Twitch配信設定]]
 - [[Peercast配信設定]]
 - [[SublimeText設定]]
+- [[Windows10設定]]
 
 ### ゲーム
 
