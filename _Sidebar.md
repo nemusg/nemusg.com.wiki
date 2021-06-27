@@ -5,6 +5,7 @@
 - [[.htaccess]]
 - [[HTML]]
 - [[CSS]]
+- [[CSS:clearfix]]
 - [[MovableType]]
 - [[WordPress]]
 - [[Photoshop]]
