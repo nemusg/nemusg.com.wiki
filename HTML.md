@@ -33,6 +33,35 @@ javascript:var%20w=window.open(`,'_blank','width=800,height=500,scrollbars=yes')
 
 - [リンクにtarget="_blank"を入れていると、スマホでページ移動できない問題の検証結果 | WordPressテーマ「メシオプレス」公式](https://mesiopress.com/target_blank-10648.html)
 
+
+# 動画の埋め込み
+
+もちろんYouTube使うのが楽なんだけど
+
+## HTML5のmovieタグを使う
+
+```
+<video width="400" height="300" preload="none" controls="controls" tabindex="0" poster="img/poster.jpg">
+<source src="movie.m4v"></source>
+<source src="movie.webm"></source>
+</video>
+```
+
+webmとm4v
+oggとmp4 のように2種類は用意しないといけない
+
+```
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE,chrome=IE7">
+```
+
+でなんでかIE7-8にも対応？
+
+## リンク
+
+- [<video>タグで動画を埋め込む HTML5リファレンス](http://www.htmq.com/html5/004.shtml)
+- [HTML5 <video>タグによる動画の再生、現在の再生時間や終了のタイミングの取得方法等](http://zxcvbnmnbvcxz.com/html5-video/)
+
+
 # その他
 
 ## HTMLのbodyにstyle要素を書いて良いのか
