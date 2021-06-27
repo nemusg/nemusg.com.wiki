@@ -9,7 +9,7 @@ javascript:var%20w=window.open(`,'_blank','width=800,height=500,scrollbars=yes')
 ```
 
 再配布自由ということで社内サーバなどに置くと使いやすいかもしれない。
-その場合は「 http://tkr-net.tk/tagcheck/tagcheck2.js 」の部分を変更する。
+その場合は「 http://tkr-net.tk/tagcheck/tagcheck2.js 」の部分を変更する。<br>
 `https://raw.githubusercontent.com/wiki/nemusg/nemusg.com/js/tagcheck/tagcheck2.js`
 
 # target属性
