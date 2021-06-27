@@ -11,7 +11,7 @@ javascript:var%20w=window.open(`,'_blank','width=800,height=500,scrollbars=yes')
 再配布自由ということで社内サーバなどに置くと使いやすいかもしれない。
 その場合は「 http://tkr-net.tk/tagcheck/tagcheck2.js 」の部分を変更する。<br>
 
-
+文字コードとJSのパスを
 `https://raw.githubusercontent.com/wiki/nemusg/nemusg.com/js/tagcheck/tagcheck2.js` に変えたVer
 ```
 javascript:var%20w=window.open(`,'_blank','width=800,height=500,scrollbars=yes');var%20s=document.createElement('script');s.charset='UTF-8';s.id='tagcheck-script';s.src='https://raw.githubusercontent.com/wiki/nemusg/nemusg.com/js/tagcheck/tagcheck2.js?'+Math.random();document.body.appendChild(s);void(0);
