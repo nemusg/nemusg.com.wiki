@@ -108,3 +108,41 @@ CSSでフォントサイズを指定した場合、OSやブラウザごとに表
 ## その他
 
 - [IE6の頻出CSSバグいろいろと、それに対処するハック術 - ITキヲスク](http://smkn.xsrv.jp/blog/2009/10/hack-for-some-ie6-bugs/)
+
+
+# 折り返し（改行）
+
+## 連続する半角英数の対応
+
+### 対処法
+
+昔はIE・Firefox・Chromeで改行の挙動にバラつきがあったため複雑な記述が必要だったが、2018年現在は下記を書けば基本的には解決。
+
+```
+body{
+  word-break:break-all;
+  word-wrap:break-word;
+}
+```
+
+
+### 行頭に「。」が来るのを禁止する（禁則処理）
+
+- [ChromeはCSSで設定しないと禁則処理してくれない](http://webdirector.livedoor.biz/archives/52387537.html)
+
+
+### 参考
+
+- [文字列の折り返しを表現するCSSプロパティ](https://qiita.com/gcyata/items/353658a7bdc1e7395337)
+- [CSS3時代のテキストの折り返し設定](http://www.electric-fruits.com/creator-blog/2015talk-about-word-wrap/)
+- [自動改行(word-break・word-wrap・white-space プロパティ)をコントロールして、テキストがボックスから飛び出さないようにしたい。 乱雑モックアップ](http://blog.sakurachiro.com/2010/06/control-break/)
+
+## preの場合
+
+preタグの場合は例外となるため、下記のように横スクロールなどで対処する。
+
+```
+pre{
+  overflow-x:auto;
+}
+```
