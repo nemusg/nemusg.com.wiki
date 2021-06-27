@@ -1,5 +1,11 @@
 # CSSのTips
 
+## リセット
+
+```
+<link rel="stylesheet" type="text/css" href="http://yui.yahooapis.com/3.8.1/build/cssreset/cssreset-min.css">
+```
+
 
 ## ラジオボタンがdisabledだったら隣の文字の色を変たい
 
