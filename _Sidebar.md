@@ -33,6 +33,8 @@
 - [[iPhone設定]]
 - [[MacOS設定]]
 - [[Mac_Alfred]]
+- [[Mac_入力機器]]
+- [[Mac_その他]]
 - [[Mac PaperCutMFの削除]]
 - [[UserAgent設定]]
 - [[Twitch配信設定]]
