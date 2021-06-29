@@ -64,9 +64,11 @@ httpのリンクになってしまっていなければ、数時間～数日で�
 
 まれにPukiwikiのrefプラグインがhttpにリクエストしてしまうことがあるっぽいので対策？
 
- #ssl
- RewriteEngine on
- RewriteCond %{HTTPS} off
- RewriteRule ^(.#)$ https://%{HTTP_HOST}%{REQUEST_URI} [R,L]
+```
+#ssl
+RewriteEngine on
+RewriteCond %{HTTPS} off
+RewriteRule ^(.#)$ https://%{HTTP_HOST}%{REQUEST_URI} [R,L]
+```
 
 参考：https://pukiwiki.osdn.jp/?WebTrack/101
