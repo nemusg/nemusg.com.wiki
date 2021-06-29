@@ -162,10 +162,12 @@ https://www.apple.com/jp/numbers/
 - VertualBox
   - [VirtualBoxでOS間のクリップボードを共有する方法 - VirtualBoxの使い方](https://pc-karuma.net/virtualbox-clipboard-share/)
 
+```
  ホスト側
  php -S 0.0.0.0:8000
  ゲスト側
  http://10.0.2.2:8000/
+```
 
 - [DiskWave](https://diskwave.barthe.ph/)
 - [QREncorder](https://itunes.apple.com/jp/app/qrencoder/id452695239?mt=12)
@@ -220,15 +222,23 @@ https://www.apple.com/jp/numbers/
 ### Finder
 
 - 隠しフォルダの表示
+```
  [command] + [shift] + [.(ドット)]
+```
 - 拡張子の表示
   - Finder＞環境設定＞詳細「すべてのファイル名拡張子を表示」
 
 - スクリーンショットの保存場所を変更
   - ターミナルで下記を入力
 マイピクチャに変更
- $ defaults write com.apple.screencapture location ~/Pictures/
+```
+$ defaults write com.apple.screencapture location ~/Pictures/
+```
 元に戻す
- $ defaults delete com.apple.screencapture location
+```
+$ defaults delete com.apple.screencapture location
+```
 再起動
- $ killall SystemUIServer
+```
+$ killall SystemUIServer
+```
