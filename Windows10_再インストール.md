@@ -83,17 +83,17 @@ Windows10 では マザーボードなどを変えても OSは起動できるら
 - アンインストール
   - 3D ビューアー , Farm Heros Saga , Groove ミュージック , Microsoft OneDrive , Microsoft Solotaire Collection , Mixed Reality ポータル , Skype , Xbox Live , Xbox 本体コンパニオン
   - [【2019年最新】Windows10 不要アプリの削除で高速化・軽快化 | ノム犬式](https://nomuinu.net/win-app/)
-
 - [Windows 10 タスクバーにクイック起動を表示する](https://www.tipsfound.com/windows10/06007)
   - タスクバーを右クリック > ツールバー > 新規ツールバー > shell:quick launch
   - 「Quick Launch」右クリック > 「ボタン名の表示」「タイトルの表示」のチェックを外す。
-
 - 視覚効果などをオフにする
   - ファイル名を指定して実行 > sysdm.cpl > パフォーマンス「設定」
+```
 ・アイコンの代わりに縮小版を表示する
 ・スクリーンフォントの影を滑らかにする
 ・デスクトップのアイコン名に影をつける
 以外オフ
+```
 
 - バックアップ
   - [Windows10 - システムイメージの作成（バックアップ） - PC設定のカルマ](https://pc-karuma.net/windows-10-create-a-system-image-backup/)
