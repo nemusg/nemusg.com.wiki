@@ -59,8 +59,14 @@ haed内に記載する
   - http://qiita.com/sue738/items/21aad5024b36effeb9ca
 
 
-~~下記に更新したい対象のページのURLを入れてもOK~~ 廃止されているような気がする
-#htmlinsert(ogp_clear.inc)
+下記のコードをどこかにアップして、更新したい対象のページのURLを入れてもOK
+
+```
+<form action="https://graph.facebook.com/" method="post">
+<p><input type="text" name="id" size="30"><input type="hidden" name="scrape" value="true"></p>
+<p><input type="submit" value="OGPキャッシュをクリア"></p>
+</form>
+```
 
 ### Twitter
 
