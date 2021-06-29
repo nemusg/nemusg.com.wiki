@@ -8,6 +8,7 @@
 - [[CSS]]
 - [[CSS_clearfix]]
 - [[MovableType]]
+- [[MovableType_RSS]]
 - [[WordPress]]
 - [[Photoshop]]
 - [[Web素材]]
