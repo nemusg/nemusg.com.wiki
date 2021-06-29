@@ -78,7 +78,9 @@ lib/MT/Util.pmを編集する手段です。「改行を変換」で記事を書
 
 ### 特定のタグを探す
 
- mt:?entrybody
+```
+mt:?entrybody
+```
 
 - 上記で正規表現にチェックを入れれば、「mt:entrybody」「mtEntryBody」の両方検索できる
 
