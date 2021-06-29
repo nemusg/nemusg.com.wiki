@@ -13,6 +13,7 @@
 - [[MovableType_変数]]
 - [[WordPress]]
 - [[Photoshop]]
+- [[Web_Copyright]]
 - [[Web素材]]
 - [[Web参考]]
 - [[コマンド]]
