@@ -16,8 +16,8 @@
 
 ## 別ページで解説
 
-- [[MacOS_Alfred]]
-- [[MacOS_ColorPicker]]
+- [[Mac_Alfred]]
+- [[Mac_ColorPicker]]
 
 ## Clipy
 
