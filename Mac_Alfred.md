@@ -21,9 +21,11 @@
   - google , translate などは強力なのであると便利
 - Add Custom Search から独自の検索クエリを追加できる
   - たとえばロハコ検索を追加する場合
+```
 Search URL : https://lohaco.jp/ksearch/?searchWord={query}
 Title : ロハコ
 Keyword : lohaco
+```
 
 ## 使い方（できること）
 
