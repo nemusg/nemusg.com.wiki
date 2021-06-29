@@ -53,7 +53,7 @@ haed内に記載する
 - https://developers.facebook.com/tools/debug
 - ~~https://developers.facebook.com/tools/debug/og/object/~~
   - 「新しいスクレイピング情報を取得」（Fetch new scrape information）で更新される
-- POSTによるfacebookOGPクリア（[https://qiita.com/sue738/items/21aad5024b36effeb9ca)）
+- POSTによるfacebookOGPクリア（ https://qiita.com/sue738/items/21aad5024b36effeb9ca ）
   - 上記の対応で更新されない場合だけやればOK
   - http://www.kagua.biz/fb/cacheclear.html
   - http://qiita.com/sue738/items/21aad5024b36effeb9ca
