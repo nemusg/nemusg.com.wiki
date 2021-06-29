@@ -10,6 +10,7 @@
 - [[MovableType]]
 - [[MovableType_RSS]]
 - [[MovableType_アーカイブマッピング]]
+- [[MovableType_変数]]
 - [[WordPress]]
 - [[Photoshop]]
 - [[Web素材]]
