@@ -22,6 +22,9 @@
 - GoogleAnalyticsとかAdsenseとかは当然貼れないので収益化はできない。footerとかsidebarにアフィリエイトリンクとかは貼ってる人はいるのかもしれないが。
   - アクセス数は Insights > Traffic で確認可能
     - [参考 : Add Google Analytics to Github wiki pages - Stack Overflow](https://stackoverflow.com/questions/4376560/add-google-analytics-to-github-wiki-pages)
+- ページ名に利用しないほうがいい記号がある
+  - `\ / : * ? " < > |` がページ名に利用できてしまうが、これを行うとWindowsなどでプルしたときに認識できなくなる。
+  - [参考 : ウィキのファイル名について](https://docs.github.com/ja/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages#about-wiki-filenames)
 
 ## 効率的に移行するには
 
