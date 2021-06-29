@@ -32,6 +32,7 @@
 - [[hosts設定]]
 - [[iPhone設定]]
 - [[MacOS設定]]
+- [[Mac_Alfred]]
 - [[Mac PaperCutMFの削除]]
 - [[UserAgent設定]]
 - [[Twitch配信設定]]
