@@ -9,6 +9,7 @@
 - [[CSS_clearfix]]
 - [[MovableType]]
 - [[MovableType_RSS]]
+- [[MovableType_アーカイブマッピング]]
 - [[WordPress]]
 - [[Photoshop]]
 - [[Web素材]]
