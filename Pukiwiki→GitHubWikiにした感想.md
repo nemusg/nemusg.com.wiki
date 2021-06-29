@@ -39,7 +39,7 @@
 
 - [正規表現チェッカー](https://weblabo.oscasierra.net/tools/regex/)を見ながら[MultiReplace](https://www.vector.co.jp/soft/win95/util/se419681.html)用の記述を作った
   - テーブルは手で直す必要がありそう
-  - 行頭の半角スペースで「整形済みテキスト（コードブロック）」としている場合を置き換えるのは無理だと思う...
+  - 行頭の半角スペースで「[整形済みテキスト](https://pukiwiki.osdn.jp/?FormattingRules#g72f3a72)（コードブロック）」としている場合を置き換えるのは無理だと思う...
 
 ```
  \[#[0-9a-z]+]/
