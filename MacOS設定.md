@@ -134,3 +134,101 @@ https://www.apple.com/jp/numbers/
 - [Googleドライブファイルストリームがフリーズしまくって使い物にならない原因はアンチウイルスソフトだった | 綺麗に死ぬITエンジニア](https://s8a.jp/google-drive-file-stream-freezes)
 - [Mac版Googleドライブ ファイルストリームが問題が発生して停止するときの解決方法 – cmblog](https://masatoshihanai.com/troubleshooting-for-google-drive-file-stream-on-mac/)
   - Googleドライブファイルストリームで大量の共有ドライブがあるとフリーズの原因になったりもするので最近は導入非推奨にしている
+
+
+# Mac初期設定（2019年）
+
+ある程度作業できるところまでの設定メモ
+
+## アプリケーション
+
+- Chrome https://www.google.com/intl/ja_ALL/chrome/
+- Firefox https://www.mozilla.org/ja/firefox/new/
+- Slack https://itunes.apple.com/jp/app/slack/id803453959?mt=12
+- Atom https://atom.io/
+- Clipy https://clipy-app.com/
+- Alfred https://www.alfredapp.com/
+- Googleドライブ https://www.google.com/intl/ja_ALL/drive/download/
+- Scroll Reverser https://pilotmoon.com/scrollreverser/
+  - Logicool Optionsがあれば不要
+- Logicool Options https://www.logicool.co.jp/ja-jp/product/options
+  - 左ホイールをCtrl+右
+  - 右ホイールをCtrl+左
+- iStat Menus https://bjango.com/mac/istatmenus/
+- Sourcetree https://ja.atlassian.com/software/sourcetree
+
+### 優先度低め
+
+- VertualBox
+  - [VirtualBoxでOS間のクリップボードを共有する方法 - VirtualBoxの使い方](https://pc-karuma.net/virtualbox-clipboard-share/)
+
+ ホスト側
+ php -S 0.0.0.0:8000
+ ゲスト側
+ http://10.0.2.2:8000/
+
+- [DiskWave](https://diskwave.barthe.ph/)
+- [QREncorder](https://itunes.apple.com/jp/app/qrencoder/id452695239?mt=12)
+- [AppCleaner](http://freemacsoft.net/appcleaner/)
+  - [【Mac】アプリを関連ファイルごと完全削除できる「AppCleaner」アンインストーラーが最強 - りんごびと](http://www.ringo-bito.com/entry/mac-appcleaner-how_to_use)
+- [Xcode](https://itunes.apple.com/jp/app/xcode/id497799835?mt=12)
+- [DiffMerge](https://sourcegear.com/diffmerge/)
+
+## 初期設定
+
+- AppleStoreにログイン
+  - OS等諸々アップデートされる
+- コンピュータ名（端末名）
+  - 確認する：ターミナルを起動して $ よりも前に表示される
+  - 変更する：システム環境設定＞共有＞コンピュータ名
+
+## 細かい設定
+
+### メール
+
+- メールボックスをクリック
+- 環境設定＞フォントとカラー
+  - メッセージリストのフォント：システムフォント 13
+（Atom用にダウンロードした「Ricty Diminished」を設定してもいいかも）
+- 環境設定＞表示
+  - クラシックレイアウトを使用
+  - リストプレビュー：なし
+  - 未開封メッセージをボールドフォントで表示：オン
+- 環境設定＞作成
+  - メッセージのフォーマット：標準テキスト
+  - 返信レイアウト：受信メッセージと同じフォーマットを使用：オン
+
+- スマートメールボックスで通知
+  - 環境設定 > 一般 で「未開封数のDockへの表示」や「新着メッセージの通知」にスマートメールボックスを設定することができる
+  - 予めスマートメールボックスを設定しておく必要あり
+
+### Dock
+
+- 環境設定で「左」に表示
+- 不要なアプリをDockから消す：長押し＞オプション＞Dockから削除
+
+- FirefoxでF12で開発ツールを起動するようにする
+  - システム環境設定＞キーボード＞ショートカット＞Dashboardを表示（F12）をオフ
+- ChromeでF5とF12を有効にする
+  - システム環境設定＞キーボード＞ショートカット＞アプリケーション で「＋」を押した後以下を追加する。
+|メニュータイトル|キーボードショートカット|
+|ページを再読み込み|F5|
+|デベロッパー ツール|F12|
+|ソースを表示|command + U|
+これでFirefoxと挙動が少し揃う [参考](http://uetsuhara.com/articles/2013/12/mac-chrome-shortcutkey.html)
+
+### Finder
+
+- 隠しフォルダの表示
+ [command] + [shift] + [.(ドット)]
+- 拡張子の表示
+  - Finder＞環境設定＞詳細「すべてのファイル名拡張子を表示」
+
+- スクリーンショットの保存場所を変更
+  - ターミナルで下記を入力
+マイピクチャに変更
+ $ defaults write com.apple.screencapture location ~/Pictures/
+元に戻す
+ $ defaults delete com.apple.screencapture location
+再起動
+ $ killall SystemUIServer
