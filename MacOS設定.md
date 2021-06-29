@@ -1,7 +1,5 @@
 # Mac交換後にやること（2020年12月）
 
-
-
 ## メール
 
 クラシックレイアウト（Becky風）の設定方法
@@ -122,3 +120,17 @@ https://apps.apple.com/jp/app/qrencoder/id452695239?mt=12
 
 ### Numbers
 https://www.apple.com/jp/numbers/
+
+
+# カーネルパニックによくなる問題
+
+- [Macでよくおきる問題（とその解決策）〜後編](https://www.lifehacker.jp/2013/06/130609mactroubleshoot.html)
+  - カーネルパニックの解決方法
+    - ログイン項目を最小限にへらす システム環境設定 > ユーザとグループ > ログイン項目
+    - symantec endpoint protection などのアンチウィルスソフトが原因の可能性もある模様
+
+- [Mac版 ドライブ ファイル ストリーム で不具合が出た際の対処方法](https://ischool.co.jp/2019-05-20-drive-file-stream-bug-fix/)
+- [陰陽なブログ » MacにGoogle Drive File Streamいれたらフリーズみたいに遅くなった件の対処](https://blog.eumyang.net/2018/03/mac-google-drive-file-stream-eset/)
+- [Googleドライブファイルストリームがフリーズしまくって使い物にならない原因はアンチウイルスソフトだった | 綺麗に死ぬITエンジニア](https://s8a.jp/google-drive-file-stream-freezes)
+- [Mac版Googleドライブ ファイルストリームが問題が発生して停止するときの解決方法 – cmblog](https://masatoshihanai.com/troubleshooting-for-google-drive-file-stream-on-mac/)
+  - Googleドライブファイルストリームで大量の共有ドライブがあるとフリーズの原因になったりもするので最近は導入非推奨にしている
