@@ -41,6 +41,8 @@
 - [[Peercast配信設定]]
 - [[SublimeText設定]]
 - [[Windows10設定]]
+- [[Windows10_アップグレード]]
+- [[Windows10_再インストール]]
 
 ### ゲーム
 
