@@ -1,6 +1,32 @@
 ## 文法チェック
 
+### HTML
+
 - [DirtyMarkup Formatter - HTML, CSS, & JavaScript Beautifier](https://www.10bestdesign.com/dirtymarkup/)
+- [The W3C Markup Validation Service](http://validator.w3.org/) HTML5対応の文法チェック
+- [Dirty Markup](http://dirtymarkup.com/) HTML,CSS,JavaScriptのタグチェック・整形ツール。一行にまとめたソースも整形できる
+- [Mozilla Thimble](https://thimble.webmaker.org/en-US/editor) オンラインHTMLエディタ HTML5のタグチェックになるかも？
+
+### CSS
+
+- [Grad3](http://grad3.ecoloniq.jp/) グラデーションのジェネレータ
+- [Compress javascript and css](http://compressor.ebiene.de/) CSS,JavaScriptの圧縮
+- [CSS Border Radius Generator](http://border-radius.com/) 角丸のジェネレータ
+- [Dust-Me Selectors](https://addons.mozilla.org/en-us/firefox/addon/dust-me-selectors/) 使ってないCSSのセレクタを調べる。Firefoxアドオン
+- [Can I use...](http://caniuse.com/) ブラウザ対応状況まとめ
+- [HTML5 & CSS3 Support](https://www.modern.ie/ja-jp) CSS3ブラウザ対応状況まとめ
+
+## 表示
+
+- [responsivepx](http://kachibito.net/sample/remy-responsivepx/) レスポンシブデザインの確認
+- [krzm.jp - 画面サイズチェック](https://krzm.jp/test/)
+
+<!--
+## プレゼンテーション
+
+- [Prezi](http://prezi.com/) オンラインプレゼンツール。
+- [ANIMOTO](http://animoto.com/) 動画プレゼン。無料で作成できるのは30秒まで。
+-->
 
 ## 画像
 
@@ -50,3 +76,34 @@
   - 「写真」アプリ > 写真を表示させて右上の「編集」
     - 「ビビッド」を適用する または 「ライト」を調節する
     - 右下のチェックマークを押して保存
+
+
+## CMS
+
+多分もう何割か消えてる
+
+- [WordPress](http://ja.wordpress.org/) 有名CMS
+- [Movable Type](http://www.sixapart.jp/movabletype/) 有名CMS
+- [XOOPS Cube](http://xoopscube.jp/) 昔からある
+- [Concrete5](http://concrete5-japan.org/) 多機能CMS
+- [baser CMS](http://basercms.net/) シンプルなCMS
+- [Drupal](http://drupal.jp/) 大規模案件向けCMS
+- [SOY CMS](http://www.soycms.net/) 
+- [EC-CUBE](http://www.ec-cube.net/) 有名ECサイトCMS。低予算向け。
+- [PrestaShop](http://www.prestashop.com/) ECサイトCMS
+- [Live Commerce](http://www.live-commerce.com/) ECサイトCMS。有償でスマホ対応
+- [CS-Cart](http://www.cs-cart.jp/) ECサイトCMS。
+
+
+## ほか
+
+- [goo.gl](http://goo.gl/) 短縮URL
+- [PunyPNG](http://punypng.com/) png、gif、jpegの画像最適化
+- [goQR.me](http://goqr.me/) 普通のQRコードジェネレータ
+- [文字変換ツール](http://www.itm-asp.com/convert/index.php) 文章中に含まれる文字列を全角や半角に一括変換
+- ダミー画像生成
+  - [Placehold.it](http://www.placehold.it/)
+  - [Dynamic Dummy Image Generator](http://www.dummyimage.com/) [例](http://dummyimage.com/84x84/ffffff/333333)
+  - [lorempixel](http://lorempixel.com/) [例](http://lorempixel.com/g/400/400/cats/)
+- [Prototyper](http://www.justinmind.com/) モックアップ作成ツール
+  - [スマートフォン向けサイトやアプリのワイヤーフレームを作成するソフトウェア Prototyper](http://coliss.com/articles/software/interactive-wireframes-software-prototyper.html)
