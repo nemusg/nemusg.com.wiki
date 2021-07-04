@@ -68,3 +68,12 @@ BGCOLOR\(#.+\):/
 #contents/
 ```
 
+## CSSを書きたい
+
+```
+<style>
+.markdown-body {
+    font-size: 14px;
+}
+</style>
+```
