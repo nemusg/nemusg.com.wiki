@@ -26,6 +26,9 @@
 - ページ名に利用しないほうがいい記号がある
   - `\ / : * ? " < > |` がページ名に利用できてしまうが、これを行うとWindowsなどでプルしたときに認識できなくなる。
   - [参考 : ウィキのファイル名について](https://docs.github.com/ja/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages#about-wiki-filenames)
+- 文字色を変えたり、ちょっとした装飾が難しい
+  - [GitHubのWikiでは文字の色を変えることができなかった](https://www.scriptlife.jp/contents/programming/2018/05/02/github-can-not-change-font-color/)
+
 
 ## 効率的に移行するには
 
