@@ -4,7 +4,8 @@
 - 管理者を増やすのが楽。オーナーと音信不通になってもコミュニティを継続できる。（と思う）
   - 誰でも編集できるwikiにしたい場合 Settings > Restrict editing to collaborators only  のチェックを外す
 - 検索すれば大抵のことは解決する
-  - [マニュアルはある](https://docs.github.com/ja/communities/documenting-your-project-with-wikis) , [GitHub 上での執筆とフォーマットについて](https://docs.github.com/ja/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/about-writing-and-formatting-on-github)
+  - [マニュアルはある](https://docs.github.com/ja/communities/documenting-your-project-with-wikis)
+  - [GitHub 上での執筆とフォーマットについて](https://docs.github.com/ja/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/about-writing-and-formatting-on-github)
   - [GitHub Wiki のページ内リンクについて ](https://gist.github.com/ymt117/cfe391c57c77d537887f8d5f971d5dbc)
 - 【重要】セキュリティ対応が法人サイトレベルかそれ以上。[HTTPヘッダーセキュリティチェッカー](https://rakko.tools/tools/26/) で `https://github.com/nemusg/nemusg.com/wiki/` などをチェックしてみてもらえると。
 
