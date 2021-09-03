@@ -96,7 +96,8 @@ NVIDIA Broadcastはノイズ軽減効果が大きいが、GPUを使用する仕�
 手軽にやりたい場合は [棒読みちゃんなどのインストール無しで簡単にTwitchチャットの読み上げを行う](https://blog.misosi.ru/2019/01/28/twitch-read-out-only-web-browser/) 
 
 細かい設定がしたいなら Tubeyomi + 棒読みちゃん
-同時配信に対応した構成 unacast + 棒読みちゃん（今これだけど変える予定）
+同時配信に対応した構成 unacast + 棒読みちゃん
+とにかく手軽にやりたい [コメント読み上げオバケ](https://chrome.google.com/webstore/detail/sasayaki-ghost/flmpcpdnanjglhiokpheaenaokpjcljn?hl=ja)
 
 [【Twitch】棒読みちゃんでコメントを読み上げるための設定方法 - 新・VIPで初心者がゲーム実況するには](https://vip-jikkyo.net/twitch-bouyomichan)
 
