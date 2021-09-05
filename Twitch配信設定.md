@@ -62,10 +62,11 @@ OBS Studioは同時配信もできるようなので試してみた。
 
 ## 細かい設定
 
-### マイクの調整（今はやってない）
+### マイクの調整（今はこっち）
 
-- ノイズ抑制 : 抑制レベル -5dB
-- ノイズゲート : 閉鎖閾値 -64dB , 開放閾値 -59dB
+- ノイズ抑制 : RNNoise
+- ゲイン : 17.00dB
+- コンプレッサー : 比率 3.00:1 , 闘値 -18.00dB , アタックタイム 3ms , リリースタイム 60ms , 出力ゲイン 0.00dB
 
 - 参考
   - [OBSの音声フィルタの使い方、音質を最高レベルに引き上げよう！ | SLOPPY GAMES](https://vip-jikkyo.net/obs-studio-make-mic-louder)
@@ -73,8 +74,8 @@ OBS Studioは同時配信もできるようなので試してみた。
 
 ### マイクの音改善
 
-現在、NVIDIA BroadcastとOBSのフィルタを併用している。
-NVIDIA Broadcastはノイズ軽減効果が大きいが、GPUを使用する仕様のため嫌な人は嫌かも。
+NVIDIA BroadcastとOBSのフィルタを併用する方法。
+NVIDIA Broadcastはノイズ軽減効果が大きいが、GPUを使用する仕様のためApexなど負荷がかかるものと併用するのは厳しいかも。
 
 - [NVIDIA Broadcast](https://www.nvidia.com/ja-jp/geforce/broadcasting/broadcast-app/) キーボードや息の雑音を軽減する 
   - 参考 : [まるで魔法。マイクのノイズが消える。NVIDIA Broadcastの使い方 - 新・VIPで初心者がゲーム実況するには](https://vip-jikkyo.net/nvidia-broadcast)
@@ -94,14 +95,13 @@ NVIDIA Broadcastはノイズ軽減効果が大きいが、GPUを使用する仕�
 ### コメントを読み上げる
 
 
-
 - 細かい設定がしたいなら Tubeyomi + 棒読みちゃん
   - [【Twitch】棒読みちゃんでコメントを読み上げるための設定方法 - 新・VIPで初心者がゲーム実況するには](https://vip-jikkyo.net/twitch-bouyomichan)
 - 同時配信に対応した構成 [unacast](https://github.com/pasta04/unacast)（要Node.js/yarn） + 棒読みちゃん
   - [うなきゃすと向けCSSジェネレータ](http://miracle-usausa-nurse.com/wp-content/contents/unacast-css-generator/index.html)
 - とにかく手軽にやりたい
   - [棒読みちゃんなどのインストール無しで簡単にTwitchチャットの読み上げを行う](https://blog.misosi.ru/2019/01/28/twitch-read-out-only-web-browser/) 最もお手軽だがカスタマイズはほぼできない
-  - [コメント読み上げオバケ](https://chrome.google.com/webstore/detail/sasayaki-ghost/flmpcpdnanjglhiokpheaenaokpjcljn?hl=ja) ユーザーごとのミュートや音量設定など、最低限の機能はある。おすすめ。
+  - [コメント読み上げオバケ](https://chrome.google.com/webstore/detail/sasayaki-ghost/flmpcpdnanjglhiokpheaenaokpjcljn?hl=ja) ユーザーごとのミュートや音量設定など、最低限の機能はあるがChromeがアクティブになっていないと安定して動いてくれない（読み上げまでに数分待たされる）問題がある。
 
 
 
