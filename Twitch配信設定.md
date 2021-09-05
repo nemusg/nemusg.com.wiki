@@ -67,7 +67,6 @@ OBS Studioは同時配信もできるようなので試してみた。
 - ノイズ抑制 : RNNoise
 - ゲイン : 17.00dB
 - コンプレッサー : 比率 3.00:1 , 闘値 -18.00dB , アタックタイム 3ms , リリースタイム 60ms , 出力ゲイン 0.00dB
-
 - 参考
   - [OBSの音声フィルタの使い方、音質を最高レベルに引き上げよう！ | SLOPPY GAMES](https://vip-jikkyo.net/obs-studio-make-mic-louder)
   - [【OBS Studio】マイク音量が小さいときの対処法。コンプレッサーなど全5種類 - 新・VIPで初心者がゲーム実況するには](http://sloppy-games.com/obs%E3%81%AE%E9%9F%B3%E5%A3%B0%E8%A8%AD%E5%AE%9A%EF%BC%88%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%EF%BC%89%E3%81%8C%E3%82%81%E3%81%A1%E3%82%83%E3%81%8F%E3%81%A1%E3%82%83%E4%BE%BF%E5%88%A9/)
