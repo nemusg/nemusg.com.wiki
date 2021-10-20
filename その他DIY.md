@@ -1,4 +1,4 @@
-* SEIKO WIRED 7T92-0GB0
+# SEIKO WIRED 7T92-0GB0
 
 - 裏ブタの取り方
   - https://bousai-goodslist.com/wired-7t92-0jk1-battery-exchange/
