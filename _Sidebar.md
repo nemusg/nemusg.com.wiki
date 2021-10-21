@@ -5,6 +5,7 @@
 - [[.htaccess]]
 - [[CSS]]
 - [[CSS_clearfix]]
+- [[Figma]]
 - [[GoogleAnalytics]]
 - [[Googleフォーム]]
 - [[gzip]]
