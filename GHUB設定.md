@@ -29,3 +29,10 @@
 
 - GHUB > デスクトップデフォルト > 移動したゲームを選択 > 設定 で 「カスタムパスを追加」
 から移動先のゲームの位置を指定する
+
+## Apex用設定
+
+中クリックGはうまく動かないときがあるので、最近はGHUBでは設定せず「中クリック：戦術アビリティ」、「下ホイール：グレネード（実質G）」にしている。
+
+![](https://github.com/nemusg/nemusg.com/wiki/images/ghub/ghub-apex1.png)
+![](https://github.com/nemusg/nemusg.com/wiki/images/ghub/ghub-apex2.png)
