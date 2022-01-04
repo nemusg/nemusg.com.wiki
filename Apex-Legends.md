@@ -9,6 +9,8 @@
 - 降りる場所
   - 物資のある場所に降りないと武器が取れない
   - https://value-kaden.com/apex-season3-kouka/
+- 動画
+  - [ジャンプマスターの最速＆最長降りを解説紹介！](https://www.youtube.com/watch?v=faMOdeh4y-A)
 
 ## 初心者向け
 
