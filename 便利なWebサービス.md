@@ -2,8 +2,9 @@
 
 ### HTML
 
+- [HTMLエラーチェッカー](https://chrome.google.com/webstore/detail/html%E3%82%A8%E3%83%A9%E3%83%BC%E3%83%81%E3%82%A7%E3%83%83%E3%82%AB%E3%83%BC/ohdllebchmmponnofchalfkegpjojcaf) Chome拡張。現状これが一番実用的。
 - [DirtyMarkup Formatter - HTML, CSS, & JavaScript Beautifier](https://www.10bestdesign.com/dirtymarkup/)
-- [The W3C Markup Validation Service](http://validator.w3.org/) HTML5対応の文法チェック
+- [The W3C Markup Validation Service](https://validator.w3.org/) HTML5対応の文法チェック
 - [Dirty Markup](http://dirtymarkup.com/) HTML,CSS,JavaScriptのタグチェック・整形ツール。一行にまとめたソースも整形できる
 - [Mozilla Thimble](https://thimble.webmaker.org/en-US/editor) オンラインHTMLエディタ HTML5のタグチェックになるかも？
 
