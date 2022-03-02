@@ -5,7 +5,7 @@
 - [[ねむすぎ雑記の歴史]]
 
 
-## 2021年のやること
+## 2021年にやること
 
 - [X] `契約だけ` CORESERVER V2への移行（V1に残ってるファイルも整理できる）
 - [X] `完了` wiki.nemusg.com の pukiwiki から github wiki への移行
