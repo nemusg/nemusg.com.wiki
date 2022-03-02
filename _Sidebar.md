@@ -110,10 +110,10 @@
 
 ### その他
 
-- [[植物]]
-- [[PC用モニター検討]]
-- [[自宅用ルーター]]
-- [[キャプチャーボード検討]]
+- [植物](plant)
+- [PC用モニター](monitor)
+- [自宅用ルーター](router)
+- [キャプチャーボード](captureBoard)
 - [[padlightスキン]]
 - [[Pukiwiki→GitHubWikiにした感想]]
 - [ねむすぎ雑記の歴史](history)
