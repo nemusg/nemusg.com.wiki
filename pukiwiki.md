@@ -18,7 +18,7 @@
   - 下記を参考に　MultiReplace を使って置換すると楽そう
     - [PukiWiki の文書を Markdown に変換するワンライナー](https://qiita.com/yuki-takei/items/152e20f4421333ae8fd9)
     - [PukiWiki のページファイル名の変換と、Pukiwiki 記法から Markdown 記法へ変換する雑なスクリプト ](https://gist.github.com/yukung/740495067cd117461715a41d9c30455d)
-- 画像の添付は少し敷居が高い
+- ~~画像の添付は少し敷居が高い~~ アップデートで添付が簡単になりました [参考](https://www.publickey1.jp/blog/22/githubwiki.html)。消すときはどうするんだろう？
   - ブラウザからでなくクローンしてコミット＆プッシュが必要
     - [参考 : GitHubのWikiに画像を貼付ける際にちょっと迷ったのでメモ。](https://qiita.com/jollyjoester/items/55a863d6b53f8ffd2d48)
 - GoogleAnalyticsとかAdsenseとかは当然貼れないので収益化はできない。footerとかsidebarにアフィリエイトリンクとかは貼ってる人はいるのかもしれないが。
