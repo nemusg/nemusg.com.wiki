@@ -71,13 +71,13 @@
 - [[Mac_入力機器]]
 - [[Mac_その他]]
 - [[Mac PaperCutMFの削除]]
-- [[UserAgent設定]]
-- [[Twitch配信設定]]
-- [[Peercast配信設定]]
-- [[SublimeText設定]]
-- [[Windows10設定]]
-- [[Windows10_アップグレード]]
-- [[Windows10_再インストール]]
+- [UserAgent設定](userAgentSetting)
+- [Twitch配信設定](twitchSetting)
+- [Peercast配信設定](peercastSetting)
+- [SublimeText設定](sublimeTextSetting)
+- [Windows10設定](windows10Setting)
+- [Windows10_アップグレード](windows10Upgrade)
+- [Windows10_再インストール](windows10Install)
 
 ### ゲーム
 
@@ -92,11 +92,11 @@
 - [[PUBG]]
 - [[Splatoon2]]
 - [[The Tower of Druaga]]
-- [[メルプールランドStories]]
-- [[所さんのまもるもせめるも]]
-- [[不思議のダンジョン]]
-- [[古いRTA用メモ]]
-- [[ゲーム配信ガイドライン]]
+- [メルプールランドStories](melpoolLandStories)
+- [所さんのまもるもせめるも](tokorosan)
+- [不思議のダンジョン](mystery)
+- [古いRTA用メモ](RTA)
+- [ゲーム配信ガイドライン](gameGuidelines)
 
 ### PC
 
