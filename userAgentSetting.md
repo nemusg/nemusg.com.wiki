@@ -1,6 +1,5 @@
 # ブラウザ別UA（UserAgent）の変更方法
 
-
 IE・Firefox・GoogleChromeのUA（UserAgent）の変更方法について。サイトによってはUA偽装によってスマホや携帯専用サイトがPCで見れるようになります。現在のブラウザのUAは[確認くん](http://www.ugtop.com/spill.shtml)などで調べることができます。（確認くんで言う「ブラウザーとOS」の項目）
 
 ## Firefox QuantumのUA変更
