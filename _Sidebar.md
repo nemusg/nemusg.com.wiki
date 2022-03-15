@@ -58,19 +58,19 @@
 
 ### 設定
 
-- [[Atom設定]]
-- [[Chromecast設定]]
-- [[DNS設定]]
-- [[EmEditor設定]]
-- [[GHUB設定]]
-- [[Git設定]]
-- [[hosts設定]]
-- [[iPhone設定]]
-- [[MacOS設定]]
-- [[Mac_Alfred]]
-- [[Mac_入力機器]]
-- [[Mac_その他]]
-- [[Mac PaperCutMFの削除]]
+- [Atom設定](atomSetting)
+- [Chromecast設定](chromecastSetting)
+- [DNS設定](dnsSetting)
+- [EmEditor設定](emEditorSetting)
+- [GHUB設定](ghubSetting)
+- [Git設定](gitSetting)
+- [hosts設定](hostsSetting)
+- [iPhone設定](iphoneSetting)
+- [MacOS設定](macSetting)
+- [Mac_Alfred](alfred)
+- [Mac_入力機器](macInput)
+- [Mac_その他](macEtc)
+- [Mac PaperCutMFの削除](paperCutMF)
 - [UserAgent設定](userAgentSetting)
 - [Twitch配信設定](twitchSetting)
 - [Peercast配信設定](peercastSetting)
