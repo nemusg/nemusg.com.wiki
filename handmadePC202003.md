@@ -18,9 +18,11 @@
 ## （2021/11）ビデオカード追加
 
 - エンコード用GPUとして追加
-  - [MSI N730K-2GD3H/LPV1 グラフィックスボード GT730 VD7653](https://amzn.to/3J9yvyh)
-  - GT730と共存するためにNVIDIAドライバー472.12でキープしている問題があるので、できればGTX1050以上がほしい。
-  - 参考：[ゲーム実況配信におすすめな現実的なPCスペックを検証 | ちもろぐ](https://chimolog.co/bto-streaming-specs/)
+  - ~~[MSI N730K-2GD3H/LPV1 グラフィックスボード GT730 VD7653](https://amzn.to/3J9yvyh)~~
+    - GT730と共存するためにNVIDIAドライバー472.12でキープしている問題があるので、できればGTX1050以上がほしい。
+    - 参考：[ゲーム実況配信におすすめな現実的なPCスペックを検証 | ちもろぐ](https://chimolog.co/bto-streaming-specs/)
+  - [MSI GeForce GTX 1050 Ti 4GT LP](https://www.amazon.co.jp/dp/B01MXYDHJH/)
+    - これでNVIDIAドライバーを最新にすることができるようになった。
 
 ## （2020/3/19）ビデオカードの変更
 
