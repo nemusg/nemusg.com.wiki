@@ -1,3 +1,5 @@
+# 202005_母用PC
+
 ## ThinkCentre M73 Tiny （Amazon整備済みPC）
 
 [Lenovo 超ミニPC ThinkCentre M73 Tiny/Core i5-4570T/ 8GB/SSD:256GB/WiFi/USB3.0/Office/Win10 (整備済み品) ](https://amzn.to/3fwIMII)
