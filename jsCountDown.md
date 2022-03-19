@@ -1,7 +1,5 @@
 # カウントダウン
 
-
-
 ## TimezZ.js
 
 - https://brooons.github.io/timezz/
