@@ -1,10 +1,12 @@
-# 大きなtableに横スクロールを表示する
+# スマホ対応
+
+## 大きなtableに横スクロールを表示する
 
 iOS,Androidなどのスマホで、どうしても幅の大きいtableがある際の対応方法として、tableが表示領域よりも大きくなって収まらなくなったら横スクロールを表示させる方法があります。これの具体的な実装方法について。
 
 iOSは楽ですがAndroidが面倒です。
 
-## CSSのみ（iOSのみ解決）
+### CSSのみ（iOSのみ解決）
 
 [x-scroll_table01.html](http://seo-engineer.info/docs/x-scroll_table/x-scroll_table01.html)
 
