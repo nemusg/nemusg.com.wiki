@@ -10,9 +10,9 @@
 |マザーボード|[ASUS P8H77-M](http://www.amazon.co.jp/dp/B007RIFLVG/ref=as_li_ss_il?tag=b005rd2-22) [Spec](https://www.asus.com/jp/Motherboards/P8H77M/specifications/)|8,898|
 |メモリ|[W3U1600HQ-4G(4GBx2)](http://www.amazon.co.jp/dp/B009URHXPE/ref=as_li_ss_il?tag=b005rd2-22)|4,660|
 |SSD|[240G](http://www.amazon.co.jp/dp/B009SIJ7G8/ref=as_li_ss_il?tag=b005rd2-22)|17,362|
-|ビデオカード|[N660GTX Twin Frozr III OC](http://www.amazon.co.jp/dp/B009725XR2/ref=as_li_ss_il?tag=b005rd2-22)|21,980|
+|ビデオカード|~[N660GTX Twin Frozr III OC](http://www.amazon.co.jp/dp/B009725XR2/ref=as_li_ss_il?tag=b005rd2-22)~<br>[ASUS GT730-SL-2GD5-BRK-E](https://kakaku.com/item/K0001395406/spec/)|~21,980~<br>4,980|
 |電源|[SPGT2-600P](http://www.amazon.co.jp/dp/B004J2VGE4/ref=as_li_ss_il?tag=b005rd2-22)|6,718|
-|合計||`97,965`|
+<!-- |合計||`97,965`| -->
 
 - 最初は [ASUS P8H77-M PRO](http://www.amazon.co.jp/dp/B007RIFLX4/ref=as_li_ss_il?tag=b005rd2-22) 10,113 を買ったが何かが合わなくて買い替えた。PROにはPCIスロットが無かったからだったような気がする。
 - DVDドライブをあとで追加購入 [SH-224BB+S](http://www.amazon.co.jp/dp/B009QWVP5W/ref=as_li_ss_il?tag=b005rd2-22) 1,791
