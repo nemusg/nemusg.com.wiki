@@ -17,6 +17,11 @@
 - 最初は [ASUS P8H77-M PRO](http://www.amazon.co.jp/dp/B007RIFLX4/ref=as_li_ss_il?tag=b005rd2-22) 10,113 を買ったが何かが合わなくて買い替えた。PROにはPCIスロットが無かったからだったような気がする。
 - DVDドライブをあとで追加購入 [SH-224BB+S](http://www.amazon.co.jp/dp/B009QWVP5W/ref=as_li_ss_il?tag=b005rd2-22) 1,791
 
+## グラフィックボード交換（2022年3月）
+
+- [ASUS GT730-SL-2GD5-BRK-E](https://kakaku.com/item/K0001395406/spec/) が余っていたので交換
+- GD710-2GERLP は処分
+
 ## グラフィックボード購入（2021年10月）
 
 - しばらくOBSエンコード用でグラフィックボードなしで運用していたが処理落ちする等のコメントをもらったので NVIDIA NVENC H.264 (new) を試すために購入。ドスパラで4000円ぐらいでGT730も買えたのでそれでもよかったかも。
