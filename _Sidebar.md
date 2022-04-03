@@ -83,6 +83,7 @@
 
 - [[Age of Empires 2]]
 - [[Apex Legends]]
+- [[BaBa Is You]]
 - [[Crypt of the NecroDancer]]
 - [[Minecraft]]
 - [[Megaman]]
