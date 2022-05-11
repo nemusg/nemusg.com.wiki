@@ -112,6 +112,7 @@
 
 - [植物](plant)
 - [PC用モニター](monitor)
+- [Switchコントローラー](switchController)
 - [自宅用ルーター](router)
 - [キャプチャーボード](captureBoard)
 - [padlightスキン](padlight)
