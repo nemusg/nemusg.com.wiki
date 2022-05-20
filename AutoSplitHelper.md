@@ -4,7 +4,7 @@
 https://autosplithelper-firebase.web.app/
 
 OBSのプレビュー画面でも画像認識できるので、手軽にやるならOBSだけでいい。
-しかし、OBSのプレビュー画面サイズがずれると画像認識が動かなくなってしまうので、別途[http://pecatv.s25.xrea.com/](PeCaTV2)や[アマレコTV](http://www.amarectv.com/download_amarectv4.htm)などのキャプチャーソフトを起動してキャプチャーすると事故りにくい。
+しかし、OBSのプレビュー画面サイズがずれると画像認識が動かなくなってしまうので、別途[PeCaTV2](http://pecatv.s25.xrea.com/)や[アマレコTV](http://www.amarectv.com/download_amarectv4.htm)などのキャプチャーソフトを起動してキャプチャーすると事故りにくい。
 
 ### テンプレート画像（ラップ取りたいタイミング）
 
