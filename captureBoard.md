@@ -19,6 +19,13 @@
      - C988 の AUX OUT（パススルー）と PCの ライン入力（青いやつ）を[オーディオケーブル](https://amzn.to/3uAt4nJ)でつなぐ
      - OBSのC988のプロパティで「音声デバイス : ライン入力（Realtek High Definition Audio）」を選択
 
+iPadなどの映像を映すためにHDCPを解除したい
+
+  - [RECentral4](https://www.avermedia.co.jp/product-detail/RECentral_4)をダウンロードしてインストールする
+  - RECentral 4を起動して左上の設定をクリック
+  - キャプチャーデバイスの【Live Gamer HD 2】をクリック
+  - HDCPタブを選択して「HDCP検出機能」をオフにする
+
 ## Y&H HDMIキャプチャカード
 
 Switch配信用に[Amazon](https://amzn.to/30GOQXc)で686円で買った。発売元 Bonne-JP なので非正規品、®ついてない。
