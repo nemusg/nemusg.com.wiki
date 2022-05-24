@@ -9,6 +9,7 @@
     - https://www.youtube.com/watch?v=_9MzHOUu08k
     - https://www.youtube.com/watch?v=tSFlNpBA1H8
     - https://www.youtube.com/watch?v=oUZSb5tioh4
+    - https://www.youtube.com/watch?v=1YPwVOst3ls
     - https://www.youtube.com/watch?v=SR-SZdDf0Xg
 
 ## プレイ動画
