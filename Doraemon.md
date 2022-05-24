@@ -1,4 +1,4 @@
-- しもの講座
+- しもの講座（一部の人がドラゼミと呼んでいるもの）
   - Twitch https://www.twitch.tv/collections/BhbvE1fM7RZIjg
   - Youtube 
 
