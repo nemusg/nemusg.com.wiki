@@ -82,6 +82,7 @@
 ### ゲーム
 
 - [[AutoSplitHelper]]
+- [[OBS Virtualcam]]
 - [[Age of Empires 2]]
 - [[Apex Legends]]
 - [[Crypt of the NecroDancer]]
