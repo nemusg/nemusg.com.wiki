@@ -6,3 +6,6 @@
 1. 既存の映像キャプチャデバイスのフィルタ＞エフェクトフィルタにVirtualCamを追加する（非表示でOK）
 1. VirtualCamを選択して、Startをクリックする（OBS起動毎にやる必要あり）
 1. Ash側でVirtual Captureの対象としてOBS-Cameraを選択する
+
+![rapture_20220525005901](https://user-images.githubusercontent.com/13298452/170085894-98788839-f43d-4a90-bf37-7ab02f971eb6.png)
+
