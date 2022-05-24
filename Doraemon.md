@@ -14,5 +14,5 @@
 
 ## プレイ動画
 
-- ドラえもんRTA 13:07　https://www.twitch.tv/videos/1058135288
+- ドラえもんRTA 13:07 https://www.twitch.tv/videos/1058135288
 - その他の人のPB https://www.speedrun.com/doraemon
