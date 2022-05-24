@@ -9,3 +9,4 @@
 
 ![rapture_20220525005901](https://user-images.githubusercontent.com/13298452/170085894-98788839-f43d-4a90-bf37-7ab02f971eb6.png)
 
+だいたい、[daradarach](https://www.twitch.tv/daradarach)に教わりました。
