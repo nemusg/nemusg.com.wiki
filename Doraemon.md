@@ -12,6 +12,9 @@
     - https://www.youtube.com/watch?v=1YPwVOst3ls
     - https://www.youtube.com/watch?v=SR-SZdDf0Xg
 
+- 4番6番に仲間いるとき
+  - https://clips.twitch.tv/FunRelievedCarabeefWholeWheat-R6_6okX8N98orjW9
+
 ## プレイ動画
 
 - ドラえもんRTA 13:07 https://www.twitch.tv/videos/1058135288
