@@ -12,8 +12,13 @@
     - https://www.youtube.com/watch?v=1YPwVOst3ls
     - https://www.youtube.com/watch?v=SR-SZdDf0Xg
 
+その他
+
 - 4番6番に仲間いるとき
   - https://clips.twitch.tv/FunRelievedCarabeefWholeWheat-R6_6okX8N98orjW9
+
+- ブルロボに2発撃っちゃって避けられたとき
+  - https://clips.twitch.tv/WanderingPopularPancakeSaltBae-t0Ge7b-eF0bx2Yk_
 
 ## プレイ動画
 
