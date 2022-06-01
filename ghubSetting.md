@@ -36,3 +36,9 @@
 
 ![](https://github.com/nemusg/nemusg.com/wiki/images/ghub/ghub-apex1.png)
 ![](https://github.com/nemusg/nemusg.com/wiki/images/ghub/ghub-apex2.png)
+
+
+## しばらく触ってないとスリープになり一時的にDPIが狂う問題
+
+- [マウスのスリープ復帰時のG HUBの挙動への対処](https://r7kamura.com/articles/2022-01-16-ghub-dpi-after-sleep)
+  - G502 LIGHTSPEED でもオンボードメモリモードを一瞬オンにすることで改善しました。
