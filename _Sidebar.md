@@ -95,6 +95,7 @@
 - [[PUBG]]
 - [[Splatoon2]]
 - [[The Tower of Druaga]]
+- [[Torneko no Daibouken]]
 - [メルプールランドStories](melpoolLandStories)
 - [所さんのまもるもせめるも](tokorosan)
 - [不思議のダンジョン](mystery)
