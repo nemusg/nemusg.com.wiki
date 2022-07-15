@@ -218,7 +218,7 @@ Raidsタブの「Message」を`!raid {user}`に変更します。
 - OBSで読み込む
   - 音量が大きすぎる場合、フィルタ > ゲイン で一律の調整は可能
 
-FIY : [【Twitch】!soを強化！　シャウトアウトした時に対象者のクリップをランダムで再生する方法 | Bevy of Streamers | ストリーマーの拠り所となるコミュニティ](https://bevyofstreamers.net/archives/244)
+FYI : [【Twitch】!soを強化！　シャウトアウトした時に対象者のクリップをランダムで再生する方法 | Bevy of Streamers | ストリーマーの拠り所となるコミュニティ](https://bevyofstreamers.net/archives/244)
 
 
 ## まだ試してないこと
