@@ -2,6 +2,10 @@
 
 [Twitch](https://www.twitch.tv/nemusg/)でやっている設定など
 
+----------------
+ - [soコマンドを使って他の配信者を紹介する](#soコマンドを使って他の配信者を紹介する)
+----------------
+
 ## 初期設定
 
 ### 2PC配信のための準備
@@ -188,7 +192,7 @@ Geforce Experience などだとOBSが取り込んでくれないので、MSI Aft
 参考 : [【MSI Afterburner】PCゲームでfps（フレームレート）表示 - PCGAME的関係](https://pcgametekikankei.net/archives/037.html)
 
 
-### !so コマンドを使って他の配信者を紹介する
+### !soコマンドを使って他の配信者を紹介する
 
 #### !so コマンドを使えるようにする
 
@@ -211,7 +215,7 @@ Raidsタブの「Message」を`!raid {user}`に変更します。
 （参考）[Twitchでレイドされたときに自動でお礼と宣伝をする方法 - なおさんのRTAブログ](https://naosan-rta.hatenablog.com/entry/2022/02/27/113227)
 
 
-#### !soコマンドでランダムクリップを再生できるようにする
+#### soコマンドでランダムクリップを再生できるようにする
 
 - https://www.twitch.guru/ のCONNECTを押してログイン
 - [Shout Out Player](https://www.twitch.guru/tools/soclip.html)を開き、ブラウザソースURLを入手する
