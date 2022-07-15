@@ -188,6 +188,38 @@ Geforce Experience などだとOBSが取り込んでくれないので、MSI Aft
 参考 : [【MSI Afterburner】PCゲームでfps（フレームレート）表示 - PCGAME的関係](https://pcgametekikankei.net/archives/037.html)
 
 
+### !so コマンドを使って他の配信者を紹介する
+
+#### !so コマンドを使えるようにする
+
+https://nightbot.tv/commands/custom で以下のコマンドを追加する。`!so` じゃなくてもヨシ。
+
+```
+$(twitch $(touser) "{{game}} を配信していた {{displayName}} さんを是非フォローしてください！ {{url}}")
+```
+
+#### raidしてもらったときに自動でお礼と宣伝をする
+
+nightbotで下記コマンドを `!raid` とかで作っておく。
+
+```
+$(twitch $(eval a="$(query)"; b=a.match(/\((.+)\)/); if(b==null){c=a;}else{c=b[1];} c) "raidありがとうございます！{{displayName}} さんは {{game}} をプレイしていました！ {{url}}")
+```
+
+[streamelements](https://streamelements.com/dashboard) > Chatbot > Modules > Chat Alerts
+Raidsタブの「Message」を`!raid {user}`に変更します。
+（参考）[Twitchでレイドされたときに自動でお礼と宣伝をする方法 - なおさんのRTAブログ](https://naosan-rta.hatenablog.com/entry/2022/02/27/113227)
+
+
+#### !soコマンドでランダムクリップを再生できるようにする
+
+- https://www.twitch.guru/ のCONNECTを押してログイン
+- [Shout Out Player](https://www.twitch.guru/tools/soclip.html)を開き、ブラウザソースURLを入手する
+- OBSで読み込む
+  - 音量が大きすぎる場合、フィルタ > ゲイン で一律の調整は可能
+
+FIY : [【Twitch】!soを強化！　シャウトアウトした時に対象者のクリップをランダムで再生する方法 | Bevy of Streamers | ストリーマーの拠り所となるコミュニティ](https://bevyofstreamers.net/archives/244)
+
 
 ## まだ試してないこと
 
