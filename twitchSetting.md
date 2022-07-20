@@ -210,10 +210,10 @@ nightbotで下記コマンドを `!raid` とかで作っておく。
 $(twitch $(eval a="$(query)"; b=a.match(/\((.+)\)/); if(b==null){c=a;}else{c=b[1];} c) "raidありがとうございます！{{displayName}} さんは {{game}} をプレイしていました！ {{url}}")
 ```
 
-[streamelements](https://streamelements.com/dashboard) > Chatbot > Modules > Chat Alerts
-Raidsタブの「Message」を`!raid {user}`に変更します。
-（参考）[Twitchでレイドされたときに自動でお礼と宣伝をする方法 - なおさんのRTAブログ](https://naosan-rta.hatenablog.com/entry/2022/02/27/113227)
-
+- [streamelements](https://streamelements.com/dashboard) > Chatbot > Modules > Chat Alerts
+- Raidsタブの「Message」を`!raid {user}`に変更します。
+  -（参考）[Twitchでレイドされたときに自動でお礼と宣伝をする方法 - なおさんのRTAブログ](https://naosan-rta.hatenablog.com/entry/2022/02/27/113227)
+- SteamElementsの利用が初めての場合は、[Streamelements導入](https://kuiha.dev/streamelements/)を参考にBOTをチャンネルにJOINさせておく。
 
 #### soコマンドでランダムクリップを再生できるようにする
 
