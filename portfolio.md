@@ -19,7 +19,7 @@
 
 - https://matchbox.work/
   - sample : https://o.matchbox.work/TSUCHIYASHO
-  - 割りと採用サービス寄りのなにか。なので履歴書登録とかがある。
+  - 割りと採用サービス寄りのなにか。なので履歴書登録とかがある。（他のもそうなのかもしれないが）
 
 ### dribbble（ドリブル）
 
