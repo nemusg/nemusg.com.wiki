@@ -8,6 +8,7 @@
 
 - [X] `完了` すべてのページを英語URLにリネームする
 - [ ] `未着手` [EOL](https://www.movabletype.jp/life_cycle_policy.html)した movabletype 6 の廃止
+- [ ] `未着手` movabletype7 に TwoFactorAuthenticationプラグイン の導入
 
 ## 2021年にやること
 
@@ -17,7 +18,6 @@
 - [X] `完了` nemusg.com の移行（MT本体にサブドメイン使ってるから結構厄介...）
 - [X] `完了` ドメイン切り替え
 - [X] `完了` movabletype 6 の再設置 （MT7も並行で設置）
-- [ ] `未着手` movabletype TwoFactorAuthenticationプラグイン の導入
 - [X] `完了` peca.nemusg.com を WIKIWIKIに移行
 
 ### 出費
