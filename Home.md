@@ -7,6 +7,7 @@
 ## 2022年にやること
 
 - [X] `完了` すべてのページを英語URLにリネームする
+- [ ] `未着手` [EOL](https://www.movabletype.jp/life_cycle_policy.html)した movabletype 6 の廃止
 
 ## 2021年にやること
 
