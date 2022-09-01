@@ -26,3 +26,11 @@
 - https://www.ideaxidea.com/archives/2010/08/countdown_by_jquery.html
 
 最もシンプルな形（だと思う）
+
+
+## ほか（2022年追記）
+
+- https://pqina.nl/flip/
+- https://mgmgblog.com/?p=2595
+- https://ecmemo.net/javascript_sale_cdt
+- https://elfsight.com/ja/countdown-timer-widget/
