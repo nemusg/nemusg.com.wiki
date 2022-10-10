@@ -6,6 +6,7 @@
 - [シルエットデザイン](http://kage-design.com/) 商用フリーで使えるベクターデータ素材サイト 
 - [イラストAC](http://www.ac-illust.com/) 商用フリー。イラスト素材。
 - [ドット絵ダウンロードサイト DOTOWN](https://dotown.maeda-design-room.net/) 商用フリー。粗ドット素材。
+- [MingCute Icon](https://www.mingcute.com/) 商用利用可能なSVG/PNG/webfontアイコン
 
 ## 軽量spacer.gif
 
