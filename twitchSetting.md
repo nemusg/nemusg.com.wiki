@@ -231,6 +231,8 @@ FYI : [【Twitch】!soを強化！　シャウトアウトした時に対象者�
 
 ## まだ試してないこと
 
+- [ゲーム配信必須！？コントローラーの入力をリアルタイムで表示しよう！ | あむぶろ](https://amblo.info/2019/02/13/how-to-gamepad-viewer/)
+  - [Gamepad Viewer](https://gamepadviewer.com/)
 - [Twitchコメントの読み上げツール「TwitchTalkApp」](https://blog.advbear.cf/p/tta.html)
 - [Apexのオーバーレイ](https://25reinyan25.net/free-overlay-apex-legends-free-twitch-overlay-pack-for-streaming/)の利用
 - [StreamControl](https://qiita.com/Anaakikutsushit/items/27948a73010cd2dfedb0) 面白そうだけど対戦ゲームあまりしない問題
