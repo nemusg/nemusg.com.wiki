@@ -97,6 +97,7 @@
 - [[Splatoon2]]
 - [[The Tower of Druaga]]
 - [[Torneko no Daibouken]]
+- [[Retrofreak]]
 - [メルプールランドStories](melpoolLandStories)
 - [所さんのまもるもせめるも](tokorosan)
 - [不思議のダンジョン](mystery)
