@@ -24,9 +24,10 @@
 - [responsivepx](http://kachibito.net/sample/remy-responsivepx/) レスポンシブデザインの確認
 - [krzm.jp - 画面サイズチェック](https://krzm.jp/test/)
 
-## その他
+## 音
 
-- [Vocali.se](https://vocali.se/en) 音楽と音声の分離ツール
+- [ボーカル リムーバー](https://vocalremover.org/ja/) 音楽と音声の分離ツール
+- [Vocali.se](https://vocali.se/en) 音楽と音声の分離ツール2
 
 <!--
 ## プレゼンテーション
@@ -40,6 +41,7 @@
 - [TinyPNG](https://tinypng.com/)
 - [画像圧縮ツール あっしゅくま（´(ｪ)｀）](https://imguma.com/)
 - [画像や写真のサイズを変更 : オンラインイメージエディタ PEKO STEP](https://www.peko-step.com/tool/resize.html)
+- [画像サイズ変更ツール](https://saruwakakun.com/tools/image-resize/)
 - [ゲーミング画像ジェネレーター](https://gaming-generator.netlify.app/)
 
 ## コード
