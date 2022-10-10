@@ -1,4 +1,15 @@
-2018年後半ぐらいに導入したときのメモ
+[wordpressとMT、どこで差がついたんだ...](https://trends.google.co.jp/trends/explore?date=2005-01-01%202022-07-22&geo=JP&q=wordpress,movabletype)
+
+# WordPress5.9～6の変更点
+
+- [WordPress5.9での変更点について - OPENCAGE](https://open-cage.com/wordpress5_9-review/)
+- [【新機能を解説】WordPress 6.0で何が変わったのか。 | ワードプレステーマTCD](https://tcd-theme.com/2022/05/wordpress6-0.html)
+
+余談
+
+- [WordPress / Vue(Nuxt.js) / React(Next.js)の3つの方法でWebサイト構築してみたメモ](https://zenn.dev/kote2/articles/eac7f15443265c)
+
+# 2018年後半ぐらいに導入したときのメモ
 
 ## WordPress初期設定
 
