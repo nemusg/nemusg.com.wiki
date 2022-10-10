@@ -225,6 +225,10 @@ $(twitch $(eval a="$(query)"; b=a.match(/\((.+)\)/); if(b==null){c=a;}else{c=b[1
 FYI : [【Twitch】!soを強化！　シャウトアウトした時に対象者のクリップをランダムで再生する方法 | Bevy of Streamers | ストリーマーの拠り所となるコミュニティ](https://bevyofstreamers.net/archives/244)
 
 
+### BOT対策
+
+- [SeryBot](https://scrapbox.io/twitch/How_to_use_Sery_Bot) でフォローボットを自動BANする
+
 ## まだ試してないこと
 
 - [Twitchコメントの読み上げツール「TwitchTalkApp」](https://blog.advbear.cf/p/tta.html)
