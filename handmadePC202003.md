@@ -24,7 +24,7 @@
   - [MSI GeForce GTX 1050 Ti 4GT LP](https://www.amazon.co.jp/dp/B01MXYDHJH/)
     - これでNVIDIAドライバーを最新にすることができるようになった。
 
-Twitchが「Legacy Twitch API v5」を廃止したため、OBSバージョンを27.2.x 以降にする必要がある（[参考](https://style1925.hateblo.jp/entry/obs-twitch-legacy-api-v5-shutdown)）も関係した気がしたが因果関係を忘れた。
+OBS27.2.xかつNVIDIAドライバーが古い場合、エンコードが激重になる問題があったうえに、Twitchが「Legacy Twitch API v5」を廃止したため、OBSバージョンを27.2.x 以降にする必要がある（[参考](https://style1925.hateblo.jp/entry/obs-twitch-legacy-api-v5-shutdown)）も発生したため実質的にGT730などのグラフィックボードは配信エンコードには使い物にならなくなった。
 
 ## （2020/3/19）ビデオカードの変更
 
