@@ -1,5 +1,9 @@
 # Photoshop
 
+## GIFアニメーション
+
+- [Photoshop CS3講座:GIFアニメーションの作成](http://www.fmod.jp/tutcs3/tut012/tut012.html)
+
 ## 移行
 
 - アクションの移行
