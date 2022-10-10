@@ -24,6 +24,10 @@
 - [responsivepx](http://kachibito.net/sample/remy-responsivepx/) レスポンシブデザインの確認
 - [krzm.jp - 画面サイズチェック](https://krzm.jp/test/)
 
+## その他
+
+- [Vocali.se](https://vocali.se/en) 音楽と音声の分離ツール
+
 <!--
 ## プレゼンテーション
 
