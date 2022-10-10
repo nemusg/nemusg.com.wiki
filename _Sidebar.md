@@ -11,7 +11,7 @@
 - [[gzip]]
 - [[HTML]]
 - [HTML_here症候群](hereSyndrome)
-- [iPadIllust]
+- [[iPadIllust]]
 - [[JavaScript_datarangepicker.js]]
 - [[JavaScript_moment.js]]
 - [[JavaScript_jQuery]]
