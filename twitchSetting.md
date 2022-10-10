@@ -231,6 +231,7 @@ FYI : [【Twitch】!soを強化！　シャウトアウトした時に対象者�
 
 ## まだ試してないこと
 
+- [Home - Antler&Wool on Wing](https://antlerandwoolonwings.jimdofree.com/) アニロイの配信素材
 - [ゲーム配信必須！？コントローラーの入力をリアルタイムで表示しよう！ | あむぶろ](https://amblo.info/2019/02/13/how-to-gamepad-viewer/)
   - [Gamepad Viewer](https://gamepadviewer.com/)
 - [Twitchコメントの読み上げツール「TwitchTalkApp」](https://blog.advbear.cf/p/tta.html)
