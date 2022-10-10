@@ -1,5 +1,12 @@
 # 植物
 
+## 大葉（シソ）
+
+- https://trend-neta.com/sisosaibai
+- https://greensnap.jp/article/10276
+- https://soratohana.com/aojisohatuga20210504/
+
+
 ## タラノキ
 
 - メルカリで500円で苗を購入
