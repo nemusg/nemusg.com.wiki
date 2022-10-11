@@ -9,7 +9,8 @@
 - [X] `完了` すべてのページを英語URLにリネームする
 - [ ] `未着手` [EOL](https://www.movabletype.jp/life_cycle_policy.html)した movabletype 6 の廃止
 - [ ] `未着手` movabletype7 に TwoFactorAuthenticationプラグイン の導入
-- [ ] `未着手` 練習用 wordpress の導入
+- [X] `完了` 練習用 wordpress の導入
+- [ ] `未着手` アイコン表示対応（shutterstock素材購入）
 
 ## 2021年にやること
 
