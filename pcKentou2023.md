@@ -1,4 +1,4 @@
-
+性能比較したいときは https://www.userbenchmark.com/ を使ったらいいと思います。
 
 - パソコン工房のPCわりとよさそう
   - i5-12400 / RTX3050 8GB / 500GB M.2 SSD /16GB
