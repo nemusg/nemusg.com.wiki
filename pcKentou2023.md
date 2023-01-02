@@ -11,7 +11,7 @@
 - もつどのPC
   - i7-10700F/ RTX3060Ti / 512GB SSD+2TB HDD /32GB
   - https://jp.ext.hp.com/desktops/personal/envy_te01_1000/kakaku/?jumpid=st_cn_p_af_kkc
-  - ケースがおしゃ
+  - ケースがおしゃ。売り切れてて多分ちょっと前の相場
 - バカンダ高級PC
   - i7-13700KF/ RTX3070Ti 8GB / 1TB M.2 SSD /32GB
   - https://twitter.com/bakanda_peer/status/1596149576125120512
