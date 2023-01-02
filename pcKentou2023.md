@@ -1,5 +1,8 @@
 性能比較したいときは https://www.userbenchmark.com/ を使ったらいいと思います。
 
+- とんからりんどのおすすめのゲーミングノートPC
+  - https://www.ark-pc.co.jp/bto/customizer/?pc_id=2249
+  - メモリ8GBを16GBにすればOKそう
 - パソコン工房のPCわりとよさそう
   - i5-12400 / RTX3050 8GB / 500GB M.2 SSD /16GB
   - https://www.pc-koubou.jp/products/detail.php?product_id=919895&pre=nhe_h06
