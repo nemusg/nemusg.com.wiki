@@ -5,7 +5,7 @@
   - メモリ8GBを16GBにすればOKそう
   - デスクトップがいいならこれが同じぐらいのスペック（[i5-11400H vs i5-12400](https://cpu.userbenchmark.com/Compare/Intel-Core-i5-12400-vs-Intel-Core-i5-11400H/4122vsm1575224) はさすがにデスクトップのほうが3割つよい）
      - https://www.pc-koubou.jp/products/detail.php?product_id=942543&ref=geforce_rtx3050_style_desk
-- パソコン工房のPCわりとよさそう
+- パソコン工房のPCわりとよさそう（↑とほぼ同じだなーケースしか違わないのでは）
   - i5-12400 / RTX3050 8GB / 500GB M.2 SSD /16GB
   - https://www.pc-koubou.jp/products/detail.php?product_id=919895&pre=nhe_h06
 - もつどのPC
