@@ -107,6 +107,7 @@
 
 ### PC
 
+- [[pcKentou2023]]
 - [202005_母用PC](mothersPC202005)
 - [202004_子供用PC](kidsPC202004)
 - [202003_自作PC](handmadePC202003)
