@@ -15,3 +15,5 @@
 - バカンダ高級PC
   - i7-13700KF/ RTX3070Ti 8GB / 1TB M.2 SSD /32GB
   - https://twitter.com/bakanda_peer/status/1596149576125120512
+- はつしおさんが買ったやつ。クジで決めたらしい。
+  - https://www.amazon.co.jp/dp/B09TVPN5GR/
