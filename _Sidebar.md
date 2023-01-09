@@ -118,6 +118,7 @@
 
 ### その他
 
+- [出費](expense)
 - [冷蔵庫検討](refrigerator)
 - [植物](plant)
 - [PC用モニター](monitor)
