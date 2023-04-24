@@ -8,7 +8,7 @@
 |OS|[Windows 10](https://store.shopping.yahoo.co.jp/sgit/win10pro-new.html)|流用|
 |CPU|[Intel Core i5 9600K](https://www.amazon.co.jp/dp/B07HHLX1R8)|28,263|
 |CPUクーラー|[白虎弐 SCBYK-2000I](https://amzn.to/2PdC7rH)|2,923|
-|マザーボード|[ASUS Intel H370](https://www.amazon.co.jp/dp/B07BSGMJJ4/ref=as_li_ss_il?tag=b005rd2-22)|10,591|
+|マザーボード|[ASUS Intel H370-A](https://www.amazon.co.jp/dp/B07BSGMJJ4/ref=as_li_ss_il?tag=b005rd2-22)|10,591|
 |メモリ|[シリコンパワー DDR4-2666(PC4-21300) 8GB×2枚](https://www.amazon.co.jp/dp/B07F2MJCRY/ref=as_li_ss_il?tag=b005rd2-22)|8,990|
 |SSD|[シリコンパワー SSD 512GB SP512GBSS3A55S25](https://amzn.to/2GX21wb)|8,280|
 |ビデオカード|[NE6206S018P2-1160A (GeForce RTX2060 SUPER DUAL 8GB) ](https://www.dospara.co.jp/5shopping/detail_parts.php?bg=1&br=31&sbr=213&ic=460861&ft=RTX2060+SUPER&lf=0)|43,890|
