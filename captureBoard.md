@@ -19,12 +19,19 @@
      - C988 の AUX OUT（パススルー）と PCの ライン入力（青いやつ）を[オーディオケーブル](https://amzn.to/3uAt4nJ)でつなぐ
      - OBSのC988のプロパティで「音声デバイス : ライン入力（Realtek High Definition Audio）」を選択
 
-iPadなどの映像を映すためにHDCPを解除したい
+iPadなどの映像を映すためにHDCPを解除したい（上手く行かない）
 
   - [RECentral4](https://www.avermedia.co.jp/product-detail/RECentral_4)をダウンロードしてインストールする
   - RECentral 4を起動して左上の設定をクリック
   - キャプチャーデバイスの【Live Gamer HD 2】をクリック
   - HDCPタブを選択して「HDCP検出機能」をオフにする
+
+音が出ない
+
+ - RECentral4では音が出るがOBSで音が出ない
+ - コントロール パネル > ハードウェアとサウンド > サウンド > 録音 > ライン入力のプロパティで「このデバイスを聴く」にチェックを入れたら音は出るようになる
+    - が、前はこれをやらなくても音が出ていたんだよなあ。これだとOBSを起動していなくても音がなってしまう。
+
 
 ## Y&H HDMIキャプチャカード
 
