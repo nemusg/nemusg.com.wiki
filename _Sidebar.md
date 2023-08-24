@@ -88,6 +88,7 @@
 - [[Apex Legends]]
 - [[Crypt of the NecroDancer]]
 - [[Doraemon]]
+- [[Doraemon Green]]
 - [[Minecraft]]
 - [[Megaman]]
 - [[MegamanX]]
