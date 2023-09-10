@@ -33,8 +33,7 @@ iPadなどの映像を映すためにHDCPを解除したい（上手く行かな
     - が、前はこれをやらなくても音が出ていたんだよなあ。これだとOBSを起動していなくても音がなってしまう。
  - 【対策B】OBSで音声キャプチャデバイスを1個追加してライン入力を選択する。もしかしたらこの方が遅延が少ないかも？
  - 【対策C】[WindowsUpdateが原因](https://twitter.com/kyoukei100/status/1636696146809856002)。デバイスマネージャーから「AcerMedia Live Gamer HD2」を探して「デバイスのアンインストール」を選択する。その後OS再起動で自動でデバイスは再インストールされる。もし再インストールされない場合は[ファームウェア](https://www.avermedia.co.jp/product-detail/GC570#download)を手動でインストールするといいかも。再インストールで不具合は解消される。
- - 【対策D】上記いずれでも上手く行かなかった場合はこちら [youtube](https://www.youtube.com/shorts/UZ32Ztb46QQ)
-    - 
+ - 【対策D】上記いずれでも上手く行かなかった場合はこちら [youtube](https://www.youtube.com/watch?v=UZ32Ztb46QQ)
 
 ## Y&H HDMIキャプチャカード
 
