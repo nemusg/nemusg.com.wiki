@@ -35,6 +35,9 @@ iPadなどの映像を映すためにHDCPを解除したい（上手く行かな
  - 【対策C】[WindowsUpdateが原因](https://twitter.com/kyoukei100/status/1636696146809856002)。デバイスマネージャーから「AcerMedia Live Gamer HD2」を探して「デバイスのアンインストール」を選択する。その後OS再起動で自動でデバイスは再インストールされる。もし再インストールされない場合は[ファームウェア](https://www.avermedia.co.jp/product-detail/GC570#download)を手動でインストールするといいかも。再インストールで不具合は解消される。
  - 【対策D】上記いずれでも上手く行かなかった場合はこちら [youtube](https://www.youtube.com/watch?v=UZ32Ztb46QQ)
 
+対策C手順
+![名称未設定-1](https://github.com/nemusg/nemusg.com/assets/13298452/8481d775-d751-4d90-8817-6f968711cdfa)
+
 ## Y&H HDMIキャプチャカード
 
 Switch配信用に[Amazon](https://amzn.to/30GOQXc)で686円で買った。発売元 Bonne-JP なので非正規品、®ついてない。
