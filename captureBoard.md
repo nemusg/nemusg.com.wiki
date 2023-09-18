@@ -60,7 +60,7 @@ Switch配信用に[Amazon](https://amzn.to/30GOQXc)で686円で買った。発�
 - HDMI分配器も[Amazon](https://amzn.to/3lixY0L)で買いました。910円。
 - 分配した映像をPCモニタに接続しています。
 
-![](https://github.com/nemusg/nemusg.com/wiki/images/capture/hdmi-sp.jpg)
+![hdmi-sp2](https://github.com/nemusg/nemusg.com/assets/13298452/cbf043fb-ed81-4770-b34c-72e51e570e13)
 
 ### 映像が映らない・音が出ない場合の対処
 
