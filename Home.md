@@ -2,3 +2,5 @@
 
 https://note.nemusg.com/
 に移行中
+
+'code' aaaa
