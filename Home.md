@@ -4,3 +4,5 @@ https://note.nemusg.com/
 に移行中
 
 'code' aaaa
+- [X] `完了` すべてのページを英語URLにリネームする
+- [X] `完了` すべてのページを英語URLにリネームする
