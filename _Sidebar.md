@@ -1,26 +1,3 @@
-### 設定
-
-- [Atom設定](atomSetting)
-- [Chromecast設定](chromecastSetting)
-- [DNS設定](dnsSetting)
-- [EmEditor設定](emEditorSetting)
-- [GHUB設定](ghubSetting)
-- [Git設定](gitSetting)
-- [hosts設定](hostsSetting)
-- [iPhone設定](iphoneSetting)
-- [MacOS設定](macSetting)
-- [Mac_Alfred](alfred)
-- [Mac_入力機器](macInput)
-- [Mac_その他](macEtc)
-- [Mac PaperCutMFの削除](paperCutMF)
-- [UserAgent設定](userAgentSetting)
-- [Twitch配信設定](twitchSetting)
-- [Peercast配信設定](peercastSetting)
-- [SublimeText設定](sublimeTextSetting)
-- [Windows10設定](windows10Setting)
-- [Windows10_アップグレード](windows10Upgrade)
-- [Windows10_再インストール](windows10Install)
-
 ### ゲーム
 
 - [[AutoSplitHelper]]
