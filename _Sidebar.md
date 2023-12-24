@@ -1,23 +1,3 @@
-### Web
-
-- [ウェブフォント](webFont)
-- [エラーページ](errorPage)
-- [カラム固定](columnFixed)
-- [コマンド](command)
-- [サイト監視](monitoring)
-- [スマホ対応](smartphone)
-- [ソーシャルボタン](socialButton)
-- [ソースのハイライト表示](highlight)
-- [タスク管理](taskManagement)
-- [ドメイン移管](domainTransfer)
-- [パララックス](parallax)
-- [ポートフォリオ](portfolio)
-- [ユーザビリティ](usability)
-- [レスポンシブ](responsive)
-- [正規表現](regularExpressions)
-- [多言語化](m17n)
-- [負荷テスト](stressTest)
-
 ### 設定
 
 - [Atom設定](atomSetting)
