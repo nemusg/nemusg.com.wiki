@@ -1,20 +1,5 @@
-
-
-### PC
-
-- [[pcKentou2023]]
-- [202005_母用PC](mothersPC202005)
-- [202004_子供用PC](kidsPC202004)
-- [202003_自作PC](handmadePC202003)
-- [201303_自作PC](handmadePC201303)
-- [201004_自作PC](handmadePC201004)
-- [自作PCメモ](handmadePC)
-- [[Windows7]]
-
 ### その他
 
-- [出費](expense)
-- [冷蔵庫検討](refrigerator)
 - [植物](plant)
 - [PC用モニター](monitor)
 - [Switchコントローラー](switchController)
