@@ -1,28 +1,4 @@
-### ゲーム
 
-- [[AutoSplitHelper]]
-- [[OBS Virtualcam]]
-- [[Age of Empires 2]]
-- [[Apex Legends]]
-- [[Crypt of the NecroDancer]]
-- [[Doraemon]]
-- [[Doraemon Green]]
-- [[Minecraft]]
-- [[Megaman]]
-- [[MegamanX]]
-- [[MegamanHack]]
-- [[Megamari]]
-- [[PUBG]]
-- [[Splatoon2]]
-- [[The Tower of Druaga]]
-- [[Torneko no Daibouken]]
-- [[Retrofreak]]
-- [[Valkyrie Profile]]
-- [メルプールランドStories](melpoolLandStories)
-- [所さんのまもるもせめるも](tokorosan)
-- [不思議のダンジョン](mystery)
-- [古いRTA用メモ](RTA)
-- [ゲーム配信ガイドライン](gameGuidelines)
 
 ### PC
 
