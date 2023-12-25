@@ -1,4 +1,4 @@
-- [sagyouba]
+- [[sagyouba]]
 
 ### その他
 
