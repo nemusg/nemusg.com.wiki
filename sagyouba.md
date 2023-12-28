@@ -27,6 +27,7 @@
 ## WebService
 
 - https://www.canva.com/ja_jp/create/thumbnails/ サムネイルとかが作りやすい
+-- https://www.canva.com/ja_jp/learn/commercial-use/
 - https://vocalremover.org/ja/ 歌声と音楽を分離してくれる
 - [PDFファイルの解像度（dpi）を確認する方法 – invox電子帳簿保存
 ](https://invox.jp/storage/pdf-dpi)
