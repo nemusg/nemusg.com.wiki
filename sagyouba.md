@@ -35,7 +35,8 @@
 - [Notionで稼働・勤務・作業・勉強・睡眠など時間を管理したい](https://www.fuwamaki.com/article/434)
 - [スプレッドシートのチェックボックス選択でセルの色を変更する方法 | Hep Hep!](https://hep.eiz.jp/google-spreadsheet-checkbox-color/)
 - [SNSのGoogleトレンド](https://trends.google.co.jp/trends/explore?date=today%201-m&geo=JP&q=Bluesky,Threads,Mastodon,Misskey,Twetch&hl=ja) Bluesky,Threads,Mastodon,Misskey,Twetch のトレンド比較
-- 
+- [Googleスプレッドシートで無料でできる青色申告【e-tax確定申告】【複式簿記】｜さがみ](https://note.com/sagami1991/n/n744e375d45bb)
+- https://validator.schema.org/ 構造化マークアップの確認
 
 ## Web
 
@@ -85,14 +86,23 @@
 - [RTX 4060とRTX 3060 Tiどっちがいい？【実際にベンチマーク性能比較】 | ちもろぐ](https://chimolog.co/bto-gpu-rtx-4060/) RTX4060が微妙だという話
 - [【AVerMedia C988 レビュー】最高の安定性！内蔵型キャプチャーボードC988は低遅延で生配信にもおすすめ！ - さっさん部ログ](https://www.sassanblog.com/entry/C988-1) HDCPの無効化手順など、マニュアルより分かりやすかった
 - [モニター調整のためのページ -- 画面を最適な状態にするために --](http://www.takoland.com/entrance/monitor_setting.htm)
+- [DELL S2721DGF レビュー：WQHD@165Hzモニターの最強格 | ちもろぐ](https://chimolog.co/bto-gaming-monitor-s2721dgf/) 今使ってるモニタ
+-- https://howalab.com/dell-s2721dgf-failure/ 壊れたとき用
+
 
 ## Mac
 
 - https://support.apple.com/ja-jp/101578 古いOSを再インストールするとき
-- https://support.apple.com/kb/SP828?locale=ja_JP ほしい
+- https://support.apple.com/kb/SP828?locale=ja_JP iPadほしい
+-- https://www.ipad-hikaku.com/series.html iPad比較用
 - [iCloudバックアップ・次回作成時のサイズが減らない！ - keiyoboy blog(^o^)](https://blog.goo.ne.jp/keiyoboy/e/f3796124a62bace4ca3ae5ba99e1f013) これでもiCloudバックアップのファイルが謎の虚無を数GB作っていて、どうにもならなかったのでiOS初期化して解決しました。
+- https://outlook.aptrust.net/fix-mac-external-display-flikering/ Macを繋いでいるモニタがチラついて困ったけどどう解決したか覚えてない
+- https://qiita.com/hashimotoryoh/items/cc7650e10b8159a42724 Macの通知の表示時間が早すぎて困っているが今のOSでこれは設定できなかった
+-- https://discussionsjapan.apple.com/thread/252703078?sortBy=best
 
 ## その他
 
 - [インビザライン - Google検索](https://www.google.com/search?client=firefox-b-d&q=%E3%82%A4%E3%83%B3%E3%83%93%E3%82%B6%E3%83%A9%E3%82%A4%E3%83%B3#ip=1) おすすめの矯正らしい。うちはまだできない。
 - [耳管開放症とは？発症後の生活で気をつけたいポイントを解説｜あだち耳鼻咽喉科](https://adachi-ent.or.jp/column/1324/)
+- https://www.ideco-koushiki.jp/simulation/
+- 
