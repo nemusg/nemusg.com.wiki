@@ -44,6 +44,7 @@
 -- https://softantenna.com/blog/whispy-announce/
 - https://gs.statcounter.com/ ブラウザシェアとか調べれるやつ
 - [オフラインで Google ドライブのファイルを使用する - パソコン - Google ドライブ ヘルプ](https://support.google.com/drive/answer/2375012?hl=ja&co=GENIE.Platform%3DDesktop#zippy=%2Cgoogle-%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%82%B9%E3%83%97%E3%83%AC%E3%83%83%E3%83%89%E3%82%B7%E3%83%BC%E3%83%88%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89%E3%82%92%E3%82%AA%E3%83%95%E3%83%A9%E3%82%A4%E3%83%B3%E7%94%A8%E3%81%AB%E4%BF%9D%E5%AD%98%E3%81%99%E3%82%8B%2Cgoogle-%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%82%B9%E3%83%97%E3%83%AC%E3%83%83%E3%83%89%E3%82%B7%E3%83%BC%E3%83%88%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89%E3%82%92%E3%82%AA%E3%83%95%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%A7%E9%96%8B%E3%81%8F)
+- https://www.star.ne.jp/free/ 珍しい無料レンタルサーバー。スマホの広告がどんなものかにもよるが良いかも。
 
 ## Web
 
@@ -77,11 +78,12 @@
 -- https://poke-holo.simey.me/
 -- https://github.com/codingapple1/gibo/tree/main/foil
 - [Node.jsの開発環境を用意しよう！（Windows）](https://prog-8.com/docs/nodejs-env-win)
-
+- [CSSで「Pre」要素使用でスマートフォンスクロールバー表示する方法 | 便利なデジタル生活](https://digital-life.club/hp/css/css-pre-smartphone-not-work)
 
 ### Pukiwiki
 
 - [twitter_embed.inc.php](https://pukiwiki.sourceforge.io/?plugin=related&page=%E8%87%AA%E4%BD%9C%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%2Ftwitter_embed.inc.php)
+- [PukiWiki非公式インストーラー](https://pukiwiki.pitan76.net/?8bb1ad1df1)
 
 ## Game
 
@@ -90,12 +92,15 @@
 -- http://ultima.world.coocan.jp/ultima3fc/ 攻略サイト
 - [シムシティ2000攻略 「Windows7以降でシムシティ2000を動作させる」](http://sc2.s27.xrea.com/sc2/tips/x64.html)
 - [【ドラクエ2】攻略マップ 世界地図(ワールドマップ)｜極限攻略](https://kyokugen.info/dq2/dq2_map0.html)
+- [モンスターメダル - Wii/GBC/SFC対応DQ3](https://ffdq-kouryaku.com/dq3/monster3.html)
+
 
 ## Retro
 
 - http://infoseek_rip.g.ribbon.to/like98.hp.infoseek.co.jp/emu/neko3.html MS-DOS関連。結局できてない。
 - https://j02.nobody.jp/jto98/n_desk_disk/pcat12f.htm フロッピーディスクの1.2MBフォーマット
 - [SuperDepth を Windows 10 64bit環境にインストールしてみた - Windows 2000 Blog](http://blog.livedoor.jp/blackwingcat/archives/2006301.html)
+- [薄型PS2からBIOSを吸い出す方法　吸い出したBIOSはPS1エミュDuckStationでも利用可能 - ゆきおの家](https://tyatani-yukio.hatenablog.com/entry/2022/09/22/)
 
 ## DIY
 
@@ -104,6 +109,7 @@
 ## Sozai
 
 - https://pixelarttown.net/
+- [効果音・音声・BGM 素材 🔊 プロ生](https://sounds.pronama.jp/)
 
 ## Twitch
 
@@ -111,13 +117,17 @@
 - [OBS Studio 28、29.1 プラグイン対応状況](https://www.kilinbox.net/2022/08/obs-studio-28x.html)
 - [github895439/twitch_ff_check](https://github.com/github895439/twitch_ff_check)
 - [VtubeStudioのアイテム機能を使ってみよう！｜だがおん｜note](https://note.com/dagaon/n/ndba1578d8928)
+- https://clipr.xyz/ 
+- [超簡単にOBSで全画面モザイクとぼかしをかける方法](https://zenn.dev/meziro/articles/2c161224a3f5dd)
 
 ## PC
 
 - [PCメーカーの中の人「言うの勇気いりますが、これはガチです」ハイエンドPCはここ数年でもなかなか無いくらい「買い時」らしい - Togetter](https://togetter.com/li/2185705)
 - [RTX 4060とRTX 3060 Tiどっちがいい？【実際にベンチマーク性能比較】 | ちもろぐ](https://chimolog.co/bto-gpu-rtx-4060/) RTX4060が微妙だという話
+- [RTX 4070を自腹レビュー & 比較ベンチマーク：意外と替えがきく性能･･･ | ちもろぐ](https://chimolog.co/bto-gpu-rtx-4070/)
 - [【AVerMedia C988 レビュー】最高の安定性！内蔵型キャプチャーボードC988は低遅延で生配信にもおすすめ！ - さっさん部ログ](https://www.sassanblog.com/entry/C988-1) HDCPの無効化手順など、マニュアルより分かりやすかった
 -- [AVerMedia C988 で任天堂Switchの音が出ない！「現在利用できません」からの復旧方法](https://turedure0725.blog.fc2.com/blog-entry-502.html)
+-- [キャプチャーボードで音が出ない方へ　Live Gamer HD2 C988　【個人的に欲しかった動画】](https://www.youtube.com/shorts/UZ32Ztb46QQ)
 - [モニター調整のためのページ -- 画面を最適な状態にするために --](http://www.takoland.com/entrance/monitor_setting.htm)
 - [DELL S2721DGF レビュー：WQHD@165Hzモニターの最強格 | ちもろぐ](https://chimolog.co/bto-gaming-monitor-s2721dgf/) 今使ってるモニタ
 -- https://howalab.com/dell-s2721dgf-failure/ 壊れたとき用
@@ -126,6 +136,8 @@
 - [『Windows11のクリーンインストール ～古いPCから新しいPCへのライセンス移行～』](https://ameblo.jp/manbo-san/entry-12795722110.html) まだやってない
 -- [TPM 2.0 とは？利用中のPCのTPM2.0が有効なのか調べる方法とTPM2.0を有効化する手順](https://tanweb.net/2021/06/26/41315/)
 - [君は“死ぬほど静かなPC”を使ったことがあるか？自作歴20年の猛者も初体験の領域。これが超静音PCか……  ～サイコム会心の出来の「Silent-Master NEO Z790/D5」はビデオカードまでオリジナル品を搭載](https://pc.watch.impress.co.jp/docs/topic/special/1550230.html)
+- [中古 THIRDWAVE GALLERIA XA7C-R47 160593【ゲーミングPC】 ｜ パソコン通販のドスパラ【公式】](https://www.dospara.co.jp/SBR1391/IC495769.html)
+- https://www.frontier-direct.jp/direct/g/g117192-Nov4/ セールしてたけどページ消えてる
 
 
 ## Mac
@@ -155,3 +167,5 @@
 - [製品仕様 | みてねみまもりGPS](https://mitene.us/gps/spec) 
 - [昇降デスクを3年愛用している私が感じた、「立って作業をすること」と健康についての誤解しやすい2つの点。](https://office-kabu.jp/lifestyle/health/about-standing-desk-01)
 - [シソ｜お手軽家庭菜園｜家庭菜園のススメ｜JAさが　佐賀県農業協同組合](https://jasaga.or.jp/kateisaien/yasai/shiso)
+- [Twitterとかの友達に完全匿名で荷物を送る｜キャンディちゃん](https://note.com/candy_f_milk/n/ncdbb4e9b98d6)
+- [マウスピース矯正装置（インビザライン）【大宮駅2分】大宮SHIN矯正歯科](https://shin-ortho.com/invisalign/)
