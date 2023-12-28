@@ -40,6 +40,8 @@
 - https://validator.schema.org/ 構造化マークアップの確認
 - https://whispy.org/ リリースしてないのに自身がすぐれているとアピールしていて怪しい。警戒する意味でのブックマーク。
 -- https://softantenna.com/blog/whispy-announce/
+- https://gs.statcounter.com/ ブラウザシェアとか調べれるやつ
+
 
 ## Web
 
@@ -69,6 +71,11 @@
 -- [第３回政策評価・行政事業レビュー有識者会議資料 - 20230713_policies_assessment_outline_02.pdf](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/ce0f24e8-f784-43ab-a34d-9bed105ac22b/dd4859bc/20230713_policies_assessment_outline_02.pdf)
 -- [Drupal(ドルーパル)とは？特徴やメリット・デメリットを詳しく解説 | ITコラムdeSPIRAL｜スパイラル株式会社](https://www.pi-pe.co.jp/solution/article/cms-membersite/488/)
 -- [デジタル庁でjQueryが何をしているのか - laiso](https://laiso.hatenablog.com/entry/2023/12/14/184602)
+- https://www.youtube.com/watch?v=YDCCauu4lIk
+-- https://poke-holo.simey.me/
+-- https://github.com/codingapple1/gibo/tree/main/foil
+
+
 
 ### Pukiwiki
 
@@ -134,3 +141,5 @@
 - [失敗しない部屋探しのコツ8選が参考になる→「物件探しは2ヵ月前から」「大島てるは大事」「最初から不動産屋はNG」「内見前にGoogleMap」 - Togetter](https://togetter.com/li/2249417)
 - [整体・骨盤矯正・骨盤調整のカラダファクトリー](https://karada39.com/campaign/ap8/) 使ったことはない
 - [製品仕様 | みてねみまもりGPS](https://mitene.us/gps/spec) 
+- [昇降デスクを3年愛用している私が感じた、「立って作業をすること」と健康についての誤解しやすい2つの点。](https://office-kabu.jp/lifestyle/health/about-standing-desk-01)
+
