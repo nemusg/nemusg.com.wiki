@@ -11,6 +11,7 @@
 - https://filmora.wondershare.co.jp/guide/animation-preset.html 動画編集アプリのマニュアル
 - https://affinity.serif.com/ja-jp/photo/ Adobeのかわり。買ってよかった。
 -- https://d-gogo.com/collections/serif-europe/products/affinity-universal
+- [VSCode Live Shareの使い方をしっかり知る - Qiita](https://qiita.com/irico/items/b67328fdaa2d9a306cba)
 
 ### Figma
 
@@ -19,6 +20,7 @@
 ## WebService
 
 - https://www.canva.com/ja_jp/create/thumbnails/ サムネイルとかが作りやすい
+- https://vocalremover.org/ja/ 歌声と音楽を分離してくれる
 
 ## Web
 
