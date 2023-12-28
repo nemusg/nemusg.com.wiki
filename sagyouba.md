@@ -23,9 +23,11 @@
 - [Figmaで簡単にフローチャートや画面遷移図をつくる方法 | wentz-design.com](https://wentz-design.com/post/figma-connect-with-arrows/)
 - [Figmaで名刺をデザインするための豆知識](https://blog.takanorip.com/posts/2019-11-11_Figma-----------------6a72c4e9498c/) 作ることはできたが、パプリでそのまま入稿することはできなかった。（結局Figmaのデータを参考に、パプリのオンライン編集機能で作った）
 - [Figmaの新機能「バリアブル」（Variables）について解説](https://twitter.com/ken_tbdz/status/1672758732197961728)
+- [Figmaの印刷データ用プラグイン「Print for Figma」の使い方。  /  井川 + デザイン](https://igawa.co/memos/print-for-figma%E3%80%82figma%E3%81%AE%E5%8D%B0%E5%88%B7%E3%83%87%E3%83%BC%E3%82%BF%E7%94%A8%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%E3%80%82/)
 
 ## WebService
 
+- https://getbootstrap.jp/
 - https://www.canva.com/ja_jp/create/thumbnails/ サムネイルとかが作りやすい
 -- https://www.canva.com/ja_jp/learn/commercial-use/
 - https://vocalremover.org/ja/ 歌声と音楽を分離してくれる
@@ -41,7 +43,7 @@
 - https://whispy.org/ リリースしてないのに自身がすぐれているとアピールしていて怪しい。警戒する意味でのブックマーク。
 -- https://softantenna.com/blog/whispy-announce/
 - https://gs.statcounter.com/ ブラウザシェアとか調べれるやつ
-
+- [オフラインで Google ドライブのファイルを使用する - パソコン - Google ドライブ ヘルプ](https://support.google.com/drive/answer/2375012?hl=ja&co=GENIE.Platform%3DDesktop#zippy=%2Cgoogle-%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%82%B9%E3%83%97%E3%83%AC%E3%83%83%E3%83%89%E3%82%B7%E3%83%BC%E3%83%88%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89%E3%82%92%E3%82%AA%E3%83%95%E3%83%A9%E3%82%A4%E3%83%B3%E7%94%A8%E3%81%AB%E4%BF%9D%E5%AD%98%E3%81%99%E3%82%8B%2Cgoogle-%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%82%B9%E3%83%97%E3%83%AC%E3%83%83%E3%83%89%E3%82%B7%E3%83%BC%E3%83%88%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89%E3%82%92%E3%82%AA%E3%83%95%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%A7%E9%96%8B%E3%81%8F)
 
 ## Web
 
@@ -74,7 +76,7 @@
 - https://www.youtube.com/watch?v=YDCCauu4lIk
 -- https://poke-holo.simey.me/
 -- https://github.com/codingapple1/gibo/tree/main/foil
-
+- [Node.jsの開発環境を用意しよう！（Windows）](https://prog-8.com/docs/nodejs-env-win)
 
 
 ### Pukiwiki
@@ -84,11 +86,16 @@
 ## Game
 
 - https://wikiwiki.jp/line_mf/ LINE:MF の Wiki
+- https://www.mocagh.org/origin/u3fc-manual.pdf ウルティマ恐怖のエクソダス
+-- http://ultima.world.coocan.jp/ultima3fc/ 攻略サイト
+- [シムシティ2000攻略 「Windows7以降でシムシティ2000を動作させる」](http://sc2.s27.xrea.com/sc2/tips/x64.html)
+- [【ドラクエ2】攻略マップ 世界地図(ワールドマップ)｜極限攻略](https://kyokugen.info/dq2/dq2_map0.html)
 
 ## Retro
 
 - http://infoseek_rip.g.ribbon.to/like98.hp.infoseek.co.jp/emu/neko3.html MS-DOS関連。結局できてない。
 - https://j02.nobody.jp/jto98/n_desk_disk/pcat12f.htm フロッピーディスクの1.2MBフォーマット
+- [SuperDepth を Windows 10 64bit環境にインストールしてみた - Windows 2000 Blog](http://blog.livedoor.jp/blackwingcat/archives/2006301.html)
 
 ## DIY
 
@@ -101,12 +108,16 @@
 ## Twitch
 
 - [来てくれた人を自動で紹介やアイコンを表示させる方法｜くまのくずよ](https://note.com/kuzuyo/n/n3ba39c84f067) 自分も一時活用していたが、紹介文考えるのがそこそこ大変・毎回配信する前にStream Elementsを再起動しなきゃいけないのが難ではあった。でも面白い機能です。
+- [OBS Studio 28、29.1 プラグイン対応状況](https://www.kilinbox.net/2022/08/obs-studio-28x.html)
+- [github895439/twitch_ff_check](https://github.com/github895439/twitch_ff_check)
+- [VtubeStudioのアイテム機能を使ってみよう！｜だがおん｜note](https://note.com/dagaon/n/ndba1578d8928)
 
 ## PC
 
 - [PCメーカーの中の人「言うの勇気いりますが、これはガチです」ハイエンドPCはここ数年でもなかなか無いくらい「買い時」らしい - Togetter](https://togetter.com/li/2185705)
 - [RTX 4060とRTX 3060 Tiどっちがいい？【実際にベンチマーク性能比較】 | ちもろぐ](https://chimolog.co/bto-gpu-rtx-4060/) RTX4060が微妙だという話
 - [【AVerMedia C988 レビュー】最高の安定性！内蔵型キャプチャーボードC988は低遅延で生配信にもおすすめ！ - さっさん部ログ](https://www.sassanblog.com/entry/C988-1) HDCPの無効化手順など、マニュアルより分かりやすかった
+-- [AVerMedia C988 で任天堂Switchの音が出ない！「現在利用できません」からの復旧方法](https://turedure0725.blog.fc2.com/blog-entry-502.html)
 - [モニター調整のためのページ -- 画面を最適な状態にするために --](http://www.takoland.com/entrance/monitor_setting.htm)
 - [DELL S2721DGF レビュー：WQHD@165Hzモニターの最強格 | ちもろぐ](https://chimolog.co/bto-gaming-monitor-s2721dgf/) 今使ってるモニタ
 -- https://howalab.com/dell-s2721dgf-failure/ 壊れたとき用
@@ -114,6 +125,7 @@
 - [【Windows8、Windows 8.1】タスクバーの通知領域をサブディスプレイに表示する - Muni Bus](https://munibus.hatenablog.com/entry/2014/03/17/223933) 普段使うときが微妙になってしまう
 - [『Windows11のクリーンインストール ～古いPCから新しいPCへのライセンス移行～』](https://ameblo.jp/manbo-san/entry-12795722110.html) まだやってない
 -- [TPM 2.0 とは？利用中のPCのTPM2.0が有効なのか調べる方法とTPM2.0を有効化する手順](https://tanweb.net/2021/06/26/41315/)
+- [君は“死ぬほど静かなPC”を使ったことがあるか？自作歴20年の猛者も初体験の領域。これが超静音PCか……  ～サイコム会心の出来の「Silent-Master NEO Z790/D5」はビデオカードまでオリジナル品を搭載](https://pc.watch.impress.co.jp/docs/topic/special/1550230.html)
 
 
 ## Mac
@@ -142,4 +154,4 @@
 - [整体・骨盤矯正・骨盤調整のカラダファクトリー](https://karada39.com/campaign/ap8/) 使ったことはない
 - [製品仕様 | みてねみまもりGPS](https://mitene.us/gps/spec) 
 - [昇降デスクを3年愛用している私が感じた、「立って作業をすること」と健康についての誤解しやすい2つの点。](https://office-kabu.jp/lifestyle/health/about-standing-desk-01)
-
+- [シソ｜お手軽家庭菜園｜家庭菜園のススメ｜JAさが　佐賀県農業協同組合](https://jasaga.or.jp/kateisaien/yasai/shiso)
