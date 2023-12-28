@@ -37,6 +37,8 @@
 - [SNSのGoogleトレンド](https://trends.google.co.jp/trends/explore?date=today%201-m&geo=JP&q=Bluesky,Threads,Mastodon,Misskey,Twetch&hl=ja) Bluesky,Threads,Mastodon,Misskey,Twetch のトレンド比較
 - [Googleスプレッドシートで無料でできる青色申告【e-tax確定申告】【複式簿記】｜さがみ](https://note.com/sagami1991/n/n744e375d45bb)
 - https://validator.schema.org/ 構造化マークアップの確認
+- https://whispy.org/ リリースしてないのに自身がすぐれているとアピールしていて怪しい。警戒する意味でのブックマーク。
+-- https://softantenna.com/blog/whispy-announce/
 
 ## Web
 
@@ -58,6 +60,18 @@
 --- https://twitter.com/simonpaix/status/1402303521047842821
 --- https://twitter.com/simonpaix/status/1415705803361751044
 - [【Web制作】HTML5のvideoタグにはMP4形式動画だけ指定すればよい](https://jdash.info/archives/Only_MP4_movie_source_in_video_tag)
+- [Markdown記法 チートシート](https://gist.github.com/mignonstyle/083c9e1651d7734f84c99b8cf49d57fa)
+- [iOS で input の focus 時にズームインしてしまうのを viewport で解決する](https://zenn.dev/rhirayamaaan/articles/f0209ad6574ed4) 絶対やっておいたほうがいい
+- [Xについて | Xロゴ、ブランドガイドライン、ポストツール](https://about.twitter.com/ja/who-we-are/brand-toolkit) 11-12月ぐらいにやっとX仕様になった
+- [PHPのリリース日とサポート期限 #PHP - Qiita](https://qiita.com/bezeklik/items/72d1ff8393f66673e2bc)
+- [デジタル庁のサイト、その後… #Next.js - Qiita](https://qiita.com/mu_tomoya/items/14cd7c7ca4c6d1af96ca)
+-- [第３回政策評価・行政事業レビュー有識者会議資料 - 20230713_policies_assessment_outline_02.pdf](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/ce0f24e8-f784-43ab-a34d-9bed105ac22b/dd4859bc/20230713_policies_assessment_outline_02.pdf)
+-- [Drupal(ドルーパル)とは？特徴やメリット・デメリットを詳しく解説 | ITコラムdeSPIRAL｜スパイラル株式会社](https://www.pi-pe.co.jp/solution/article/cms-membersite/488/)
+-- [デジタル庁でjQueryが何をしているのか - laiso](https://laiso.hatenablog.com/entry/2023/12/14/184602)
+
+### Pukiwiki
+
+- [twitter_embed.inc.php](https://pukiwiki.sourceforge.io/?plugin=related&page=%E8%87%AA%E4%BD%9C%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%2Ftwitter_embed.inc.php)
 
 ## Game
 
@@ -88,6 +102,10 @@
 - [モニター調整のためのページ -- 画面を最適な状態にするために --](http://www.takoland.com/entrance/monitor_setting.htm)
 - [DELL S2721DGF レビュー：WQHD@165Hzモニターの最強格 | ちもろぐ](https://chimolog.co/bto-gaming-monitor-s2721dgf/) 今使ってるモニタ
 -- https://howalab.com/dell-s2721dgf-failure/ 壊れたとき用
+- https://www.wantanblog.com/entry/2021/03/21/214043 やってみたかったがM590が剥げた＆再入手困難
+- [【Windows8、Windows 8.1】タスクバーの通知領域をサブディスプレイに表示する - Muni Bus](https://munibus.hatenablog.com/entry/2014/03/17/223933) 普段使うときが微妙になってしまう
+- [『Windows11のクリーンインストール ～古いPCから新しいPCへのライセンス移行～』](https://ameblo.jp/manbo-san/entry-12795722110.html) まだやってない
+-- [TPM 2.0 とは？利用中のPCのTPM2.0が有効なのか調べる方法とTPM2.0を有効化する手順](https://tanweb.net/2021/06/26/41315/)
 
 
 ## Mac
@@ -99,10 +117,19 @@
 - https://outlook.aptrust.net/fix-mac-external-display-flikering/ Macを繋いでいるモニタがチラついて困ったけどどう解決したか覚えてない
 - https://qiita.com/hashimotoryoh/items/cc7650e10b8159a42724 Macの通知の表示時間が早すぎて困っているが今のOSでこれは設定できなかった
 -- https://discussionsjapan.apple.com/thread/252703078?sortBy=best
+- [M1 Mac で homebrew が使えなかったときの対処法 - コムテブログ](https://commte.net/7265)
+-- [【M1 Mac】Homebrewがインストールできない！その場合の対処法を画像付きで解説 - ちきんまさBLOG](https://chikinmasa.org/homebrew_install/)
+- [mac でクリップボードの履歴を管理したいときは Maccy が便利 - Qiita](https://qiita.com/hitsumabushi845/items/db99daf83602215bae22) 前は[Clipy](https://clipy-app.com/)だったんだけど最新OSの対応がされていない
+- [M1 MacにHomebrewをインストールしてPathを通すまで](https://zenn.dev/tet0h/articles/a92651d52bd82460aefb)
+-- [brew｜command not foundコマンドが見つかりませんの対処 | 金融エンジニア](https://lanchesters.site/brew-commnad-not-found/)
+- [Permission denied (publickey) の 対処方法はだいたいこれ - ORM ねこの遊び庭](https://ormcat.net/blog/20210509_github-denied-publickey/)
+
 
 ## その他
 
 - [インビザライン - Google検索](https://www.google.com/search?client=firefox-b-d&q=%E3%82%A4%E3%83%B3%E3%83%93%E3%82%B6%E3%83%A9%E3%82%A4%E3%83%B3#ip=1) おすすめの矯正らしい。うちはまだできない。
 - [耳管開放症とは？発症後の生活で気をつけたいポイントを解説｜あだち耳鼻咽喉科](https://adachi-ent.or.jp/column/1324/)
 - https://www.ideco-koushiki.jp/simulation/
-- 
+- [失敗しない部屋探しのコツ8選が参考になる→「物件探しは2ヵ月前から」「大島てるは大事」「最初から不動産屋はNG」「内見前にGoogleMap」 - Togetter](https://togetter.com/li/2249417)
+- [整体・骨盤矯正・骨盤調整のカラダファクトリー](https://karada39.com/campaign/ap8/) 使ったことはない
+- [製品仕様 | みてねみまもりGPS](https://mitene.us/gps/spec) 
