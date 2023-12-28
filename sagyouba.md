@@ -34,6 +34,8 @@
 -- [埋め込みコードへのアクセスと編集](https://help.vimeo.com/hc/ja/articles/12426259908881-%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%BC%E3%83%89%E3%81%B8%E3%81%AE%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%A8%E7%B7%A8%E9%9B%86) レスポンシブの埋め込みに対応している
 - [Notionで稼働・勤務・作業・勉強・睡眠など時間を管理したい](https://www.fuwamaki.com/article/434)
 - [スプレッドシートのチェックボックス選択でセルの色を変更する方法 | Hep Hep!](https://hep.eiz.jp/google-spreadsheet-checkbox-color/)
+- [SNSのGoogleトレンド](https://trends.google.co.jp/trends/explore?date=today%201-m&geo=JP&q=Bluesky,Threads,Mastodon,Misskey,Twetch&hl=ja) Bluesky,Threads,Mastodon,Misskey,Twetch のトレンド比較
+- 
 
 ## Web
 
@@ -82,6 +84,7 @@
 - [PCメーカーの中の人「言うの勇気いりますが、これはガチです」ハイエンドPCはここ数年でもなかなか無いくらい「買い時」らしい - Togetter](https://togetter.com/li/2185705)
 - [RTX 4060とRTX 3060 Tiどっちがいい？【実際にベンチマーク性能比較】 | ちもろぐ](https://chimolog.co/bto-gpu-rtx-4060/) RTX4060が微妙だという話
 - [【AVerMedia C988 レビュー】最高の安定性！内蔵型キャプチャーボードC988は低遅延で生配信にもおすすめ！ - さっさん部ログ](https://www.sassanblog.com/entry/C988-1) HDCPの無効化手順など、マニュアルより分かりやすかった
+- [モニター調整のためのページ -- 画面を最適な状態にするために --](http://www.takoland.com/entrance/monitor_setting.htm)
 
 ## Mac
 
@@ -92,3 +95,4 @@
 ## その他
 
 - [インビザライン - Google検索](https://www.google.com/search?client=firefox-b-d&q=%E3%82%A4%E3%83%B3%E3%83%93%E3%82%B6%E3%83%A9%E3%82%A4%E3%83%B3#ip=1) おすすめの矯正らしい。うちはまだできない。
+- [耳管開放症とは？発症後の生活で気をつけたいポイントを解説｜あだち耳鼻咽喉科](https://adachi-ent.or.jp/column/1324/)
