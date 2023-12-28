@@ -46,7 +46,7 @@
 ## Web
 
 - https://necomesi.jp/blog/tsmd/posts/154 絵文字をきれいに表示させたい
-- [[タブやモーダルなど、よく見かけるフロントエンドUIコンポーネントの紹介と実装サンプル集 | Hypertext Candy:https://www.hypertextcandy.com/frontend-ui-components-and-coding-samples]]
+- [タブやモーダルなど、よく見かけるフロントエンドUIコンポーネントの紹介と実装サンプル集 | Hypertext Candy](https://www.hypertextcandy.com/frontend-ui-components-and-coding-samples)
 - https://blog.kubosho.com/entries/my-blog-architecture 勉強にはなるだろうけど金払ったほうが正直楽
 -- https://blog.microcms.io/microcms-next-jamstack-blog/
 - https://www.tohoho-web.com/css/prop/overflow-wrap.htm 折返し問題
