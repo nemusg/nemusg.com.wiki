@@ -18,7 +18,8 @@
 - [ブッキング・ドットコム、白タク指摘に「なぜタクシーの色に苦情を言うのか」　疑惑の旅行会社への送客継続 - TRAICY（トライシー）](https://www.traicy.com/posts/20231219286135/)
 - [ビッグモーターに下された行政処分で、金融庁が「お前は会社じゃない」と理由に挙げた実態がヤバすぎて数え役満だった](https://togetter.com/li/2265104)
 - [話題のマフィン屋、実店舗を晒すアカウントが現れる「この不在票が今後増えていくかどうかが非常に気になりますねぇ〜」](https://togetter.com/li/2262612)
-
+- [「生活できない」　埼玉県の“子供留守番禁止条例案”に批判相次ぐ | 毎日新聞](https://mainichi.jp/articles/20231007/k00/00m/010/199000c)
+-- ["子供留守番禁止"条例案が一因か　自公推薦現職が落選　埼玉・所沢 | 毎日新聞](https://mainichi.jp/articles/20231023/k00/00m/010/142000c)
 
 # Security
 
@@ -26,6 +27,7 @@
 - [なぜLINEヤフーは個人情報流出を繰り返すのか…総務省が問題視する｢日本×韓国企業｣のガバナンス危機 日本を代表するIT企業の致命的な弱点](https://president.jp/articles/-/76774)
 - [偽セキュリティ警告（サポート詐欺）対策特集ページ | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構](https://www.ipa.go.jp/security/anshin/measures/fakealert.html)
 - [doda、個人ユーザー約10万人の情報が元勤務先から丸見えだった可能性　ブロック機能が「全角半角・大文字小文字が完全一致」でないと動かず](https://www.itmedia.co.jp/news/articles/2311/07/news161.html)
+- [日経XTECH曰く「SSL証明書の発行者がLet's Encryptならまず詐欺」 | スラド セキュリティ](https://security.srad.jp/story/23/10/09/0328248/)
 
 # Layoff
 
@@ -95,6 +97,9 @@
 - [1つの HTML ファイルだけで完結する校正支援ツールの作り方](https://techblog.lycorp.co.jp/ja/20231106a)
 - [「いいね」や「賛成」、「レビュー」などのコンテキストをシームレスにアプリに統合できるコンポーネント・「Clickvote」](http://kachibito.net/useful-resource/clickvote)
 - [axe-auto-reporter というアクセシビリティ自動テストのためのスクリプトを公開しました](https://hyper-text.org/archives/2023/10/axe_auto_reporter.shtml)
+- [CSSだけでスクリーンサイズやフォントサイズを取得、CSSの三角関数tan(atan2())はcalc()ではできない計算もできる](https://coliss.com/articles/build-websites/operation/css/get-screen-size-and-font-size-with-just-css.html)
+- [たった一行のCSSで複数カードの水平グリッドを簡単に揃えられる！ CSSのサブグリッド（subgrid）の基礎知識と使い方](https://coliss.com/articles/build-websites/operation/css/about-css-subgrid.html)
+- [BrowserStack：テスト自動化有料ツールの決定版](https://zenn.dev/acn_jp_sdet/articles/5eadc0ba5e6ecb)
 
 # Work
 
@@ -102,6 +107,7 @@
 - [もう仕事に追われたくない！自分起点で楽しく働くための自己管理術 - Qiita](https://qiita.com/technuma/items/df14245d75244b8f437d)
 - [チームにポジティブなコミュニケーションを増やす　スキルマップの使い方 - MonotaRO Tech Blog](https://tech-blog.monotaro.com/entry/2023/12/15/093000)
 - [「偽装フリーランス」が常態化する宅配業界　労働者の「無権利状態」を防ぐ立法を：東京新聞 TOKYO Web](https://www.tokyo-np.co.jp/article/291864)
+- [「アジャイルソフトウェア開発という概念」の源流は日本なのか 〜『日本企業はなぜ「強み」を捨てるのか 』を読んで〜 - bonotakeの日記](https://bonotake.hatenablog.com/entry/2023/10/24/055537)
 
 # Game
 
@@ -115,7 +121,8 @@
 - [【Apex】ネッシーデザインのAPEXのLINE着せかえが370円で販売開始](https://apexlegends-leaksnews.com/nessdea/)
 - [ゲームを趣味にしている人の割合が多いのはどのくらいの収入の人たちなのか調べてみた - nonameのノート](https://noname774300.hatenablog.com/entry/2023/11/28/183000)
 - [カプコンが「PCゲームへの非公式MODの導入はチートと変わらない」との見解を示す](https://gigazine.net/news/20231102-capcom-mod-cheating/)
-
+- [ゲーム大会における任天堂の著作物の利用に関するガイドライン｜任天堂](https://www.nintendo.co.jp/tournament_guideline/index.html)
+-- [ゲーム大会を計画、主催される方へ。「ゲーム大会における任天堂の著作物の利用に関するガイドライン」を公開。 | トピックス | Nintendo](https://topics.nintendo.co.jp/article/13d6eda4-7e9a-4c01-abb7-2783eea71f36)
 
 # DIY
 # Sozai
@@ -133,6 +140,7 @@
 # PC
 
 - [新築で各部屋に10Gの光回線が使える有線LANカテゴリ6A以上を通してほしいとオーダーしたのに1G光対応の5Eになっていた「これはひどい」「よくあるトラブル…」](https://togetter.com/li/2269656)
+- [【特集】 同じ「4060」と「4090」だけど……GeForceのデスクトップとノートはどのぐらい違う？](https://pc.watch.impress.co.jp/docs/topic/feature/1541093.html)
 
 # Mac
 
@@ -149,3 +157,5 @@
 - [新NISA「やってはいけないこと」「すべきこと」最後の総点検](https://diamond.jp/articles/-/335378)
 - [歩く速さは健康に長生きできるかどうかのサイン、保つ秘訣とは](https://natgeo.nikkeibp.co.jp/atcl/news/23/120400609/)
 - [「介護」が気になったら最初に読むnote｜ナースあさみ](https://note.com/asami300765/n/ndfc20681f60d)
+- [フリーレンさんがベイブレードとコラボした経緯が判明！ あらゆるコラボを成立させる『フリーレン構文』が話題に](https://togetter.com/li/2246187)
+- [新NISA､使わなきゃインフレで資産は減るばかり](https://toyokeizai.net/articles/-/707989)
