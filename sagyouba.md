@@ -18,6 +18,7 @@
 - [ブッキング・ドットコム、白タク指摘に「なぜタクシーの色に苦情を言うのか」　疑惑の旅行会社への送客継続 - TRAICY（トライシー）](https://www.traicy.com/posts/20231219286135/)
 -- [宿泊予約サイト「Booking.com」宿泊費未払い相次ぐ　施設のオーナーらが集団提訴へ | TBS NEWS DIG](https://newsdig.tbs.co.jp/articles/-/768256)
 - [ビッグモーターに下された行政処分で、金融庁が「お前は会社じゃない」と理由に挙げた実態がヤバすぎて数え役満だった](https://togetter.com/li/2265104)
+- [〇ッグ〇ーターはマジでヤバい](https://anond.hatelabo.jp/20230719163102)
 - [話題のマフィン屋、実店舗を晒すアカウントが現れる「この不在票が今後増えていくかどうかが非常に気になりますねぇ〜」](https://togetter.com/li/2262612)
 - [「生活できない」　埼玉県の“子供留守番禁止条例案”に批判相次ぐ | 毎日新聞](https://mainichi.jp/articles/20231007/k00/00m/010/199000c)
 -- ["子供留守番禁止"条例案が一因か　自公推薦現職が落選　埼玉・所沢 | 毎日新聞](https://mainichi.jp/articles/20231023/k00/00m/010/142000c)
@@ -26,6 +27,7 @@
 - [庵野監督の顔写真グッズ10種以上を無断販売、男性用下着も カラー「法的手続を検討」 - 弁護士ドットコムニュース](https://www.bengo4.com/c_23/n_16559/)
 - [海賊版サイト「漫画村」、数億円稼いだ開設者「ネット広告は抜け穴だらけ」](https://www.yomiuri.co.jp/national/20230919-OYT1T50184/)
 - [【『Temu』って危険なの！？】話題の"激安通販"の「正体」と「注意点」を徹底解説！実際に買い物もしてみたところ…｜ずんだもんと学ぶ「激安商品」の実態 No.55](https://www.youtube.com/watch?v=SzimS0MnaN4)
+- [5ちゃんねる(旧2ちゃんねる)、専用ブラウザ「Jane Style」による反乱で大混乱に](https://kabumatome.doorblog.jp/archives/66010472.html)
 
 # Security
 
@@ -40,6 +42,8 @@
 
 - [さよなら、さよなら、デザイン思考｜KESIKI](https://note.com/kesikijp/n/ne809bb23176d)
 - [配達員切り３万人/ヤマト、一斉に通告/「黙って７カ月後にクビになれと…」](https://www.jcp.or.jp/akahata/aik23/2023-08-08/2023080801_02_0.html)
+- [楽天社員だけど働かない社員をリストラしてくれ！！！](https://anond.hatelabo.jp/20230806234821)
+- [【Apex】EA、APEXがシーズン17で業績不振に陥っていることを認める](https://apexlegends-leaksnews.com/eamitm/)
 
 # AI
 
@@ -80,6 +84,8 @@
 - [NURO光、広告でイラストを無断使用　絵が有料素材サイトに転載→気付かず利用か](https://www.itmedia.co.jp/news/articles/2309/04/news148.html)
 -- [NURO光、回線工事と顧客対応は遅いが炎上対応は爆速だと話題に](https://kabumatome.doorblog.jp/archives/65988126.html)
 - [Notionに匹敵！ 最高のタスク管理アプリ3選 | ライフハッカー・ジャパン](https://www.lifehacker.jp/article/2308-matome-task-management-apps/)
+- [YouTube Premium値上げ。個人プランは月額1280円に](https://av.watch.impress.co.jp/docs/news/1521881.html)
+- [任意のWebサイトを解析してどのようなテクノロジーが採用されているかをチェックするOSS・「Web Check」](http://kachibito.net/useful-resource/web-check)
 
 # SNS
 
@@ -91,6 +97,10 @@
 - [これからはXのリンクカードを小さいやつにするのが良さそう](https://catnose.me/notes/use-summary)
 - [Xでヤバ過ぎる詐欺広告を発見 広告として出てくる「なぜご飯を食べられないのですか？」は絶対踏むな | おたくま経済新聞](https://otakei.otakuma.net/archives/2023103005.html)
 - [X（旧Twitter）の短縮リンク（t.co）の古いものがリダイレクトされず、元のURLも表示されなくなってる](https://www.orefolder.net/2023/08/x-t-co/)
+- [Twitterが松下さんや木下さんを凍結しまくってる件](https://anond.hatelabo.jp/20230725211709)
+- [「Yahoo!ショッピング」で起きている客離れ。ポイント戦略の転換、出店者の声など現状まとめ | 通販新聞ダイジェスト](https://netshop.impress.co.jp/node/11112)
+- [プロジェクト管理はNotionしか勝たん！MLチームのスプリント管理を改善した話 - LayerX エンジニアブログ](https://tech.layerx.co.jp/entry/2023/07/03/185554)
+- [Twitterがインターネットから切り離されてしまったが、だからといっていまさらブログ＋RSSには戻れないので困った - ABAの日誌](https://aba.hatenablog.com/entry/2023/07/01/095807)
 
 # Web
 
@@ -127,6 +137,15 @@
 - [CSSで角丸を美しく実装するテクニック、ネストされた外側と内側を相対角丸の美しいバランスで実装](https://coliss.com/articles/build-websites/operation/css/inner-radius-design-tip-with-css.html)
 - [商品リッチリザルトは不動産に設定できるのか？](https://www.suzukikenichi.com/blog/is-it-ok-to-use-product-rich-snippets-for-real-estate-properties/)
 - [【CSS】まだホバー時のスタイルを :hover だけで指定してるの？](https://zenn.dev/kagan/articles/css-hover-style)
+- [悪名高きスワイプ広告を解析する - Qiita](https://qiita.com/huzisuke/items/cdc63b4bf9d2ded5b5ca)
+- [三点リーダー「……」の代用として句読点「。。。」「、、、」を使うのが心底苦手だったのだが、どうやらニュアンスが違うみたい？→様々な意見が集まる](https://togetter.com/li/2200418)
+- [「デザイナーこそ、スプレッドシートに強くなれ」の意味するところ｜鷹野 雅弘](https://note.com/swwwitch/n/n79a3b81720c1)
+- [Webアクセシビリティ入門](https://speakerdeck.com/recruitengineers/webakusesibiriteiru-men)
+- [セミナー「改正障害者差別解消法とWebアクセシビリティ」でお寄せいただいたご質問への回答 | アクセシビリティBlog | ミツエーリンクス](https://www.mitsue.co.jp/knowledge/blog/a11y/202307/27_1551.html)
+- [値段の「¥マーク」を小さくしたら購入率が大きく改善された。機能は「体験」で成果が激変する。10周年の「メルカリ」に聞く新機能の開発の裏側。3つの成功施策。｜アプリマーケティング研究所](https://markelabo.com/n/ne9bed1488bda)
+- [JavaScript: 所望のイベントリスナの発火を妨げているイベントリスナを特定する | Wantedly Engineer Blog](https://www.wantedly.com/companies/wantedly/post_articles/526661)
+- [JSONやJavaScriptの配列を見やすく表示したり編集できるようにするReactコンポーネント・「react-json-view」](http://kachibito.net/useful-resource/react-json-view)
+- [LINE社員1,361名の"色覚に関するアンケート"](https://engineering.linecorp.com/ja/blog/questionnaire-color-vision-202307)
 
 # Work
 
@@ -137,6 +156,7 @@
 - [「アジャイルソフトウェア開発という概念」の源流は日本なのか 〜『日本企業はなぜ「強み」を捨てるのか 』を読んで〜 - bonotakeの日記](https://bonotake.hatenablog.com/entry/2023/10/24/055537)
 - [横向きA4サイズの現代アート。霞が関の「ポンチ絵」はどうして生まれたか？ その知られざる使命とは｜narumi](https://note.com/narumi/n/nf4210a6c6051)
 - [中年会社員が部署異動してつらかった話 - やしお](https://yashio.hatenablog.com/entry/20230830/1693397455)
+
 
 # Game
 
@@ -153,17 +173,24 @@
 - [ゲーム大会における任天堂の著作物の利用に関するガイドライン｜任天堂](https://www.nintendo.co.jp/tournament_guideline/index.html)
 -- [ゲーム大会を計画、主催される方へ。「ゲーム大会における任天堂の著作物の利用に関するガイドライン」を公開。 | トピックス | Nintendo](https://topics.nintendo.co.jp/article/13d6eda4-7e9a-4c01-abb7-2783eea71f36)
 - [ブックオフ限定デザインのレトロゲーム互換機全3種が登場！ 本日9月26日より予約開始](https://game.watch.impress.co.jp/docs/news/1534698.html)
-- [ガイドライン違反のゲームプレイ動画などのYouTube投稿者に懲役2年（執行猶予5年）の有罪判決。ゲーム動画配信初の有罪判決に - AUTOMATON](https://automaton-media.com/articles/newsjp/20230907-263293/)
+- [ゲーム配信で初の逮捕者！渦中のMAGES.浅田誠取締役にその経緯と今後の対応を聞いた | Game*Spark - 国内・海外ゲーム情報サイト](https://www.gamespark.jp/article/2023/07/31/132564.html)
+-- [ガイドライン違反のゲームプレイ動画などのYouTube投稿者に懲役2年（執行猶予5年）の有罪判決。ゲーム動画配信初の有罪判決に - AUTOMATON](https://automaton-media.com/articles/newsjp/20230907-263293/)
 - [ファミコン版の初代「ドラゴンクエスト」が9,800円など、高騰するレトロゲーム](https://akiba-pc.watch.impress.co.jp/docs/news/news/1528456.html)
 - [RTA in Japan Summer 2023のボランティアに参加しました - シイタケブログ](https://sitake1010.hatenablog.com/entry/2023/08/18/202653)
 - [目隠しときメモRTA走者がRTA in Japanに参加した話｜Kazupoon](https://note.com/kazupoon/n/nd4be34cb7c8c)
 - [ファミコン発売40年 任天堂社長に聞く | NHK | ビジネス特集](https://www3.nhk.or.jp/news/html/20230811/k10014158131000.html)
 - [凄腕のプレイヤーが集うRTAの祭典「RTA in Japan Summer 2023」が開幕。運営チームにその意義や展望を聞いてみた](https://www.4gamer.net/games/999/G999905/20230811005/)
 - [「もし実際にあったら殆ど放送事故でしょw」令和の日曜昼に児玉清さん司会のアタック25が蘇る『パネルクイズ アタック25』RTAまとめ](https://togetter.com/li/2204718)
-- [Webアクセシビリティ入門](https://speakerdeck.com/recruitengineers/webakusesibiriteiru-men)
 - [最終日を迎えた「RTA in Japan SUMMER 2023」を振り返る。直接寄付だけで860万円が集まり，今冬の開催も決定](https://www.4gamer.net/games/999/G999905/20230814041/)
+- [初代ゲームボーイの中古品が人気、状態が悪くても売れる理由](https://akiba-pc.watch.impress.co.jp/docs/news/news/1517525.html)
+- [ファミコン40周年キャンペーンサイト | 任天堂](https://www.nintendo.com/jp/famicom/index.html)
+-- [ファミコン年表 | ファミコン40周年キャンペーンサイト | 任天堂](https://www.nintendo.com/jp/famicom/history/index.html)
+- [レトロゲームの約9割、通常流通による合法プレイ方法ない―米団体、ゲームの歴史的価値訴える研究結果明かす | Game*Spark - 国内・海外ゲーム情報サイト](https://www.gamespark.jp/article/2023/07/11/131965.html)
 
 # DIY
+
+
+
 # Sozai
 
 - [スペースコブラ風フォント](http://phpspot.org/blog/archives/2023/12/post_747.html)
@@ -171,6 +198,7 @@
 - [無料で使えるいい感じの日本語フォント「しっぽり太ゴシック」](http://phpspot.org/blog/archives/2023/10/post_746.html)
 - [SVGとPNG完備のおしゃれなイラスト素材！ あらゆるメディアで完全無料で利用できる太っ腹ライセンス -Transhumans](https://coliss.com/articles/freebies/illustration-library-transhumans.html)
 - [デザイナーじゃなくても！見やすいスライド資料のための5つのコツ【Before／Afterあり】｜spicagraph](https://note.com/spicagraph/n/naf0de6e85929)
+- [これは嬉しい！ 漢字がJIS第2水準までしっかり揃ったピクセルフォントがリリース、しかも商用利用も無料 -マルミーニャ](https://coliss.com/articles/freebies/free-font-x12y12pxmaruminya.html)
 
 # Twitch 
 
@@ -182,13 +210,17 @@
 
 - [“メッカ” が放送禁止用語になってた](https://anond.hatelabo.jp/20230818202459)
 - [魔法のシンボルで出てくる「六芒星」が漫画等で使用できず再デザインされる事態が起きている「ダイの大冒険も変わってた」](https://togetter.com/li/2238574)
+- [「なるほどですね」？ | ことば（放送用語） - 最近気になる放送用語 | NHK放送文化研究所](https://www.nhk.or.jp/bunken/summary/kotoba/term/124.html)
 
 # PC
 
 - [新築で各部屋に10Gの光回線が使える有線LANカテゴリ6A以上を通してほしいとオーダーしたのに1G光対応の5Eになっていた「これはひどい」「よくあるトラブル…」](https://togetter.com/li/2269656)
 - [【特集】 同じ「4060」と「4090」だけど……GeForceのデスクトップとノートはどのぐらい違う？](https://pc.watch.impress.co.jp/docs/topic/feature/1541093.html)
 - [令和最新版! 新たなる激安 HDMI キャプチャ MS2130 で激安 1080p60 を体感せよ - polamjaggy nikki](https://polamjag.hatenablog.jp/entry/2023/08/20/225739)
-- [Intel N100搭載でLED電球並に省電力な超小型ファンレスPC「ASUS ExpertCenter PN42」検証 - エルミタージュ秋葉原](https://www.gdm.or.jp/review/2023/0814/500051)
+- [もうイライラしない！ Windowsの日本語入力切り替えが楽チンになる設定【今日のワークハック】 | ライフハッカー・ジャパン](https://www.lifehacker.jp/article/235889windows10-typing-tips-1/)
+- [【コスパ最強PCか】22800円で「N100・メモリ16GB」ってマジか！？"安すぎる"ミニPCを自腹レビュー。](https://www.nicovideo.jp/watch/sm42443857)
+-- [Intel N100搭載でLED電球並に省電力な超小型ファンレスPC「ASUS ExpertCenter PN42」検証 - エルミタージュ秋葉原](https://www.gdm.or.jp/review/2023/0814/500051)
+-- [Windows11（22H2）の格安PC買ってやったこと](https://anond.hatelabo.jp/20230802013146)
 
 # Mac
 
@@ -212,3 +244,7 @@
 - [警察が嫌がる苦情の入れ方（警察にとってダメージの大きい苦情の入れ方） | 元警察官による暴露ブログ](https://k-satu.work/effective-complaints/)
 - [NISA vs iDeCo 積立するならどっちがお得？おすすめの銘柄は？](https://www.risingbull.co.jp/stock/investment-nisa-ideco)
 - [親が亡くなる前にやっておきたいこと10選](https://www.ht-tax.or.jp/sozoku-guide/bucket-list)
+- [プリンター住宅のニュースにさりげなく深刻な問題が書かれていた「65超えたら更新しない出てってくれって言われた」](https://togetter.com/li/2199898)
+- [かばんのポケットに「十徳ナイフ」 2審も有罪判決 大阪高裁 | NHK](https://www3.nhk.or.jp/news/html/20230801/k10014149911000.html)
+- [新NISAも｢インデックスファンド｣だけで十分だ](https://toyokeizai.net/articles/-/686918)
+- [肥料の三要素（NPK）を入れたものとそれぞれ抜いたものを比較したイネの生育の差が面白い「肥料の重要性がわかる」](https://togetter.com/li/2182257)
