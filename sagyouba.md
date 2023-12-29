@@ -21,11 +21,11 @@
 - [話題のマフィン屋、実店舗を晒すアカウントが現れる「この不在票が今後増えていくかどうかが非常に気になりますねぇ〜」](https://togetter.com/li/2262612)
 - [「生活できない」　埼玉県の“子供留守番禁止条例案”に批判相次ぐ | 毎日新聞](https://mainichi.jp/articles/20231007/k00/00m/010/199000c)
 -- ["子供留守番禁止"条例案が一因か　自公推薦現職が落選　埼玉・所沢 | 毎日新聞](https://mainichi.jp/articles/20231023/k00/00m/010/142000c)
-- [魔法のシンボルで出てくる「六芒星」が漫画等で使用できず再デザインされる事態が起きている「ダイの大冒険も変わってた」](https://togetter.com/li/2238574)
 - [蕨と川口とクルド人の問題に関して その2](https://anond.hatelabo.jp/20231004185255)
 - [ジャニーズ会見での「正義の暴走」　望月記者の醜悪な発言が浮き彫りにしたメディアの性質（古市憲寿）（全文） | デイリー新潮](https://www.dailyshincho.jp/article/2023/09280555/?all=1)
 - [庵野監督の顔写真グッズ10種以上を無断販売、男性用下着も カラー「法的手続を検討」 - 弁護士ドットコムニュース](https://www.bengo4.com/c_23/n_16559/)
 - [海賊版サイト「漫画村」、数億円稼いだ開設者「ネット広告は抜け穴だらけ」](https://www.yomiuri.co.jp/national/20230919-OYT1T50184/)
+- [【『Temu』って危険なの！？】話題の"激安通販"の「正体」と「注意点」を徹底解説！実際に買い物もしてみたところ…｜ずんだもんと学ぶ「激安商品」の実態 No.55](https://www.youtube.com/watch?v=SzimS0MnaN4)
 
 # Security
 
@@ -34,10 +34,12 @@
 - [偽セキュリティ警告（サポート詐欺）対策特集ページ | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構](https://www.ipa.go.jp/security/anshin/measures/fakealert.html)
 - [doda、個人ユーザー約10万人の情報が元勤務先から丸見えだった可能性　ブロック機能が「全角半角・大文字小文字が完全一致」でないと動かず](https://www.itmedia.co.jp/news/articles/2311/07/news161.html)
 - [日経XTECH曰く「SSL証明書の発行者がLet's Encryptならまず詐欺」 | スラド セキュリティ](https://security.srad.jp/story/23/10/09/0328248/)
+- [総務省｜報道資料｜ヤフー株式会社に対する行政指導](https://www.soumu.go.jp/menu_news/s-news/01kiban18_01000203.html)
 
 # Layoff
 
 - [さよなら、さよなら、デザイン思考｜KESIKI](https://note.com/kesikijp/n/ne809bb23176d)
+- [配達員切り３万人/ヤマト、一斉に通告/「黙って７カ月後にクビになれと…」](https://www.jcp.or.jp/akahata/aik23/2023-08-08/2023080801_02_0.html)
 
 # AI
 
@@ -49,6 +51,7 @@
 - [【誰でも簡単】GPT の作り方｜ChatGPT研究所](https://chatgpt-lab.com/n/nb7ca3c406730)
 - [商用利用OKの画像生成AI「Emi」公開　クリエイターと対話して開発、無断転載画像不使用](https://www.itmedia.co.jp/news/articles/2309/27/news158.html)
 - [「仕事のほぼ全部をChatGPTとやっている」　深津貴之さんの活用術　“身代わり”になる新ツールも開発中](https://www.itmedia.co.jp/news/articles/2308/30/news052.html)
+- [あらいずみるいさんに「AI堕ち」などと妄想をぶつけた反AIさん達、無事死亡](https://togetter.com/li/2205644)
 
 # Software
 
@@ -76,6 +79,7 @@
 - [ユーザ増加ペースは「Notion」超え、100万人以上が使うデジタルノートアプリ「Craft」の強みと可能性 - BRIDGE（ブリッジ）テクノロジー＆スタートアップ情報](https://thebridge.jp/2023/11/crafts-exceeds-notion-in-user-growth)
 - [NURO光、広告でイラストを無断使用　絵が有料素材サイトに転載→気付かず利用か](https://www.itmedia.co.jp/news/articles/2309/04/news148.html)
 -- [NURO光、回線工事と顧客対応は遅いが炎上対応は爆速だと話題に](https://kabumatome.doorblog.jp/archives/65988126.html)
+- [Notionに匹敵！ 最高のタスク管理アプリ3選 | ライフハッカー・ジャパン](https://www.lifehacker.jp/article/2308-matome-task-management-apps/)
 
 # SNS
 
@@ -86,6 +90,7 @@
 - [Apple、マスク氏の反ユダヤ発言受け「X」での広告掲載を全面停止 - iPhone Mania](https://iphone-mania.jp/news-559845/)
 - [これからはXのリンクカードを小さいやつにするのが良さそう](https://catnose.me/notes/use-summary)
 - [Xでヤバ過ぎる詐欺広告を発見 広告として出てくる「なぜご飯を食べられないのですか？」は絶対踏むな | おたくま経済新聞](https://otakei.otakuma.net/archives/2023103005.html)
+- [X（旧Twitter）の短縮リンク（t.co）の古いものがリダイレクトされず、元のURLも表示されなくなってる](https://www.orefolder.net/2023/08/x-t-co/)
 
 # Web
 
@@ -119,6 +124,9 @@
 - [意外と奥深いCSSのfont-weightの話 - ICS MEDIA](https://ics.media/entry/230830/)
 - [ウェブアクセシビリティ検証ツール「Stark」 | Accessible & Usable](https://accessible-usable.net/2023/09/entry_230922.html)
 - [dl/dt/ddのスクリーンリーダーの読み上げをなんとかする](https://zenn.dev/yusukehirao/articles/dl-dt-dd-wai-aria)
+- [CSSで角丸を美しく実装するテクニック、ネストされた外側と内側を相対角丸の美しいバランスで実装](https://coliss.com/articles/build-websites/operation/css/inner-radius-design-tip-with-css.html)
+- [商品リッチリザルトは不動産に設定できるのか？](https://www.suzukikenichi.com/blog/is-it-ok-to-use-product-rich-snippets-for-real-estate-properties/)
+- [【CSS】まだホバー時のスタイルを :hover だけで指定してるの？](https://zenn.dev/kagan/articles/css-hover-style)
 
 # Work
 
@@ -147,6 +155,13 @@
 - [ブックオフ限定デザインのレトロゲーム互換機全3種が登場！ 本日9月26日より予約開始](https://game.watch.impress.co.jp/docs/news/1534698.html)
 - [ガイドライン違反のゲームプレイ動画などのYouTube投稿者に懲役2年（執行猶予5年）の有罪判決。ゲーム動画配信初の有罪判決に - AUTOMATON](https://automaton-media.com/articles/newsjp/20230907-263293/)
 - [ファミコン版の初代「ドラゴンクエスト」が9,800円など、高騰するレトロゲーム](https://akiba-pc.watch.impress.co.jp/docs/news/news/1528456.html)
+- [RTA in Japan Summer 2023のボランティアに参加しました - シイタケブログ](https://sitake1010.hatenablog.com/entry/2023/08/18/202653)
+- [目隠しときメモRTA走者がRTA in Japanに参加した話｜Kazupoon](https://note.com/kazupoon/n/nd4be34cb7c8c)
+- [ファミコン発売40年 任天堂社長に聞く | NHK | ビジネス特集](https://www3.nhk.or.jp/news/html/20230811/k10014158131000.html)
+- [凄腕のプレイヤーが集うRTAの祭典「RTA in Japan Summer 2023」が開幕。運営チームにその意義や展望を聞いてみた](https://www.4gamer.net/games/999/G999905/20230811005/)
+- [「もし実際にあったら殆ど放送事故でしょw」令和の日曜昼に児玉清さん司会のアタック25が蘇る『パネルクイズ アタック25』RTAまとめ](https://togetter.com/li/2204718)
+- [Webアクセシビリティ入門](https://speakerdeck.com/recruitengineers/webakusesibiriteiru-men)
+- [最終日を迎えた「RTA in Japan SUMMER 2023」を振り返る。直接寄付だけで860万円が集まり，今冬の開催も決定](https://www.4gamer.net/games/999/G999905/20230814041/)
 
 # DIY
 # Sozai
@@ -163,11 +178,17 @@
 -- [韓国だけ低画質で動画を見る？「ネットワーク使用料」 問題総まとめ｜韓国のIT&スタートアップ業界専門メディア「KORIT」](https://www.korit.jp/insights_parkjyungyoung_network)
 - [隣人がゲーム実況者でうるさい！深夜の配信に悩まされる男性　奇妙なテンションの声が翌朝まで続くことも - ライブドアニュース](https://news.livedoor.com/article/detail/25456399/)
 
+## Twitch じゃないけど
+
+- [“メッカ” が放送禁止用語になってた](https://anond.hatelabo.jp/20230818202459)
+- [魔法のシンボルで出てくる「六芒星」が漫画等で使用できず再デザインされる事態が起きている「ダイの大冒険も変わってた」](https://togetter.com/li/2238574)
 
 # PC
 
 - [新築で各部屋に10Gの光回線が使える有線LANカテゴリ6A以上を通してほしいとオーダーしたのに1G光対応の5Eになっていた「これはひどい」「よくあるトラブル…」](https://togetter.com/li/2269656)
 - [【特集】 同じ「4060」と「4090」だけど……GeForceのデスクトップとノートはどのぐらい違う？](https://pc.watch.impress.co.jp/docs/topic/feature/1541093.html)
+- [令和最新版! 新たなる激安 HDMI キャプチャ MS2130 で激安 1080p60 を体感せよ - polamjaggy nikki](https://polamjag.hatenablog.jp/entry/2023/08/20/225739)
+- [Intel N100搭載でLED電球並に省電力な超小型ファンレスPC「ASUS ExpertCenter PN42」検証 - エルミタージュ秋葉原](https://www.gdm.or.jp/review/2023/0814/500051)
 
 # Mac
 
@@ -189,3 +210,5 @@
 - [｢屋根が壊れてますよ｣と言う業者を絶対屋根に上げてはいけない…彼らを一発で退散させる"最強フレーズ" 点検を装ってわざと屋根を壊す悪徳業者がいる](https://president.jp/articles/-/73793)
 - [新NISAが始まっても投資に手を出してはいけない…経済学者が｢老後に備えるならコレ｣と唯一勧める金融商品【2023上半期BEST5】 金融機関の職員を手数料で食わせるようなもの](https://president.jp/articles/-/73938)
 - [警察が嫌がる苦情の入れ方（警察にとってダメージの大きい苦情の入れ方） | 元警察官による暴露ブログ](https://k-satu.work/effective-complaints/)
+- [NISA vs iDeCo 積立するならどっちがお得？おすすめの銘柄は？](https://www.risingbull.co.jp/stock/investment-nisa-ideco)
+- [親が亡くなる前にやっておきたいこと10選](https://www.ht-tax.or.jp/sozoku-guide/bucket-list)
