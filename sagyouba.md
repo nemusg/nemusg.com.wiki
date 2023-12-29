@@ -1,6 +1,8 @@
 # FoodPoison
 
 - [寄生虫「アニサキス」１億ワットで感電死…熊本大学、４年費やしアジで技術確立](https://www.yomiuri.co.jp/local/kyushu/news/20231221-OYTNT50108/)
+- [SNSの実態調査で判明！正露丸は本当にアニサキスの殺虫効果があった！ - ナゾロジー](https://nazology.net/archives/139165) ブコメ観る限り信ぴょう性怪し目です
+- [海外では「チャーハン症候群」と呼ばれる食中毒が話題→再加熱でも殺菌できない「セレウス菌」とは](https://togetter.com/li/2259514)
 
 # War
 
@@ -15,12 +17,15 @@
 - [テレワーク3年で半減、コロナ禍去り定着遠く　民間調査 - 日本経済新聞](https://www.nikkei.com/article/DGXZQOUA2270J0S3A820C2000000/)
 - [ブッキング・ドットコム、白タク指摘に「なぜタクシーの色に苦情を言うのか」　疑惑の旅行会社への送客継続 - TRAICY（トライシー）](https://www.traicy.com/posts/20231219286135/)
 - [ビッグモーターに下された行政処分で、金融庁が「お前は会社じゃない」と理由に挙げた実態がヤバすぎて数え役満だった](https://togetter.com/li/2265104)
+- [話題のマフィン屋、実店舗を晒すアカウントが現れる「この不在票が今後増えていくかどうかが非常に気になりますねぇ〜」](https://togetter.com/li/2262612)
+
 
 # Security
 
 - [「あの国」からの攻撃で日本の個人情報が大量流出...LINEヤフーのずさんな管理](https://itainews.com/archives/2031430.html)
 - [なぜLINEヤフーは個人情報流出を繰り返すのか…総務省が問題視する｢日本×韓国企業｣のガバナンス危機 日本を代表するIT企業の致命的な弱点](https://president.jp/articles/-/76774)
 - [偽セキュリティ警告（サポート詐欺）対策特集ページ | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構](https://www.ipa.go.jp/security/anshin/measures/fakealert.html)
+- [doda、個人ユーザー約10万人の情報が元勤務先から丸見えだった可能性　ブロック機能が「全角半角・大文字小文字が完全一致」でないと動かず](https://www.itmedia.co.jp/news/articles/2311/07/news161.html)
 
 # Layoff
 
@@ -29,6 +34,11 @@
 # AI
 
 - [これは嬉しい　ChatGPTプロンプト書き方のコツ、OpenAIが公開](https://ascii.jp/elem/000/004/175/4175960/)
+- [Amazon、生成AIスキルを習得できる無料講座を「AI Ready」で提供へ](https://www.itmedia.co.jp/news/articles/2311/21/news089.html)
+- [無料お絵描きアプリ「Krita」に画像生成AIを組み込んで落書きから美麗イラストを作成する方法まとめ、Stable DiffusionとControlNetをコマンドなしでサクッと導入可能](https://gigazine.net/news/20231121-krita-ai-diffusion/)
+- [OpenAI社員9割、サム・アルトマン氏復帰求め「退社も」　取締役会に - 日本経済新聞](https://www.nikkei.com/article/DGXZQOGN20C6B0Q3A121C2000000/)
+- [簡単にオリジナルChatGPTアプリが作れる『GPTs』で、ドット絵生成チャットを作成 - Taste of Tech Topics](https://acro-engineer.hatenablog.com/entry/2023/11/13/151645)
+- [【誰でも簡単】GPT の作り方｜ChatGPT研究所](https://chatgpt-lab.com/n/nb7ca3c406730)
 
 # Software
 
@@ -48,12 +58,21 @@
 -- [あらゆるサービスの解約情報が募る「解約.com」を作りました](https://zenn.dev/bannzai/articles/1eda9a5158b3d9)
 - [「YouTube、わざと遅くされている？」FirefoxやMicrosoft Edgeで回避する方法 | ライフハッカー・ジャパン](https://www.lifehacker.jp/article/2311stop-google-slowing-down-youtube-firefox-edge/)
 - [Evernote、無料プランを大幅制限　ノートの上限数が10万→50に](https://www.itmedia.co.jp/news/articles/2311/30/news155.html)
+- https://ip.guide/
+- [Mini vMac](https://lrusso.github.io/MinivMac/MinivMac.htm)
+- [DAZN退会、執拗な引き留めが物議...電話orチャットで手続き求める　消費者庁の見解は](https://www.j-cast.com/2023/11/17473242.html?p=all)
+- [しずかなインターネット](https://sizu.me/)
+- [ユーザ増加ペースは「Notion」超え、100万人以上が使うデジタルノートアプリ「Craft」の強みと可能性 - BRIDGE（ブリッジ）テクノロジー＆スタートアップ情報](https://thebridge.jp/2023/11/crafts-exceeds-notion-in-user-growth)
 
 # SNS
 
 - [X（Twitter）にバッキバキに打ちのめされて始まった2023年が終わりそうなので今年をいろいろ総括する話｜Togetter（トゥギャッター ）](https://note.com/togetter/n/n6a16288a5367)
 - [X（Twitter）でURLを貼るとツイートが表示されない問題、検証してみた結果→YouTube、Instagram、Yahoo!ニュースが非表示に](https://togetter.com/li/2276996)
-
+- [note株式会社を相手方とする発信者情報開示命令の決定に関するお知らせ｜堀口 英利 | Horiguchi Hidetoshi](https://note.com/hidetoshi_h_/n/nbfc4e54c1f36)
+- [Twitterよりいいじゃん。移行も自由なSNS、Blueskyに注目](https://www.gizmodo.jp/2023/11/bluesky-federation.html)
+- [Apple、マスク氏の反ユダヤ発言受け「X」での広告掲載を全面停止 - iPhone Mania](https://iphone-mania.jp/news-559845/)
+- [これからはXのリンクカードを小さいやつにするのが良さそう](https://catnose.me/notes/use-summary)
+- [Xでヤバ過ぎる詐欺広告を発見 広告として出てくる「なぜご飯を食べられないのですか？」は絶対踏むな | おたくま経済新聞](https://otakei.otakuma.net/archives/2023103005.html)
 
 # Web
 
@@ -71,12 +90,18 @@
 - [CSSの進化がすごすぎる！ 2つの画像を比較するスライダーは数行のコードで実装できるようになりました](https://coliss.com/articles/build-websites/operation/work/easy-comparison-slider.html)
 - [YouTube広告を16倍速であっという間に終わらせるChrome拡張が公開、広告ブロック警告を回避 | テクノエッジ TechnoEdge](https://www.techno-edge.net/article/2023/11/26/2332.html)
 - [「パパ活」情報が「Go Toイート」URLに表示 ドメイン流用の実態は？ | NHK](https://www3.nhk.or.jp/news/html/20231125/k10014268791000.html)
+-- [どうしてもドメインを永久保持できない企業向け 企業はどうドメインを捨てるべきか - web > SEO](https://webweb.hatenablog.com/blog/seo/expired-domain)
+- [CSSのmargin: auto;の仕組みをおさらい、最近の実装で使用される中央配置やナビゲーションのテクニック](https://coliss.com/articles/build-websites/operation/css/all-about-margin-auto-in-css.html)
+- [1つの HTML ファイルだけで完結する校正支援ツールの作り方](https://techblog.lycorp.co.jp/ja/20231106a)
+- [「いいね」や「賛成」、「レビュー」などのコンテキストをシームレスにアプリに統合できるコンポーネント・「Clickvote」](http://kachibito.net/useful-resource/clickvote)
+- [axe-auto-reporter というアクセシビリティ自動テストのためのスクリプトを公開しました](https://hyper-text.org/archives/2023/10/axe_auto_reporter.shtml)
 
 # Work
 
 - [毎日始業直後25分の技術キャッチアップがよくワークしている話｜helloyuki](https://sizu.me/helloyuki/posts/ubverm6hfxm7)
 - [もう仕事に追われたくない！自分起点で楽しく働くための自己管理術 - Qiita](https://qiita.com/technuma/items/df14245d75244b8f437d)
 - [チームにポジティブなコミュニケーションを増やす　スキルマップの使い方 - MonotaRO Tech Blog](https://tech-blog.monotaro.com/entry/2023/12/15/093000)
+- [「偽装フリーランス」が常態化する宅配業界　労働者の「無権利状態」を防ぐ立法を：東京新聞 TOKYO Web](https://www.tokyo-np.co.jp/article/291864)
 
 # Game
 
@@ -89,12 +114,15 @@
 - [2023年12月7日 - 「スプラトゥーン甲子園 2023 全国決勝大会」の開催延期および「Nintendo Live 2024 TOKYO」の開催中止のお知らせ｜任天堂](https://www.nintendo.co.jp/event/information/20231207/index.html)
 - [【Apex】ネッシーデザインのAPEXのLINE着せかえが370円で販売開始](https://apexlegends-leaksnews.com/nessdea/)
 - [ゲームを趣味にしている人の割合が多いのはどのくらいの収入の人たちなのか調べてみた - nonameのノート](https://noname774300.hatenablog.com/entry/2023/11/28/183000)
+- [カプコンが「PCゲームへの非公式MODの導入はチートと変わらない」との見解を示す](https://gigazine.net/news/20231102-capcom-mod-cheating/)
 
 
 # DIY
 # Sozai
 
 - [スペースコブラ風フォント](http://phpspot.org/blog/archives/2023/12/post_747.html)
+- [「葬送のフリーレン」、公式Xがフェルンの台詞「本気でございますか？」画像配布](https://game.watch.impress.co.jp/docs/news/1543651.html)
+- [無料で使えるいい感じの日本語フォント「しっぽり太ゴシック」](http://phpspot.org/blog/archives/2023/10/post_746.html)
 
 # Twitch 
 
@@ -108,6 +136,9 @@
 
 # Mac
 
+# Ryouri
+
+- [ペペロンチーノに「まさかの調味料」を入れると激ウマに？　板前歴20年が教えるレシピに驚き](https://sirabee.com/2023/11/07/20163192382/)
 
 # Sonota
 
