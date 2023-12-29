@@ -16,10 +16,16 @@
 -- [中国当局が「ガチャ」禁止　オンラインゲームの規制強化案　未成年者保護で](https://www.sankei.com/article/20231223-MGMMBPQL2FOZJMCZMB7IAWXBQQ/)
 - [テレワーク3年で半減、コロナ禍去り定着遠く　民間調査 - 日本経済新聞](https://www.nikkei.com/article/DGXZQOUA2270J0S3A820C2000000/)
 - [ブッキング・ドットコム、白タク指摘に「なぜタクシーの色に苦情を言うのか」　疑惑の旅行会社への送客継続 - TRAICY（トライシー）](https://www.traicy.com/posts/20231219286135/)
+-- [宿泊予約サイト「Booking.com」宿泊費未払い相次ぐ　施設のオーナーらが集団提訴へ | TBS NEWS DIG](https://newsdig.tbs.co.jp/articles/-/768256)
 - [ビッグモーターに下された行政処分で、金融庁が「お前は会社じゃない」と理由に挙げた実態がヤバすぎて数え役満だった](https://togetter.com/li/2265104)
 - [話題のマフィン屋、実店舗を晒すアカウントが現れる「この不在票が今後増えていくかどうかが非常に気になりますねぇ〜」](https://togetter.com/li/2262612)
 - [「生活できない」　埼玉県の“子供留守番禁止条例案”に批判相次ぐ | 毎日新聞](https://mainichi.jp/articles/20231007/k00/00m/010/199000c)
 -- ["子供留守番禁止"条例案が一因か　自公推薦現職が落選　埼玉・所沢 | 毎日新聞](https://mainichi.jp/articles/20231023/k00/00m/010/142000c)
+- [魔法のシンボルで出てくる「六芒星」が漫画等で使用できず再デザインされる事態が起きている「ダイの大冒険も変わってた」](https://togetter.com/li/2238574)
+- [蕨と川口とクルド人の問題に関して その2](https://anond.hatelabo.jp/20231004185255)
+- [ジャニーズ会見での「正義の暴走」　望月記者の醜悪な発言が浮き彫りにしたメディアの性質（古市憲寿）（全文） | デイリー新潮](https://www.dailyshincho.jp/article/2023/09280555/?all=1)
+- [庵野監督の顔写真グッズ10種以上を無断販売、男性用下着も カラー「法的手続を検討」 - 弁護士ドットコムニュース](https://www.bengo4.com/c_23/n_16559/)
+- [海賊版サイト「漫画村」、数億円稼いだ開設者「ネット広告は抜け穴だらけ」](https://www.yomiuri.co.jp/national/20230919-OYT1T50184/)
 
 # Security
 
@@ -41,6 +47,8 @@
 - [OpenAI社員9割、サム・アルトマン氏復帰求め「退社も」　取締役会に - 日本経済新聞](https://www.nikkei.com/article/DGXZQOGN20C6B0Q3A121C2000000/)
 - [簡単にオリジナルChatGPTアプリが作れる『GPTs』で、ドット絵生成チャットを作成 - Taste of Tech Topics](https://acro-engineer.hatenablog.com/entry/2023/11/13/151645)
 - [【誰でも簡単】GPT の作り方｜ChatGPT研究所](https://chatgpt-lab.com/n/nb7ca3c406730)
+- [商用利用OKの画像生成AI「Emi」公開　クリエイターと対話して開発、無断転載画像不使用](https://www.itmedia.co.jp/news/articles/2309/27/news158.html)
+- [「仕事のほぼ全部をChatGPTとやっている」　深津貴之さんの活用術　“身代わり”になる新ツールも開発中](https://www.itmedia.co.jp/news/articles/2308/30/news052.html)
 
 # Software
 
@@ -52,6 +60,7 @@
 # Figma
 
 - [Figmaの魅力がすぐわかる、仕事で即使える！おすすめテンプレ、プラグイン、ウィジェット【Figmaワークハック #4】 | ライフハッカー・ジャパン](https://www.lifehacker.jp/article/2312-figma-4/)
+- [Figma for VS Codeを使ってCSS実装する時のおすすめポイント - Goodpatch Tech Blog](https://goodpatch-tech.hatenablog.com/entry/figma-for-vscode)
 
 # WebService
 
@@ -65,6 +74,8 @@
 - [DAZN退会、執拗な引き留めが物議...電話orチャットで手続き求める　消費者庁の見解は](https://www.j-cast.com/2023/11/17473242.html?p=all)
 - [しずかなインターネット](https://sizu.me/)
 - [ユーザ増加ペースは「Notion」超え、100万人以上が使うデジタルノートアプリ「Craft」の強みと可能性 - BRIDGE（ブリッジ）テクノロジー＆スタートアップ情報](https://thebridge.jp/2023/11/crafts-exceeds-notion-in-user-growth)
+- [NURO光、広告でイラストを無断使用　絵が有料素材サイトに転載→気付かず利用か](https://www.itmedia.co.jp/news/articles/2309/04/news148.html)
+-- [NURO光、回線工事と顧客対応は遅いが炎上対応は爆速だと話題に](https://kabumatome.doorblog.jp/archives/65988126.html)
 
 # SNS
 
@@ -100,6 +111,14 @@
 - [CSSだけでスクリーンサイズやフォントサイズを取得、CSSの三角関数tan(atan2())はcalc()ではできない計算もできる](https://coliss.com/articles/build-websites/operation/css/get-screen-size-and-font-size-with-just-css.html)
 - [たった一行のCSSで複数カードの水平グリッドを簡単に揃えられる！ CSSのサブグリッド（subgrid）の基礎知識と使い方](https://coliss.com/articles/build-websites/operation/css/about-css-subgrid.html)
 - [BrowserStack：テスト自動化有料ツールの決定版](https://zenn.dev/acn_jp_sdet/articles/5eadc0ba5e6ecb)
+- [古いリセットCSSからはもう卒業！ モダンブラウザに最適化された新しいリセットCSS -A (more) Modern CSS Reset](https://coliss.com/articles/build-websites/operation/css/a-more-modern-css-reset.html)
+- [デバイスやOS、ブラウザなどユーザーエージェント情報を検出し、読みやすい形式で表示できる JavaScriptライブラリ・「UAParser.js」](http://kachibito.net/useful-resource/uaparser-js)
+- [アクセシビリティ試験で補助的に使えるブックマークレット集](https://hyper-text.org/archives/2023/09/%20a11y_test_assist_bookmarklets.shtml)
+- [CSSのみで実装された５００種類のローディングアニメーション「CSS Loaders」](http://phpspot.org/blog/archives/2023/09/csscss_loaders.html)
+- [VSCodeをプログラミングエディタとして強化しよう！ 便利な設定や拡張機能を紹介](https://codezine.jp/article/detail/18224)
+- [意外と奥深いCSSのfont-weightの話 - ICS MEDIA](https://ics.media/entry/230830/)
+- [ウェブアクセシビリティ検証ツール「Stark」 | Accessible & Usable](https://accessible-usable.net/2023/09/entry_230922.html)
+- [dl/dt/ddのスクリーンリーダーの読み上げをなんとかする](https://zenn.dev/yusukehirao/articles/dl-dt-dd-wai-aria)
 
 # Work
 
@@ -108,6 +127,8 @@
 - [チームにポジティブなコミュニケーションを増やす　スキルマップの使い方 - MonotaRO Tech Blog](https://tech-blog.monotaro.com/entry/2023/12/15/093000)
 - [「偽装フリーランス」が常態化する宅配業界　労働者の「無権利状態」を防ぐ立法を：東京新聞 TOKYO Web](https://www.tokyo-np.co.jp/article/291864)
 - [「アジャイルソフトウェア開発という概念」の源流は日本なのか 〜『日本企業はなぜ「強み」を捨てるのか 』を読んで〜 - bonotakeの日記](https://bonotake.hatenablog.com/entry/2023/10/24/055537)
+- [横向きA4サイズの現代アート。霞が関の「ポンチ絵」はどうして生まれたか？ その知られざる使命とは｜narumi](https://note.com/narumi/n/nf4210a6c6051)
+- [中年会社員が部署異動してつらかった話 - やしお](https://yashio.hatenablog.com/entry/20230830/1693397455)
 
 # Game
 
@@ -123,6 +144,9 @@
 - [カプコンが「PCゲームへの非公式MODの導入はチートと変わらない」との見解を示す](https://gigazine.net/news/20231102-capcom-mod-cheating/)
 - [ゲーム大会における任天堂の著作物の利用に関するガイドライン｜任天堂](https://www.nintendo.co.jp/tournament_guideline/index.html)
 -- [ゲーム大会を計画、主催される方へ。「ゲーム大会における任天堂の著作物の利用に関するガイドライン」を公開。 | トピックス | Nintendo](https://topics.nintendo.co.jp/article/13d6eda4-7e9a-4c01-abb7-2783eea71f36)
+- [ブックオフ限定デザインのレトロゲーム互換機全3種が登場！ 本日9月26日より予約開始](https://game.watch.impress.co.jp/docs/news/1534698.html)
+- [ガイドライン違反のゲームプレイ動画などのYouTube投稿者に懲役2年（執行猶予5年）の有罪判決。ゲーム動画配信初の有罪判決に - AUTOMATON](https://automaton-media.com/articles/newsjp/20230907-263293/)
+- [ファミコン版の初代「ドラゴンクエスト」が9,800円など、高騰するレトロゲーム](https://akiba-pc.watch.impress.co.jp/docs/news/news/1528456.html)
 
 # DIY
 # Sozai
@@ -130,12 +154,15 @@
 - [スペースコブラ風フォント](http://phpspot.org/blog/archives/2023/12/post_747.html)
 - [「葬送のフリーレン」、公式Xがフェルンの台詞「本気でございますか？」画像配布](https://game.watch.impress.co.jp/docs/news/1543651.html)
 - [無料で使えるいい感じの日本語フォント「しっぽり太ゴシック」](http://phpspot.org/blog/archives/2023/10/post_746.html)
+- [SVGとPNG完備のおしゃれなイラスト素材！ あらゆるメディアで完全無料で利用できる太っ腹ライセンス -Transhumans](https://coliss.com/articles/freebies/illustration-library-transhumans.html)
+- [デザイナーじゃなくても！見やすいスライド資料のための5つのコツ【Before／Afterあり】｜spicagraph](https://note.com/spicagraph/n/naf0de6e85929)
 
 # Twitch 
 
 - [韓国のTwitchに関するお知らせ](https://blog.twitch.tv/ja-jp/2023/12/05/an-update-on-twitch-in-korea/)
 -- [韓国だけ低画質で動画を見る？「ネットワーク使用料」 問題総まとめ｜韓国のIT&スタートアップ業界専門メディア「KORIT」](https://www.korit.jp/insights_parkjyungyoung_network)
 - [隣人がゲーム実況者でうるさい！深夜の配信に悩まされる男性　奇妙なテンションの声が翌朝まで続くことも - ライブドアニュース](https://news.livedoor.com/article/detail/25456399/)
+
 
 # PC
 
@@ -159,3 +186,6 @@
 - [「介護」が気になったら最初に読むnote｜ナースあさみ](https://note.com/asami300765/n/ndfc20681f60d)
 - [フリーレンさんがベイブレードとコラボした経緯が判明！ あらゆるコラボを成立させる『フリーレン構文』が話題に](https://togetter.com/li/2246187)
 - [新NISA､使わなきゃインフレで資産は減るばかり](https://toyokeizai.net/articles/-/707989)
+- [｢屋根が壊れてますよ｣と言う業者を絶対屋根に上げてはいけない…彼らを一発で退散させる"最強フレーズ" 点検を装ってわざと屋根を壊す悪徳業者がいる](https://president.jp/articles/-/73793)
+- [新NISAが始まっても投資に手を出してはいけない…経済学者が｢老後に備えるならコレ｣と唯一勧める金融商品【2023上半期BEST5】 金融機関の職員を手数料で食わせるようなもの](https://president.jp/articles/-/73938)
+- [警察が嫌がる苦情の入れ方（警察にとってダメージの大きい苦情の入れ方） | 元警察官による暴露ブログ](https://k-satu.work/effective-complaints/)
