@@ -14,6 +14,7 @@
 -- [中国当局が「ガチャ」禁止　オンラインゲームの規制強化案　未成年者保護で](https://www.sankei.com/article/20231223-MGMMBPQL2FOZJMCZMB7IAWXBQQ/)
 - [テレワーク3年で半減、コロナ禍去り定着遠く　民間調査 - 日本経済新聞](https://www.nikkei.com/article/DGXZQOUA2270J0S3A820C2000000/)
 - [ブッキング・ドットコム、白タク指摘に「なぜタクシーの色に苦情を言うのか」　疑惑の旅行会社への送客継続 - TRAICY（トライシー）](https://www.traicy.com/posts/20231219286135/)
+- [ビッグモーターに下された行政処分で、金融庁が「お前は会社じゃない」と理由に挙げた実態がヤバすぎて数え役満だった](https://togetter.com/li/2265104)
 
 # Security
 
@@ -46,6 +47,7 @@
 - [解約.com](https://kai8ku.com/cancellation_services)
 -- [あらゆるサービスの解約情報が募る「解約.com」を作りました](https://zenn.dev/bannzai/articles/1eda9a5158b3d9)
 - [「YouTube、わざと遅くされている？」FirefoxやMicrosoft Edgeで回避する方法 | ライフハッカー・ジャパン](https://www.lifehacker.jp/article/2311stop-google-slowing-down-youtube-firefox-edge/)
+- [Evernote、無料プランを大幅制限　ノートの上限数が10万→50に](https://www.itmedia.co.jp/news/articles/2311/30/news155.html)
 
 # SNS
 
@@ -64,6 +66,11 @@
 - [いいこと聞いた！ CSSのデフォルトとして記述しておくと便利、img要素に設定するスタイルのまとめ](https://coliss.com/articles/build-websites/operation/css/sensible-defaults-for-img-elements.html)
 - [Web制作者の念願がついに叶った！ height: 0;からheight: auto;へのトランジションをJavaScriptは無し、CSSで実装する方法](https://coliss.com/articles/build-websites/operation/css/css-transition-from-height-0-to-auto.html)
 - [VScodeだけでGit操作を完結させるのだ～～ッ!!](https://zenn.dev/praha/articles/db1c4bcc4ef48c)
+- [これはブックマークしておくと便利！ HTMLはdiv要素一つだけ、あとはCSSをコピペするだけで100種類以上のリボンを簡単に実装できる -CSS Ribbon Shapes](https://coliss.com/articles/build-websites/operation/css/css-ribbon-shapes.html)
+- [Vue.jsでフォームを開発するためのオープンソースのフレームワーク・「Vueform」](http://kachibito.net/useful-resource/vueform)
+- [CSSの進化がすごすぎる！ 2つの画像を比較するスライダーは数行のコードで実装できるようになりました](https://coliss.com/articles/build-websites/operation/work/easy-comparison-slider.html)
+- [YouTube広告を16倍速であっという間に終わらせるChrome拡張が公開、広告ブロック警告を回避 | テクノエッジ TechnoEdge](https://www.techno-edge.net/article/2023/11/26/2332.html)
+- [「パパ活」情報が「Go Toイート」URLに表示 ドメイン流用の実態は？ | NHK](https://www3.nhk.or.jp/news/html/20231125/k10014268791000.html)
 
 # Work
 
@@ -81,7 +88,7 @@
 - [「ゴエモンのようでゴエモンでない少しゴエモンなゲーム」はなぜ注目されないのか？『豆狸のバケル』から見る半端なゲームの悲哀](https://jp.ign.com/mameda-bakeru/72373/opinion/)
 - [2023年12月7日 - 「スプラトゥーン甲子園 2023 全国決勝大会」の開催延期および「Nintendo Live 2024 TOKYO」の開催中止のお知らせ｜任天堂](https://www.nintendo.co.jp/event/information/20231207/index.html)
 - [【Apex】ネッシーデザインのAPEXのLINE着せかえが370円で販売開始](https://apexlegends-leaksnews.com/nessdea/)
-
+- [ゲームを趣味にしている人の割合が多いのはどのくらいの収入の人たちなのか調べてみた - nonameのノート](https://noname774300.hatenablog.com/entry/2023/11/28/183000)
 
 
 # DIY
@@ -99,7 +106,9 @@
 
 - [新築で各部屋に10Gの光回線が使える有線LANカテゴリ6A以上を通してほしいとオーダーしたのに1G光対応の5Eになっていた「これはひどい」「よくあるトラブル…」](https://togetter.com/li/2269656)
 
-# Mac 
+# Mac
+
+
 # Sonota
 
 - [【特集】 スマホの処分方法はこれが正解。買取も含めて不要なスマホの捨て方をまとめてみた](https://pc.watch.impress.co.jp/docs/topic/feature/1552488.html)
@@ -108,3 +117,4 @@
 - [iDeCoは「最初から利回り17.5％のゲタを履かせてもらっている」有利な制度　55歳からでも「月2万円10年投資」で70万円の節税効果（マネーポストWEB） - Yahoo!ニュース](https://news.yahoo.co.jp/articles/9b157492f726eb11698383c420d693163ec954d4)
 - [新NISA「やってはいけないこと」「すべきこと」最後の総点検](https://diamond.jp/articles/-/335378)
 - [歩く速さは健康に長生きできるかどうかのサイン、保つ秘訣とは](https://natgeo.nikkeibp.co.jp/atcl/news/23/120400609/)
+- [「介護」が気になったら最初に読むnote｜ナースあさみ](https://note.com/asami300765/n/ndfc20681f60d)
