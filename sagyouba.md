@@ -30,12 +30,22 @@
 - [これは嬉しい　ChatGPTプロンプト書き方のコツ、OpenAIが公開](https://ascii.jp/elem/000/004/175/4175960/)
 
 # Software
+
+- [ブラウザだけでなく各種アプリに表示される広告も非表示にできる無料広告ブロッカー「Zen」、Windows・macOS・Linux対応でソースコードも公開中](https://gigazine.net/news/20231206-zen-blocker/)
+- [会計ソフト「やよい」に“実は確定申告できていなかった”不具合　「再度電子申告してほしい」](https://www.itmedia.co.jp/news/articles/2312/05/news206.html)
+- [Visual Studio Codeに入れるべき拡張機能【2023年最新版】 - Qiita](https://qiita.com/midiambear/items/f38686bd4d139e0cd46c)
+
+
 # Figma
+
+- [Figmaの魅力がすぐわかる、仕事で即使える！おすすめテンプレ、プラグイン、ウィジェット【Figmaワークハック #4】 | ライフハッカー・ジャパン](https://www.lifehacker.jp/article/2312-figma-4/)
+
 # WebService
 
 - [フォトからフォント検索](https://mojicity.jp/photokara/)
 - [解約.com](https://kai8ku.com/cancellation_services)
 -- [あらゆるサービスの解約情報が募る「解約.com」を作りました](https://zenn.dev/bannzai/articles/1eda9a5158b3d9)
+- [「YouTube、わざと遅くされている？」FirefoxやMicrosoft Edgeで回避する方法 | ライフハッカー・ジャパン](https://www.lifehacker.jp/article/2311stop-google-slowing-down-youtube-firefox-edge/)
 
 # SNS
 
@@ -51,6 +61,9 @@
 - [freee、デザインシステム「vibes」を公開　アクセシビリティをはじめとするフロントエンド開発のノウハウが満載 | プレスリリース | freee株式会社](https://corp.freee.co.jp/news/20231219_design.html)
 - [アクセシビリティオーバーレイってなんなのか - Qiita](https://qiita.com/mu_tomoya/items/8bd2696c1ce79db53b3c)
 - [CSSで句読点括弧のカーニングができるようになるぞ！ 日本語が読みやすくなる最近サポートされた・近日サポートされるCSSの機能のまとめ](https://coliss.com/articles/build-websites/operation/css/css-4-features-for-i18n.html)
+- [いいこと聞いた！ CSSのデフォルトとして記述しておくと便利、img要素に設定するスタイルのまとめ](https://coliss.com/articles/build-websites/operation/css/sensible-defaults-for-img-elements.html)
+- [Web制作者の念願がついに叶った！ height: 0;からheight: auto;へのトランジションをJavaScriptは無し、CSSで実装する方法](https://coliss.com/articles/build-websites/operation/css/css-transition-from-height-0-to-auto.html)
+- [VScodeだけでGit操作を完結させるのだ～～ッ!!](https://zenn.dev/praha/articles/db1c4bcc4ef48c)
 
 # Work
 
@@ -63,7 +76,13 @@
 - [【RTA in Japan】もか氏インタビュー前編 「ゲーム最速クリア勢」が駆け抜けた道のり | 東スポWEB](https://www.tokyo-sports.co.jp/articles/-/286570)
 - [ターン制ストラテジー『Mobile Suit Baba』Itch.ioにて期間限定無料配布中。『Baba Is You』開発者によるどことなく既視感のあるマス目バトル - AUTOMATON](https://automaton-media.com/articles/newsjp/202312222-276948/)
 - [【海外の反応】APEXの過去2ヶ月のTwitch視聴者数、2020年以来最低のレベルに](https://apexlegends-leaksnews.com/twitsus/)
+-- [【悲報】APEXのTwitch同接者数、フォートナイトの1/100以下に](https://apexlegends-leaksnews.com/fotha1010/)
 - [Access Accepted第778回：ゲーム業界で急速に進むアクセシビリティへの動き](https://www.4gamer.net/games/036/G003691/20231208104/)
+- [「ゴエモンのようでゴエモンでない少しゴエモンなゲーム」はなぜ注目されないのか？『豆狸のバケル』から見る半端なゲームの悲哀](https://jp.ign.com/mameda-bakeru/72373/opinion/)
+- [2023年12月7日 - 「スプラトゥーン甲子園 2023 全国決勝大会」の開催延期および「Nintendo Live 2024 TOKYO」の開催中止のお知らせ｜任天堂](https://www.nintendo.co.jp/event/information/20231207/index.html)
+- [【Apex】ネッシーデザインのAPEXのLINE着せかえが370円で販売開始](https://apexlegends-leaksnews.com/nessdea/)
+
+
 
 # DIY
 # Sozai
@@ -71,7 +90,15 @@
 - [スペースコブラ風フォント](http://phpspot.org/blog/archives/2023/12/post_747.html)
 
 # Twitch 
+
+- [韓国のTwitchに関するお知らせ](https://blog.twitch.tv/ja-jp/2023/12/05/an-update-on-twitch-in-korea/)
+-- [韓国だけ低画質で動画を見る？「ネットワーク使用料」 問題総まとめ｜韓国のIT&スタートアップ業界専門メディア「KORIT」](https://www.korit.jp/insights_parkjyungyoung_network)
+- [隣人がゲーム実況者でうるさい！深夜の配信に悩まされる男性　奇妙なテンションの声が翌朝まで続くことも - ライブドアニュース](https://news.livedoor.com/article/detail/25456399/)
+
 # PC
+
+- [新築で各部屋に10Gの光回線が使える有線LANカテゴリ6A以上を通してほしいとオーダーしたのに1G光対応の5Eになっていた「これはひどい」「よくあるトラブル…」](https://togetter.com/li/2269656)
+
 # Mac 
 # Sonota
 
@@ -80,3 +107,4 @@
 - [「OK」って何の略か知ってる？【2023年回顧】](https://www.huffingtonpost.jp/entry/story_jp_657963e6e4b0881b79190687)
 - [iDeCoは「最初から利回り17.5％のゲタを履かせてもらっている」有利な制度　55歳からでも「月2万円10年投資」で70万円の節税効果（マネーポストWEB） - Yahoo!ニュース](https://news.yahoo.co.jp/articles/9b157492f726eb11698383c420d693163ec954d4)
 - [新NISA「やってはいけないこと」「すべきこと」最後の総点検](https://diamond.jp/articles/-/335378)
+- [歩く速さは健康に長生きできるかどうかのサイン、保つ秘訣とは](https://natgeo.nikkeibp.co.jp/atcl/news/23/120400609/)
