@@ -5,6 +5,9 @@
 - [人手不足が叫ばれているのに東証一部企業が45歳以上をリストラする理由が見えてきた - orangeitems’s diary](https://www.orangeitems.com/entry/2019/03/28/164956)
 # Security
 - [リンクを作る時の target="_blank" の危険性 - 隙あらば寝る](https://yoru9zine.hatenablog.com/entry/2017/03/17/230729)
+- [ラブライブ！公式サイト乗っ取りに使われた「ドメイン移管」の仕組みとは　“10連休”に危険潜む？ - ITmedia NEWS](https://www.itmedia.co.jp/news/articles/1904/05/news110.html)
+- [「マンガワン」データ不正改変容疑　ヤフー社員を書類送検へ - 芸能社会 - SANSPO.COM（サンスポ）](https://www.sanspo.com/geino/news/20190412/tro19041202000001-n1.html)
+- [WordPressプラグインを狙う攻撃が活発化している件をまとめてみた - piyolog](https://piyolog.hatenadiary.jp/entry/2019/04/17/183000)
 # Software
 - [VSCode内でテキスト比較（diff）する3つの方法 | HPcode](https://haniwaman.com/vscode-diff/)
 # Figma
@@ -50,7 +53,12 @@
 - [CSS3とjQueryで作ったテキストアニメーション「sahansira/Text-Slider」](http://phpspot.org/blog/archives/2019/04/css3jquerysahan.html)
 - [パワポやExcelのグラフを色弱者にも分かりやすくするセットを有志が無料配布　作者「将来は標準設定に」 - ねとらぼ](https://nlab.itmedia.co.jp/nl/articles/1903/14/news120.html)
 - [CSSでフォルダツリーを作る](http://kachibito.net/css/file-tree-css)
+- [CSSについて誰も私に教えてくれなかった大切なこと -プロパティやセレクタがパフォーマンスに与える影響 | コリス](https://coliss.com/articles/build-websites/operation/css/things-nobody-ever-taught-me-about-css.html)
+- [faviconをローディングアニメーションさせる「favloader」](http://phpspot.org/blog/archives/2019/04/faviconfavloade.html)
+- [【photoshop】風景写真をイラスト・アニメ風に加工する | briccolog｜東京都渋谷区のウェブ制作会社ブリコルール](https://www.bricoleur.co.jp/blog/archives/4955)
+- [WordPressをやめ、静的サイトジェネレーターで高速化した話 - ICS MEDIA](https://ics.media/entry/190410/)
 # Game
+- [ゲームファン7100人以上が選んだ“平成のゲーム 最高の1本”、第1位は1995年発売の『クロノ・トリガー』に！ - ファミ通.com](https://www.famitsu.com/news/201904/22175124.html)
 # DIY
 # Sozai
 - [フリーのプログラミング用フォントを直接試せる・「Programming Fonts」](http://kachibito.net/useful-resource/programming-fonts)
@@ -78,3 +86,5 @@
 - [豊富なコンポーネントを含んだBootstrap 4向けのフリーUIキット・「Fire」](http://kachibito.net/useful-resource/fire)
 - [入浴中、子どもの体内に…膨らむカプセルおもちゃに注意：朝日新聞デジタル](https://www.asahi.com/articles/ASM2H4CDWM2HUTFL006.html)
 - [アラサーでお腹が出てきたらダイエットよりもこんなことをやったほうがいいかも？「いつの間にか腹筋割れた」「腰回りが安定した」 - Togetter](https://togetter.com/li/1322580)
+- [脳科学教授に聞いた話。長く集中して勉強するにはこれらのことを知っているといいのかも「脳は数時間の勉強では疲れない」 - Togetter](https://togetter.com/li/1340604)
+- [Google Japan Blog: テクノロジーの力で社会をより良いものに。日本全国 1000 万人にデジタルスキルトレーニングを提供します](https://japan.googleblog.com/2019/04/1000.html)
