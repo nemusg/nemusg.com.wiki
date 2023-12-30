@@ -12,6 +12,10 @@
 # Figma
 # WebService
 - [正規表現が嫌いな人のための正規表現チートシート・「I Hate Regex」](http://kachibito.net/useful-resource/i-hate-regex)
+- [noteからコンテンツをエクスポートする方法がないというリスク｜ほりまさたけ｜note](https://note.com/mehori/n/n476499f52eff)
+- [任意のSVGアイコンを一括で管理、スタイルの変更、エクスポートできるSVGマネージャ兼エディタ・「Norde Source」](http://kachibito.net/useful-resource/norde-source)
+
+
 # Web
 - [「Webデザイナーはコーディングできるべきか」という議論に対する私の考え | Stocker.jp / diary](https://stocker.jp/diary/designer-coding/)
 - [clip-pathで背景を斜めにカットする](http://kachibito.net/css/css-edges-with-clip-path)
@@ -19,8 +23,16 @@
 - [7年間使ってきたWordPressを捨ててContentful+Gatsby+Netlifyにしたら爆速になったし経緯とか教訓とか語る - Qiita](https://qiita.com/kfurumiya/items/d0f4a327318b88bd6199)
 - [フロントエンドエンジニアから、デザイナーさんに意識してほしい10のこと｜Pittan｜note](https://note.com/pittan/n/n5789d09c5575)
 - [2020年に最適なfont-familyの書き方 - ICS MEDIA](https://ics.media/entry/200317/)
+- [任意のWebサイトのURLを入力するだけでダークモード用のCSSを自動で作成してくれる・「Night Eye」](http://kachibito.net/useful-resource/night-eye)
+- [CSS製の斜めやジグザグなどの境界を手軽に作れる・「CSS Section Separator Generator」](http://kachibito.net/useful-resource/css-section-separator-generator)
+- [CSSだけで任意のテキストを1クリックで全選択](http://kachibito.net/css/css-only-select-all)
+- [freeeアクセシビリティー・ガイドラインを一般公開しました - freee Developers Blog](https://developers.freee.co.jp/entry/a11y-guidelines-202004.0)
+- [CSSでアイコンをテキストに揃えるのはこれで簡単になる！CSSの新しい単位「lh」「rlh」が登場 | コリス](https://coliss.com/articles/build-websites/operation/css/css-lh-and-rlh-units.html)
+
+
 # Game
 - [2010年代のゲームを振り返ろう！ここ10年で最高の30本はこれだ！](https://jp.ign.com/games/41122/feature/20101030)
+- [どうぶつの森で『クリプトとレイス』を作り上げる海外プレイヤー現る](https://www.reddit.com/r/apexlegends/comments/fo6848/our_attempt_at_making_crypto_and_wraith_in_animal/)
 # Work
 - [ミルクボーイがアジャイルを説明したら - Tommy - Medium](https://medium.com/@tommy109/%E3%82%A2%E3%82%B8%E3%83%A3%E3%82%A4%E3%83%AB%E3%82%92%E3%83%9F%E3%83%AB%E3%82%AF%E3%83%9C%E3%83%BC%E3%82%A4%E3%81%8C%E8%AA%AC%E6%98%8E%E3%81%97%E3%81%9F%E3%82%89-ce06e1c85d05)
 - [ミルクボーイ「メテオフォール型開発」 - 実践ゲーム製作メモ帳2](http://eiki.hatenablog.jp/entry/meteofall_milkboy)
