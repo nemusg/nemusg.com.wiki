@@ -9,6 +9,7 @@
 - [Let's EncryptがはまったGolangの落とし穴 - ぼちぼち日記](https://jovi0608.hatenablog.com/entry/2020/03/09/094737)
 
 # Software
+- [フォント管理に大活躍！好きな文字でフォントを一覧表示できる、Win, Mac, Linux対応の国産無料アプリ -fontvuer | コリス](https://coliss.com/articles/build-websites/operation/design/fontvuer.html)
 # Figma
 # WebService
 - [正規表現が嫌いな人のための正規表現チートシート・「I Hate Regex」](http://kachibito.net/useful-resource/i-hate-regex)
@@ -28,6 +29,8 @@
 - [CSSだけで任意のテキストを1クリックで全選択](http://kachibito.net/css/css-only-select-all)
 - [freeeアクセシビリティー・ガイドラインを一般公開しました - freee Developers Blog](https://developers.freee.co.jp/entry/a11y-guidelines-202004.0)
 - [CSSでアイコンをテキストに揃えるのはこれで簡単になる！CSSの新しい単位「lh」「rlh」が登場 | コリス](https://coliss.com/articles/build-websites/operation/css/css-lh-and-rlh-units.html)
+- [イラストが楽しいサイトまとめ：2020年6月](http://bashalog.c-brains.jp/20/06/30-172443.php)
+- [HTMLコーダーにとっての2020年。アンケート結果から分析するイマドキのウェブ制作 - ICS MEDIA](https://ics.media/entry/200710/)
 
 
 # Game
@@ -37,12 +40,21 @@
 - [ミルクボーイがアジャイルを説明したら - Tommy - Medium](https://medium.com/@tommy109/%E3%82%A2%E3%82%B8%E3%83%A3%E3%82%A4%E3%83%AB%E3%82%92%E3%83%9F%E3%83%AB%E3%82%AF%E3%83%9C%E3%83%BC%E3%82%A4%E3%81%8C%E8%AA%AC%E6%98%8E%E3%81%97%E3%81%9F%E3%82%89-ce06e1c85d05)
 - [ミルクボーイ「メテオフォール型開発」 - 実践ゲーム製作メモ帳2](http://eiki.hatenablog.jp/entry/meteofall_milkboy)
 - [最強の振り返りメソッド「KPT法」で、失敗を反省するどころか、長所も希望も見つかった話 - STUDY HACKER｜これからの学びを考える、勉強法のハッキングメディア](https://studyhacker.net/kpt-jissen-hokoku)
+- [メルカリ社内Slack利用ガイドラインを一挙公開しました〜！！#メルカリな日々 | mercan (メルカン)](https://mercan.mercari.com/articles/23325/)
+- [新卒・就活中のUXデザイナーに伝えたこと](https://yasuhisa.com/could/article/job-interview/)
 # Sozai
 - [CC0で配布のゆるい手書き風の絵文字フォント・「beedii」](http://kachibito.net/useful-resource/beedii)
+- [商用利用無料！手書きの日本語フリーフォント、筆文字・毛筆の日本語フリーフォントの総まとめ | コリス](https://coliss.com/articles/freebies/handwriting-japanese-free-fonts.html)
+- [マンガ向けフリーフォントのざっくりまとめ - Togetter](https://togetter.com/li/1556278)
+
+
+
 # Stream
 - [ライブ配信プラットフォーム「Mildom」における、当社コンテンツを使った投稿・配信の禁止について | 株式会社Cygames](https://www.cygames.co.jp/press/press-20563/)
+
 
 # PC
 # Mac 
 # Sonota
 - [長座体前屈を一瞬で柔らかくする方法３選：効果とやり方について解説！ - 姿勢とボディメイクを考える](https://www.bodymakerpt.work/entry/20200308/1583662523)
+- [「会社が倒産😱」「家にスズメバチの巣が🐝」など申請すれば控除やお金が貰える制度のまとめが参考になる「これはとてもありがたい情報」 - Togetter](https://togetter.com/li/1556708)
