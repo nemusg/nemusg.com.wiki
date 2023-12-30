@@ -37,6 +37,9 @@
 - [バルミューダ、スマホ事業を終了](https://www.itmedia.co.jp/news/articles/2305/12/news158.html)
 - [「モンスターエナジー」権利元、過去に『ポケモン』や『モンスターハンター』などの商標登録異議を大量に申し立てていた - AUTOMATON](https://automaton-media.com/articles/newsjp/20230406-243229/)
 - [サイバー警察に家宅捜索されたときの備え方　ネット時代の警察リスクと対策｜lain｜note](https://note.com/lain367/n/n4287e5058888)
+- [【重要】LINE BLOG サービス終了のお知らせ : LINE BLOG 運営スタッフブログ 公式ブログ](https://lineblog.me/official/archives/1062469364.html)
+- [東京電力、家庭料金6月から29%値上げ　経産省に申請](https://www.nikkei.com/article/DGXZQOUC233Y10T20C23A1000000/)
+- [木村花さん母をネット掲示板で中傷した疑い　都内の男を書類送検：朝日新聞デジタル](https://www.asahi.com/articles/ASR145GM3R14UTIL00M.html)
 
 # Security
 
@@ -47,6 +50,8 @@
 - [日経XTECH曰く「SSL証明書の発行者がLet's Encryptならまず詐欺」 | スラド セキュリティ](https://security.srad.jp/story/23/10/09/0328248/)
 - [総務省｜報道資料｜ヤフー株式会社に対する行政指導](https://www.soumu.go.jp/menu_news/s-news/01kiban18_01000203.html)
 - [Wi-Fiルーターのサポート期間 - Qiita](https://qiita.com/ankokuty/items/977afbb2534b1b5f9b6c)
+- [WordPressの“古いプラグインやテーマ”から侵入するサイバー攻撃、ロシアの企業が発表　標的のアドオンリストあり](https://www.itmedia.co.jp/news/articles/2301/10/news040.html)
+- [Twitterからメールアドレスが漏洩、「Firefox Monitor」で確認を](https://news.mynavi.jp/techplus/article/20230107-2556186/)
 
 # Layoff
 
@@ -64,7 +69,9 @@
 - [アメリカでレイオフされた　つづき｜Kaori Yamaguchi｜note](https://note.com/kaori_yamaguchi/n/nbb464c144408)
 - [グーグル社員に突然届く“退職パッケージ”。労働組合｢違法な解雇は許さない｣](https://www.businessinsider.jp/post-266293)
 - [メタ、人事評価で「期待以下」続出　リストラ予兆か](https://jp.wsj.com/articles/og-mark-returns-at-meta-as-facebook-parent-gives-thousands-of-staff-subpar-reviews-d45d288b)
-
+- [GitHubが社員の10％にあたる300人をレイオフし、フルリモート体制に移行するとの報道。GitLabも7％のレイオフを発表](https://www.publickey1.jp/blog/23/github10300gitlab7.html)
+- [【独自】本当は「全社員の4割を削減」だった──スマートニュース、レイオフ騒動の深層 | DIAMOND SIGNAL](https://signal.diamond.jp/articles/-/1586)
+- [ツイッター社員5分の1以下に　米報道、1300人に減少 ｜ 共同通信](https://nordot.app/989319388919431168)
 
 # AI
 
@@ -79,6 +86,9 @@
 - [あらいずみるいさんに「AI堕ち」などと妄想をぶつけた反AIさん達、無事死亡](https://togetter.com/li/2205644)
 - [「これはヤバい」「写真を何百枚も撮る必要がなくなる」 ドラッグするだけで自由自在に画像編集できるAIツール「DragGAN」 ｜ ガジェット通信 GetNews](https://getnews.jp/archives/3411477)
 - [乗り遅れた人向け！ 「ChatGPT」を身近に感じられる無料サービス・拡張機能7選](https://news.mynavi.jp/article/20230408-2648081/)
+- [アニメをリアルタイムで高解像度化するChrome拡張　「mimic」開発会社がAI活用　利用は無料](https://www.itmedia.co.jp/news/articles/2301/26/news129.html)
+- [日本語キーワードも対応したAIベースの国産カラーパレットジェネレーター・「ColorMagic」](http://kachibito.net/useful-resource/colormagic)
+- [AI素材.com](https://aisozai.com/)
 
 # Software
 
@@ -113,7 +123,7 @@
 - [QRコードをデザインする新しい方法で、かなり自由にデザインしてQRコードを作成できるオンラインツール -QR code designer](https://coliss.com/articles/build-websites/operation/work/qr-code-designer.html)
 - [画像や動画の背景を自動で除去するオープンソースのAIアプリ・「BackgroundRemover」](http://kachibito.net/useful-resource/backgroundremover)
 - [note、ついにインポート/エクスポートに対応](https://www.watch.impress.co.jp/docs/news/1483560.html)
-
+- [シンプルすぎて何をしたらいいのかわからない…40代以上がグーグルよりヤフーを愛用する理由 Z世代とオトナ世代の知られざる違い](https://president.jp/articles/-/64884)
 
 # SNS
 
@@ -206,6 +216,7 @@
 - [中年会社員が部署異動してつらかった話 - やしお](https://yashio.hatenablog.com/entry/20230830/1693397455)
 - [【プロの裏技】情報が少ない不動産会社やスタートアップ企業に就職するときは会社HPや口コミサイトだけではなく、ごまかしのきかない「厚生年金の事務所検索」で検索して社会保険加入者を調べるといいらしい](https://togetter.com/li/2114368)
 - [「仁義を切って」「鉛筆なめなめ」は通じない？　「おっさんビジネス用語」の使い方と落とし穴](https://www.sankei.com/article/20230228-NSCTZBGNR5LAXFZZSKNYFESXSQ/)
+- [なぜ、日本人はあえてプレイングマネージャーになろうとするか - orangeitems’s diary](https://www.orangeitems.com/entry/2023/02/11/120000)
 
 # Game
 
@@ -241,10 +252,6 @@
 - [サトシとレッドの分岐点](http://pkmnheight.blogspot.com/2023/03/blog-post.html)
 
 
-# DIY
-
-
-
 # Sozai
 
 - [スペースコブラ風フォント](http://phpspot.org/blog/archives/2023/12/post_747.html)
@@ -257,6 +264,9 @@
 - [もうこれでSVGアイコンを探すときに困らない！ 無料で利用できるアイコンライブラリを横断検索できる便利サイト -Icônes](https://coliss.com/articles/build-websites/operation/work/icon-explorer-with-searching-icones.html)
 - [『ずんだもん』企業勢も“問い合わせナシ”で読み上げやイラストの「無料使用」が可能に。プロゲーマーやVTuberとのコラボ期待](https://news.denfaminicogamer.jp/news/230328b)
 - [商用利用無料、国内のフリーイラスト素材の総まとめ](https://coliss.com/articles/freebies/freebies-illustrations.html)
+- [プログラミング用フォントとUIデザインのどちらにも使える！ 美しさと読みやすさを兼ね備えたフォント「Martian Mono」](https://coliss.com/articles/build-websites/operation/work/martian-mono.html)
+- [マクドナルドが「ティロリティロリ」音源を配布　「ぜひご活用ください」](https://www.itmedia.co.jp/news/articles/2301/19/news111.html)
+
 
 # Twitch 
 
@@ -269,6 +279,7 @@
 - [“メッカ” が放送禁止用語になってた](https://anond.hatelabo.jp/20230818202459)
 - [魔法のシンボルで出てくる「六芒星」が漫画等で使用できず再デザインされる事態が起きている「ダイの大冒険も変わってた」](https://togetter.com/li/2238574)
 - [「なるほどですね」？ | ことば（放送用語） - 最近気になる放送用語 | NHK放送文化研究所](https://www.nhk.or.jp/bunken/summary/kotoba/term/124.html)
+- [Vtuber辞めなきゃよかった](https://anond.hatelabo.jp/20230104010621)
 
 # PC
 
@@ -318,3 +329,6 @@
 - [【完結】大家に「部屋を出て行って」と言われたので立ち退き料の交渉をしたら…相手の提示額が一瞬で変わった / 立ち退きバトル（第7話）](https://rocketnews24.com/2023/03/17/1799140/)
 - [「確定申告はヤバい」って聞くけど、実際何が大変なの？【開業初年のライターの場合】 - JUNERAY](https://juneray.hatenablog.com/entry/kakuteishinkoku_yabaidesuwa)
 - [ラクすぎて泣いた！　確定申告の医療費計算、マイナポータルなら“一瞬”で終わる](https://www.itmedia.co.jp/news/articles/2302/16/news084.html)
+- [妻はいくら働いたら税金その他が高くなるのか？WBSの画像がわかりやすい→「年130万で税金全部乗せは狂ってる」](https://togetter.com/li/2067377)
+- [水道管凍結防止で水を出したまま「基本的にやめてほしい」仙台市 | khb東日本放送](https://www.khb-tv.co.jp/news/14828391)
+- [【漫画】新成人に読んでもらいたい、お酒を飲んで失敗しないための、悪酔いを防ぐ飲み方『白熱日本酒教室』](https://togetter.com/li/2040067)
