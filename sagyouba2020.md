@@ -40,8 +40,8 @@
 - [アニメーションしながら動的に順位が入れ替わるバーチャートを生成できるOSS・「Bar chart race generator」](http://kachibito.net/useful-resource/bar-chart-race-generator)
 - [パワポっぽさを脱却する〈色彩編〉｜PowerPoint+｜note](https://note.com/powerpoint_plus/n/n4ac401a71729)
 - [たった1行のCSSでこれなら簡単！すでに制作済みのWebサイト・スマホアプリをダークモードに対応させる方法 | コリス](https://coliss.com/articles/build-websites/operation/css/one-line-dark-mode-using-css.html)
-
-
+- [こんなことができるんだ！CSSのボーダーを破線や点線にするスタイルシートのテクニック | コリス](https://coliss.com/articles/build-websites/operation/css/css-borders-with-background-image.html)
+- [複数サンプルも用意されているBootstrap 5ベースのオープンソースの管理画面テンプレート・「Volt」](http://kachibito.net/useful-resource/volt)
 
 # Game
 - [2010年代のゲームを振り返ろう！ここ10年で最高の30本はこれだ！](https://jp.ign.com/games/41122/feature/20101030)
@@ -50,6 +50,9 @@
 - [『フォートナイト』の乱。Appleに不満があるからってゲームファンを傭兵にするのはなんか違うんじゃない？ #FreeFortnite | ギズモード・ジャパン](https://www.gizmodo.jp/2020/08/dont-involve-gamers-in-corp-war.html)
 - [ばいばいアップル税。史上最大の金づる『フォートナイト』のエピックバトルが今はじまる | ギズモード・ジャパン](https://www.gizmodo.jp/2020/08/bye-bye-apple-tax.html)
 - [アップル、フォートナイトのEpicに開発者アカウント停止を予告。「他社Unreal Engineアプリに甚大な影響」(Epic) - Engadget 日本版](https://japanese.engadget.com/apple-vs-epic-dev-account-unreal-engine-225158884.html)
+- [スーパーファミコンの「らんま1/2 爆烈乱闘篇」はキャラクターもの格闘ゲームの一つの完成形だ、という話 - ねとらぼ](https://nlab.itmedia.co.jp/nl/articles/2008/29/news012.html)
+- [うみみゃぁ！　伝説のフリーゲームが，ついにスマホに。「Elona Mobile」プレイレポート](https://www.4gamer.net/games/476/G047649/20200826089/)
+
 
 # Work
 - [ミルクボーイがアジャイルを説明したら - Tommy - Medium](https://medium.com/@tommy109/%E3%82%A2%E3%82%B8%E3%83%A3%E3%82%A4%E3%83%AB%E3%82%92%E3%83%9F%E3%83%AB%E3%82%AF%E3%83%9C%E3%83%BC%E3%82%A4%E3%81%8C%E8%AA%AC%E6%98%8E%E3%81%97%E3%81%9F%E3%82%89-ce06e1c85d05)
@@ -78,3 +81,4 @@
 - [著作権についてフローチャートでまとめてみた｜かわちゃん｜note](https://note.com/kawatyanlife/n/n6ff86b2f12c5)
 - [エアコンの室外機をぬれタオルで冷やす方法が拡散 → 本当に効果あるのかダイキンに聞いてみた - ねとらぼ](https://nlab.itmedia.co.jp/nl/articles/2008/18/news057.html)
 - [「プログラミング的思考」で問題解決できる子どもを増やしたい。NHKのプログラミング教育番組が目指す未来とは。 | アンドエンジニア](https://and-engineer.com/articles/XwkkThEAACMAnCeY)
+- [この利用規約がすごい 2020 【Uber Eats編】 - フジイユウジ::ドットネット](https://fujii-yuji.net/2020/08/24/112506)
