@@ -7,6 +7,7 @@
 # War
 
 - [反転攻勢「失敗」のウクライナ、50万人動員検討の背景は　小泉悠氏：朝日新聞デジタル](https://digital.asahi.com/sp/articles/ASRDN66KKRDNUHBI02D.html?ptoken=01HJ87VGFXMFB2ASHS121SCF6Q)
+- [ダム決壊、30集落が浸水　ロシアを非難「救助隊に銃撃」 ｜ 共同通信](https://nordot.app/1039316104109899994)
 
 # News
 
@@ -28,6 +29,12 @@
 - [海賊版サイト「漫画村」、数億円稼いだ開設者「ネット広告は抜け穴だらけ」](https://www.yomiuri.co.jp/national/20230919-OYT1T50184/)
 - [【『Temu』って危険なの！？】話題の"激安通販"の「正体」と「注意点」を徹底解説！実際に買い物もしてみたところ…｜ずんだもんと学ぶ「激安商品」の実態 No.55](https://www.youtube.com/watch?v=SzimS0MnaN4)
 - [5ちゃんねる、専用ブラウザ「Jane Style」による反乱で大混乱に](https://kabumatome.doorblog.jp/archives/66010472.html)
+- [PayPayは「汗をかかずにもうかるシステム」か？　コード決済の手数料がTwitterで物議に](https://www.itmedia.co.jp/news/articles/2306/29/news143.html)
+- [楽天 解体寸前 | ダイヤモンド・オンライン](https://diamond.jp/list/feature/p-rakuten2023)
+- [ネコポス・クロネコDM便終了　ヤマト、日本郵便の配送網活用へ](https://www.watch.impress.co.jp/docs/news/1509790.html)
+- [「らくらくホン」のFCNTが民事再生　負債約1300億円 - 日本経済新聞](https://www.nikkei.com/article/DGXZQOUC25B6Y0V20C23A5000000/)
+- [赤字で苦戦の楽天モバイルが出した「収益化までのイメージ」グラフがじわじわ来る「雑ぅ！！」「抽象的すぎる」](https://togetter.com/li/2147242)
+- [バルミューダ、スマホ事業を終了](https://www.itmedia.co.jp/news/articles/2305/12/news158.html)
 
 # Security
 
@@ -44,6 +51,11 @@
 - [配達員切り３万人/ヤマト、一斉に通告/「黙って７カ月後にクビになれと…」](https://www.jcp.or.jp/akahata/aik23/2023-08-08/2023080801_02_0.html)
 - [楽天社員だけど働かない社員をリストラしてくれ！！！](https://anond.hatelabo.jp/20230806234821)
 - [【Apex】EA、APEXがシーズン17で業績不振に陥っていることを認める](https://apexlegends-leaksnews.com/eamitm/)
+- [クックパッドが人員削減の合理化と営業損失計上を発表　対象人員数は110名 : 官報ブログ](https://kanpo-kanpo.blog.jp/archives/40112471.html)
+-- [ポエム路線のクックパッド、今年3回目のリストラで従業員の半数以上がいなくなる模様](https://kabumatome.doorblog.jp/archives/66009204.html)
+-- [クックパッドを退職することになりました。](https://ason.as/articles/2023-06-05-restructuring)
+- [グーグル、育休社員にも退職勧奨　大規模リストラの一環で ｜ 共同通信](https://nordot.app/1038765953503134203)
+- [レイオフ（退職勧奨）された話](https://takecian.github.io/posts/2023-05-09_diary/)
 
 # AI
 
@@ -56,6 +68,7 @@
 - [商用利用OKの画像生成AI「Emi」公開　クリエイターと対話して開発、無断転載画像不使用](https://www.itmedia.co.jp/news/articles/2309/27/news158.html)
 - [「仕事のほぼ全部をChatGPTとやっている」　深津貴之さんの活用術　“身代わり”になる新ツールも開発中](https://www.itmedia.co.jp/news/articles/2308/30/news052.html)
 - [あらいずみるいさんに「AI堕ち」などと妄想をぶつけた反AIさん達、無事死亡](https://togetter.com/li/2205644)
+- [「これはヤバい」「写真を何百枚も撮る必要がなくなる」 ドラッグするだけで自由自在に画像編集できるAIツール「DragGAN」 ｜ ガジェット通信 GetNews](https://getnews.jp/archives/3411477)
 
 # Software
 
@@ -86,6 +99,10 @@
 - [Notionに匹敵！ 最高のタスク管理アプリ3選 | ライフハッカー・ジャパン](https://www.lifehacker.jp/article/2308-matome-task-management-apps/)
 - [YouTube Premium値上げ。個人プランは月額1280円に](https://av.watch.impress.co.jp/docs/news/1521881.html)
 - [任意のWebサイトを解析してどのようなテクノロジーが採用されているかをチェックするOSS・「Web Check」](http://kachibito.net/useful-resource/web-check)
+- [Web制作の現場で使えるWebサービス13選！無料で使えるサービスを集めてみた | MonoStack](https://buildstd.com/web-service/)
+- [QRコードをデザインする新しい方法で、かなり自由にデザインしてQRコードを作成できるオンラインツール -QR code designer](https://coliss.com/articles/build-websites/operation/work/qr-code-designer.html)
+- [画像や動画の背景を自動で除去するオープンソースのAIアプリ・「BackgroundRemover」](http://kachibito.net/useful-resource/backgroundremover)
+
 
 # SNS
 
@@ -146,6 +163,17 @@
 - [JavaScript: 所望のイベントリスナの発火を妨げているイベントリスナを特定する | Wantedly Engineer Blog](https://www.wantedly.com/companies/wantedly/post_articles/526661)
 - [JSONやJavaScriptの配列を見やすく表示したり編集できるようにするReactコンポーネント・「react-json-view」](http://kachibito.net/useful-resource/react-json-view)
 - [LINE社員1,361名の"色覚に関するアンケート"](https://engineering.linecorp.com/ja/blog/questionnaire-color-vision-202307)
+- [デジタル庁が公開している『ウェブアクセシビリティ導入ガイドブック』がお勧めらしい／「電車内で動画を見たいのにイヤホンを忘れた」ときにも役立つみんなのためのデザイン](https://forest.watch.impress.co.jp/docs/news/1511541.html)
+- [最近のロゴデザインに使われている、すごいデザインテクニックのまとめ -2023 Logo Trends Report](https://coliss.com/articles/build-websites/operation/design/logo-design-trends-in-2023-by-logolounge.html)
+- [これは便利すぎる！ Webページを1クリックで編集可能なFigma用に変換できるプラグイン「html.to.design」が神アップデートされました](https://coliss.com/articles/build-websites/operation/work/html-to-design-figma-plugin-ver2.html)
+- [ウェブアクセシビリティ テストと自動化における挑戦と失敗 - Findy Engineer Lab - ファインディエンジニアラボ](https://findy-code.io/engineer-lab/event-a11y-test)
+- [CSS Stock｜Webデザインを楽にするCSSコピペサイト](https://pote-chil.com/html-maker)
+- [障害者差別解消法の方針改定にともなう影響](https://zenn.dev/hiroharu8864/articles/7d7a3784d6e939)
+- [CSSのコード品質向上のためのStylelint入門 - ICS MEDIA](https://ics.media/entry/230525/)
+- [デザインシステムにおけるタイポグラフィやアイコン、スペーシング、コンポーネント等のプロポーションスケールを作成出来るWebアプリ・「Proportio」](http://kachibito.net/useful-resource/proportio)
+- [やばい連載が始まったな…あの頃のテレビの「手書きロゴ」の制作秘話が面白い「激アツすぎ」「勉強になる」](https://togetter.com/li/2147339)
+- [次世代のCSSグラデーションツールが美しすぎる！ すべての新しい色空間を完全にサポート -CSS HD Gradients](https://coliss.com/articles/build-websites/operation/css/css-hd-gradients.html)
+- [デザインシステム入門！Web制作初心者が知るべき基本原則とFigma活用法](https://stocker.jp/diary/design-system-figma/)
 
 # Work
 
@@ -186,6 +214,7 @@
 - [ファミコン40周年キャンペーンサイト | 任天堂](https://www.nintendo.com/jp/famicom/index.html)
 -- [ファミコン年表 | ファミコン40周年キャンペーンサイト | 任天堂](https://www.nintendo.com/jp/famicom/history/index.html)
 - [レトロゲームの約9割、通常流通による合法プレイ方法ない―米団体、ゲームの歴史的価値訴える研究結果明かす | Game*Spark - 国内・海外ゲーム情報サイト](https://www.gamespark.jp/article/2023/07/11/131965.html)
+- [ウマ娘訴訟の争点はどこ？　コナミに聞いた　回答全文　「遊びを奪うのが目的ではない」](https://www.itmedia.co.jp/news/articles/2305/17/news189.html)
 
 # DIY
 
@@ -199,6 +228,8 @@
 - [SVGとPNG完備のおしゃれなイラスト素材！ あらゆるメディアで完全無料で利用できる太っ腹ライセンス -Transhumans](https://coliss.com/articles/freebies/illustration-library-transhumans.html)
 - [デザイナーじゃなくても！見やすいスライド資料のための5つのコツ【Before／Afterあり】｜spicagraph](https://note.com/spicagraph/n/naf0de6e85929)
 - [これは嬉しい！ 漢字がJIS第2水準までしっかり揃ったピクセルフォントがリリース、しかも商用利用も無料 -マルミーニャ](https://coliss.com/articles/freebies/free-font-x12y12pxmaruminya.html)
+- [400点超の無料イラスト素材、デジ庁が配布　商用利用OK　自治体や企業のWeb・アプリ開発向け](https://www.itmedia.co.jp/news/articles/2306/27/news179.html)
+- [もうこれでSVGアイコンを探すときに困らない！ 無料で利用できるアイコンライブラリを横断検索できる便利サイト -Icônes](https://coliss.com/articles/build-websites/operation/work/icon-explorer-with-searching-icones.html)
 
 # Twitch 
 
@@ -221,6 +252,7 @@
 - [【コスパ最強PCか】22800円で「N100・メモリ16GB」ってマジか！？"安すぎる"ミニPCを自腹レビュー。](https://www.nicovideo.jp/watch/sm42443857)
 -- [Intel N100搭載でLED電球並に省電力な超小型ファンレスPC「ASUS ExpertCenter PN42」検証 - エルミタージュ秋葉原](https://www.gdm.or.jp/review/2023/0814/500051)
 -- [Windows11（22H2）の格安PC買ってやったこと](https://anond.hatelabo.jp/20230802013146)
+- [[本日の一品]12.9インチiPad Proの重量でもしっかりキープ、角度を保ったまま動かせる奇跡のタブレットアーム](https://k-tai.watch.impress.co.jp/docs/column/todays_goods/1502471.html)
 
 # Mac
 
@@ -248,3 +280,7 @@
 - [かばんのポケットに「十徳ナイフ」 2審も有罪判決 大阪高裁 | NHK](https://www3.nhk.or.jp/news/html/20230801/k10014149911000.html)
 - [新NISAも｢インデックスファンド｣だけで十分だ](https://toyokeizai.net/articles/-/686918)
 - [肥料の三要素（NPK）を入れたものとそれぞれ抜いたものを比較したイネの生育の差が面白い「肥料の重要性がわかる」](https://togetter.com/li/2182257)
+- [「どうして息子が」闇バイトの果てに… | NHK | WEB特集](https://www3.nhk.or.jp/news/html/20230530/k10014079281000.html)
+- [パパ・ママに知っておいてほしい「車の防災対策」。東日本大震災を経験した私の備え #くるまも - くるまも｜三井住友海上](https://www.ms-ins.com/kurumamo/entry/23015)
+- [解熱鎮痛剤の「ロキソニン」と「カロナール」って何が違うの？ 救急集中治療医がイラストで解説！](https://woman.mynavi.jp/kosodate/articles/27606)
+- [東京23区火葬場シェア7割の東京博善、燃料費や人件費の高騰を理由に火葬料をまた値上げ](https://kabumatome.doorblog.jp/archives/66007957.html)
