@@ -27,7 +27,7 @@
 - [庵野監督の顔写真グッズ10種以上を無断販売、男性用下着も カラー「法的手続を検討」 - 弁護士ドットコムニュース](https://www.bengo4.com/c_23/n_16559/)
 - [海賊版サイト「漫画村」、数億円稼いだ開設者「ネット広告は抜け穴だらけ」](https://www.yomiuri.co.jp/national/20230919-OYT1T50184/)
 - [【『Temu』って危険なの！？】話題の"激安通販"の「正体」と「注意点」を徹底解説！実際に買い物もしてみたところ…｜ずんだもんと学ぶ「激安商品」の実態 No.55](https://www.youtube.com/watch?v=SzimS0MnaN4)
-- [5ちゃんねる(旧2ちゃんねる)、専用ブラウザ「Jane Style」による反乱で大混乱に](https://kabumatome.doorblog.jp/archives/66010472.html)
+- [5ちゃんねる、専用ブラウザ「Jane Style」による反乱で大混乱に](https://kabumatome.doorblog.jp/archives/66010472.html)
 
 # Security
 
@@ -123,10 +123,10 @@
 - [1つの HTML ファイルだけで完結する校正支援ツールの作り方](https://techblog.lycorp.co.jp/ja/20231106a)
 - [「いいね」や「賛成」、「レビュー」などのコンテキストをシームレスにアプリに統合できるコンポーネント・「Clickvote」](http://kachibito.net/useful-resource/clickvote)
 - [axe-auto-reporter というアクセシビリティ自動テストのためのスクリプトを公開しました](https://hyper-text.org/archives/2023/10/axe_auto_reporter.shtml)
-- [CSSだけでスクリーンサイズやフォントサイズを取得、CSSの三角関数tan(atan2())はcalc()ではできない計算もできる](https://coliss.com/articles/build-websites/operation/css/get-screen-size-and-font-size-with-just-css.html)
+- [CSSだけでスクリーンサイズやフォントサイズを取得、CSSの三角関数tan,atan2はcalcではできない計算もできる](https://coliss.com/articles/build-websites/operation/css/get-screen-size-and-font-size-with-just-css.html)
 - [たった一行のCSSで複数カードの水平グリッドを簡単に揃えられる！ CSSのサブグリッド（subgrid）の基礎知識と使い方](https://coliss.com/articles/build-websites/operation/css/about-css-subgrid.html)
 - [BrowserStack：テスト自動化有料ツールの決定版](https://zenn.dev/acn_jp_sdet/articles/5eadc0ba5e6ecb)
-- [古いリセットCSSからはもう卒業！ モダンブラウザに最適化された新しいリセットCSS -A (more) Modern CSS Reset](https://coliss.com/articles/build-websites/operation/css/a-more-modern-css-reset.html)
+- [古いリセットCSSからはもう卒業！ モダンブラウザに最適化された新しいリセットCSS -A Modern CSS Reset](https://coliss.com/articles/build-websites/operation/css/a-more-modern-css-reset.html)
 - [デバイスやOS、ブラウザなどユーザーエージェント情報を検出し、読みやすい形式で表示できる JavaScriptライブラリ・「UAParser.js」](http://kachibito.net/useful-resource/uaparser-js)
 - [アクセシビリティ試験で補助的に使えるブックマークレット集](https://hyper-text.org/archives/2023/09/%20a11y_test_assist_bookmarklets.shtml)
 - [CSSのみで実装された５００種類のローディングアニメーション「CSS Loaders」](http://phpspot.org/blog/archives/2023/09/csscss_loaders.html)
