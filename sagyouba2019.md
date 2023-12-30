@@ -1,5 +1,8 @@
 # News
 - [「Yahoo!ブログ」12月15日にサービス終了　ジオシティーズに続き - ITmedia NEWS](https://www.itmedia.co.jp/news/articles/1902/28/news139.html)
+- [for文無限ループURL投稿で補導された件についてまとめてみた - piyolog](https://piyolog.hatenadiary.jp/entry/2019/03/05/060955)
+- [Dropbox、無料版のアクセス端末を3台までにひっそり制限 - ITmedia NEWS](https://www.itmedia.co.jp/news/articles/1903/15/news081.html)
+- [人手不足が叫ばれているのに東証一部企業が45歳以上をリストラする理由が見えてきた - orangeitems’s diary](https://www.orangeitems.com/entry/2019/03/28/164956)
 # Security
 - [リンクを作る時の target="_blank" の危険性 - 隙あらば寝る](https://yoru9zine.hatenablog.com/entry/2017/03/17/230729)
 # Software
@@ -16,6 +19,8 @@
 - [FLOWER｜かわいいが届く、ずっと無料のお花便](https://flowr.is/)
 - [高齢者が使うアプリケーションのアクセシビリティデザイン | Goodpatch Blog](https://goodpatch.com/blog/accessibility_design/)
 - [ページ削除や変換ツール、分割や結合など、PDFをあれこれ出来るツールのまとめ・「Smallpdf」](http://kachibito.net/useful-resource/smallpdf)
+- [ウェブデザイン制作が爆速に！便利な最新オンラインツール47個まとめ - PhotoshopVIP](http://photoshopvip.net/114372)
+- [白黒写真に自動で色付けしてくれるオンラインツール・「Colorize Photos」](http://kachibito.net/useful-resource/colorize-photos)
 # Web
 - [様々な企業やWebサービス等のブランドSVGロゴを探せる・「Vector Logo Zone」](http://kachibito.net/useful-resource/vector-logo-zone)
 - [「5人でユーザテストすればユーザビリティ上の問題のうち85%が見つかる」の元ネタ論文を解説する｜Mikio Kiura｜note](https://note.mu/mikiok/n/n0784034f4004)
@@ -35,6 +40,16 @@
 - [レスポンシブ対応のヘキサゴンブロックを使ったハニカム構造のグリッドレイアウト](http://kachibito.net/css/responsive-honeycomb-layout)
 - [軽量ページの翻訳機能を実現する「Translator.js」](http://phpspot.org/blog/archives/2019/02/translatorjs.html)
 - [「え？それそんなかかるの？」簡単そうに見えて案外時間のかかるWebサイト上のJavaScriptあるある仕様8選 | 東京上野のWeb制作会社LIG](https://liginc.co.jp/392786)
+- [CSSだけで簡易的なリストのソート](http://kachibito.net/css/sort-elements-with-flexbox-pure-css)
+- [Clip Pathで画像内の任意の箇所にスポットライトを当てる](http://kachibito.net/css/highlight-a-part-of-the-image)
+- [制作者のためのHTML](https://yuheiy.github.io/html-for-creators/)
+- [ソリッドとアウトライン、どちらのアイコンが認識しやすいか | コリス](https://coliss.com/articles/build-websites/operation/work/solid-vs-outline-icons-which-are-faster-to-recognize.html)
+- [オープンソースのGoogle Image Charts代替・「QuickChart」](http://kachibito.net/useful-resource/quickchart)
+- [微調整できる数値入力のUI「bootstrap-input-spinner」](http://phpspot.org/blog/archives/2019/03/uibootstrapinpu.html)
+- [HTMLとCSSのファイルを解析し、未使用のCSSをお掃除してくれる便利なツール -DropCSS | コリス](https://coliss.com/articles/build-websites/operation/javascript/unused-css-cleaner-dropcss.html)
+- [CSS3とjQueryで作ったテキストアニメーション「sahansira/Text-Slider」](http://phpspot.org/blog/archives/2019/04/css3jquerysahan.html)
+- [パワポやExcelのグラフを色弱者にも分かりやすくするセットを有志が無料配布　作者「将来は標準設定に」 - ねとらぼ](https://nlab.itmedia.co.jp/nl/articles/1903/14/news120.html)
+- [CSSでフォルダツリーを作る](http://kachibito.net/css/file-tree-css)
 # Game
 # DIY
 # Sozai
@@ -46,6 +61,9 @@
 - [シンプルなSVGアイコンをカスタマイズ後にダウンロードできる・「ICONSVG」](http://kachibito.net/useful-resource/iconsvg)
 - [フリーフォントが熱い！ダウンロードしておきたい新作無料フォント46書体まとめ 2019年2月度 - PhotoshopVIP](http://photoshopvip.net/114161)
 - [イラスト作成もOK！ベクター素材を無料ダウンロードできるWebサイト厳選22個まとめ - PhotoshopVIP](http://photoshopvip.net/114240)
+- [もうこれでUI用のアイコンには困らない！商用でも完全無料で利用できる3,000種類のシンプルなアイコン素材 | コリス](https://coliss.com/articles/freebies/material-icons-library.html)
+- [保存版！デザインツールの総まとめ -200種類以上の定番ツールから最近リリースされた注目のツールまで | コリス](https://coliss.com/articles/build-websites/operation/design/awesome-design-tools-for-web-developers.html)
+- [Microsoft、アプリのアクセシビリティ問題を調査する無償ツールをオープンソース化 - 窓の杜](https://forest.watch.impress.co.jp/docs/news/1174814.html)
 # Twitch 
 - [低遅延なボイスチェンジャー「Gachikoe!」が配布開始！無料配布あり、Win/Macに対応 | MoguLive - バーチャルを「楽しむ」ためのエンタメメディア](https://www.moguravr.com/gachikoe/)
 # PC
