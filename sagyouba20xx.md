@@ -1,0 +1,13 @@
+# News
+# AI
+# Software
+# Figma
+# WebService
+# Web
+# Game
+# DIY
+# Sozai
+# Twitch 
+# PC
+# Mac 
+# Sonota
