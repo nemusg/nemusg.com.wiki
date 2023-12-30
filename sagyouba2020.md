@@ -1,13 +1,36 @@
 # News
-# AI
+
+- [不正アクセスなどのトラブルで2019年に終了したサービスをまとめてみた - piyolog](https://piyolog.hatenadiary.jp/entry/2019/12/29/025251)
+- [ダウンロード規制で線引き　文化庁、法改正へ方針決定　　:日本経済新聞](https://www.nikkei.com/article/DGXMZO54144660X00C20A1CC1000/)
+- [［独自記事］メルペイのOrigami買収額は「0円」だった、注目ディールの内幕 | 日経 xTECH（クロステック）](https://tech.nikkeibp.co.jp/atcl/nxt/news/18/07027/)
+
+# Security
+- [ワコムのペンタブ用ドライバーがPC上で起動したすべてのアプリの名前を収集しているという報告 - GIGAZINE](https://gigazine.net/news/20200206-wacom-driver-track-application/)
+- [Let's EncryptがはまったGolangの落とし穴 - ぼちぼち日記](https://jovi0608.hatenablog.com/entry/2020/03/09/094737)
+
 # Software
 # Figma
 # WebService
+- [正規表現が嫌いな人のための正規表現チートシート・「I Hate Regex」](http://kachibito.net/useful-resource/i-hate-regex)
 # Web
+- [「Webデザイナーはコーディングできるべきか」という議論に対する私の考え | Stocker.jp / diary](https://stocker.jp/diary/designer-coding/)
+- [clip-pathで背景を斜めにカットする](http://kachibito.net/css/css-edges-with-clip-path)
+- [決死の覚悟でのぞんだnoteのドメイン移行。検索流入急落からの復活劇｜株式会社ピースオブケイク](https://www.pieceofcake.co.jp/n/naefe7919ceeb)
+- [7年間使ってきたWordPressを捨ててContentful+Gatsby+Netlifyにしたら爆速になったし経緯とか教訓とか語る - Qiita](https://qiita.com/kfurumiya/items/d0f4a327318b88bd6199)
+- [フロントエンドエンジニアから、デザイナーさんに意識してほしい10のこと｜Pittan｜note](https://note.com/pittan/n/n5789d09c5575)
+- [2020年に最適なfont-familyの書き方 - ICS MEDIA](https://ics.media/entry/200317/)
 # Game
-# DIY
+- [2010年代のゲームを振り返ろう！ここ10年で最高の30本はこれだ！](https://jp.ign.com/games/41122/feature/20101030)
+# Work
+- [ミルクボーイがアジャイルを説明したら - Tommy - Medium](https://medium.com/@tommy109/%E3%82%A2%E3%82%B8%E3%83%A3%E3%82%A4%E3%83%AB%E3%82%92%E3%83%9F%E3%83%AB%E3%82%AF%E3%83%9C%E3%83%BC%E3%82%A4%E3%81%8C%E8%AA%AC%E6%98%8E%E3%81%97%E3%81%9F%E3%82%89-ce06e1c85d05)
+- [ミルクボーイ「メテオフォール型開発」 - 実践ゲーム製作メモ帳2](http://eiki.hatenablog.jp/entry/meteofall_milkboy)
+- [最強の振り返りメソッド「KPT法」で、失敗を反省するどころか、長所も希望も見つかった話 - STUDY HACKER｜これからの学びを考える、勉強法のハッキングメディア](https://studyhacker.net/kpt-jissen-hokoku)
 # Sozai
-# Twitch 
+- [CC0で配布のゆるい手書き風の絵文字フォント・「beedii」](http://kachibito.net/useful-resource/beedii)
+# Stream
+- [ライブ配信プラットフォーム「Mildom」における、当社コンテンツを使った投稿・配信の禁止について | 株式会社Cygames](https://www.cygames.co.jp/press/press-20563/)
+
 # PC
 # Mac 
 # Sonota
+- [長座体前屈を一瞬で柔らかくする方法３選：効果とやり方について解説！ - 姿勢とボディメイクを考える](https://www.bodymakerpt.work/entry/20200308/1583662523)
