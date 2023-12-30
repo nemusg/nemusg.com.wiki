@@ -8,6 +8,7 @@
 - [ラブライブ！公式サイト乗っ取りに使われた「ドメイン移管」の仕組みとは　“10連休”に危険潜む？ - ITmedia NEWS](https://www.itmedia.co.jp/news/articles/1904/05/news110.html)
 - [「マンガワン」データ不正改変容疑　ヤフー社員を書類送検へ - 芸能社会 - SANSPO.COM（サンスポ）](https://www.sanspo.com/geino/news/20190412/tro19041202000001-n1.html)
 - [WordPressプラグインを狙う攻撃が活発化している件をまとめてみた - piyolog](https://piyolog.hatenadiary.jp/entry/2019/04/17/183000)
+- [TVerの改ざんについてまとめてみた - piyolog](https://piyolog.hatenadiary.jp/entry/2019/04/30/011810)
 # Software
 - [VSCode内でテキスト比較（diff）する3つの方法 | HPcode](https://haniwaman.com/vscode-diff/)
 # Figma
@@ -76,6 +77,7 @@
 - [低遅延なボイスチェンジャー「Gachikoe!」が配布開始！無料配布あり、Win/Macに対応 | MoguLive - バーチャルを「楽しむ」ためのエンタメメディア](https://www.moguravr.com/gachikoe/)
 # PC
 - [ゲーミングPCを買ったら最初にするべき初期設定まとめ | ちもろぐ](https://chimolog.co/bto-gaming-pc-settings/)
+- [あやしいソフトも安全・気軽に試せる「Windows サンドボックス」 - 窓の杜](https://forest.watch.impress.co.jp/docs/shseri/win10may2019/1182586.html)
 # Mac 
 # Sonota
 
@@ -88,3 +90,4 @@
 - [アラサーでお腹が出てきたらダイエットよりもこんなことをやったほうがいいかも？「いつの間にか腹筋割れた」「腰回りが安定した」 - Togetter](https://togetter.com/li/1322580)
 - [脳科学教授に聞いた話。長く集中して勉強するにはこれらのことを知っているといいのかも「脳は数時間の勉強では疲れない」 - Togetter](https://togetter.com/li/1340604)
 - [Google Japan Blog: テクノロジーの力で社会をより良いものに。日本全国 1000 万人にデジタルスキルトレーニングを提供します](https://japan.googleblog.com/2019/04/1000.html)
+- [おにぎりを100レシピ握ってわかった「絶品おにぎりの握り方」と疲れた体にうれしい「ピーマンおにぎり」【北嶋佳奈】 - メシ通 | ホットペッパーグルメ](https://www.hotpepper.jp/mesitsu/entry/kanakitajima/19-00008)
