@@ -60,6 +60,11 @@
 - [グーグル、育休社員にも退職勧奨　大規模リストラの一環で ｜ 共同通信](https://nordot.app/1038765953503134203)
 - [レイオフ（退職勧奨）された話](https://takecian.github.io/posts/2023-05-09_diary/)
 - [アクセンチュア、１万9000人削減へ－コンサルティング業界で最大規模](https://www.bloomberg.co.jp/news/articles/2023-03-23/RRZ7NYT1UM0W01)
+- [Amazon、従業員9000人を追加削減　クラウド部門も](https://itainews.com/archives/2023536.html)
+- [アメリカでレイオフされた　つづき｜Kaori Yamaguchi｜note](https://note.com/kaori_yamaguchi/n/nbb464c144408)
+- [グーグル社員に突然届く“退職パッケージ”。労働組合｢違法な解雇は許さない｣](https://www.businessinsider.jp/post-266293)
+- [メタ、人事評価で「期待以下」続出　リストラ予兆か](https://jp.wsj.com/articles/og-mark-returns-at-meta-as-facebook-parent-gives-thousands-of-staff-subpar-reviews-d45d288b)
+
 
 # AI
 
@@ -80,7 +85,7 @@
 - [ブラウザだけでなく各種アプリに表示される広告も非表示にできる無料広告ブロッカー「Zen」、Windows・macOS・Linux対応でソースコードも公開中](https://gigazine.net/news/20231206-zen-blocker/)
 - [会計ソフト「やよい」に“実は確定申告できていなかった”不具合　「再度電子申告してほしい」](https://www.itmedia.co.jp/news/articles/2312/05/news206.html)
 - [Visual Studio Codeに入れるべき拡張機能【2023年最新版】 - Qiita](https://qiita.com/midiambear/items/f38686bd4d139e0cd46c)
-
+- [VS Codeでコードがさらに見やすくなる！ ネストされたブロックを強調表示するVS Codeの機能拡張「Blockman」](https://coliss.com/articles/build-websites/operation/work/vscode-extension-to-highlight-nested-code-blocks.html)
 
 # Figma
 
@@ -107,6 +112,7 @@
 - [Web制作の現場で使えるWebサービス13選！無料で使えるサービスを集めてみた | MonoStack](https://buildstd.com/web-service/)
 - [QRコードをデザインする新しい方法で、かなり自由にデザインしてQRコードを作成できるオンラインツール -QR code designer](https://coliss.com/articles/build-websites/operation/work/qr-code-designer.html)
 - [画像や動画の背景を自動で除去するオープンソースのAIアプリ・「BackgroundRemover」](http://kachibito.net/useful-resource/backgroundremover)
+- [note、ついにインポート/エクスポートに対応](https://www.watch.impress.co.jp/docs/news/1483560.html)
 
 
 # SNS
@@ -185,6 +191,9 @@
 - [世界を変えるはずだった 「デザイン思考」とは 何だったのか？](https://www.technologyreview.jp/s/299075/design-thinking-was-supposed-to-fix-the-world-where-did-it-go-wrong/)
 - [UIデザインの「あれ」の名前を知ろう｜株式会社ドヴァ｜note](https://note.com/dovacorp/n/n1857a2696328)
 - [Webデザイナーが施す9つのSEO対策 | BUILD ビルド - Webデザイン制作](https://buildstd.com/seo-web-designer/)
+- [UAスタイルシートとリセットCSSとは - 2023 - kojika17](https://kojika17.com/2023/02/inital-value-and-UA-of-style-sheet.html)
+- [HTML制作で気をつけたいスクロールバーの挙動 - ガタつきをCSSのscrollbar-gutterで防ぐ方法など - ICS MEDIA](https://ics.media/entry/230206/)
+
 
 # Work
 
@@ -196,7 +205,7 @@
 - [横向きA4サイズの現代アート。霞が関の「ポンチ絵」はどうして生まれたか？ その知られざる使命とは｜narumi](https://note.com/narumi/n/nf4210a6c6051)
 - [中年会社員が部署異動してつらかった話 - やしお](https://yashio.hatenablog.com/entry/20230830/1693397455)
 - [【プロの裏技】情報が少ない不動産会社やスタートアップ企業に就職するときは会社HPや口コミサイトだけではなく、ごまかしのきかない「厚生年金の事務所検索」で検索して社会保険加入者を調べるといいらしい](https://togetter.com/li/2114368)
-
+- [「仁義を切って」「鉛筆なめなめ」は通じない？　「おっさんビジネス用語」の使い方と落とし穴](https://www.sankei.com/article/20230228-NSCTZBGNR5LAXFZZSKNYFESXSQ/)
 
 # Game
 
@@ -229,6 +238,8 @@
 - [ウマ娘訴訟の争点はどこ？　コナミに聞いた　回答全文　「遊びを奪うのが目的ではない」](https://www.itmedia.co.jp/news/articles/2305/17/news189.html)
 - [1台のPCの“その後”を決定づけた名作「テグザー」。現代でも色あせない魅力を持つ同タイトルも今年で38周年！](https://game.watch.impress.co.jp/docs/kikaku/1497217.html)
 - [初代『星のカービィ』開発秘話 【雑談】](https://www.youtube.com/watch?v=PfOqBTV32_0)
+- [サトシとレッドの分岐点](http://pkmnheight.blogspot.com/2023/03/blog-post.html)
+
 
 # DIY
 
@@ -245,6 +256,7 @@
 - [400点超の無料イラスト素材、デジ庁が配布　商用利用OK　自治体や企業のWeb・アプリ開発向け](https://www.itmedia.co.jp/news/articles/2306/27/news179.html)
 - [もうこれでSVGアイコンを探すときに困らない！ 無料で利用できるアイコンライブラリを横断検索できる便利サイト -Icônes](https://coliss.com/articles/build-websites/operation/work/icon-explorer-with-searching-icones.html)
 - [『ずんだもん』企業勢も“問い合わせナシ”で読み上げやイラストの「無料使用」が可能に。プロゲーマーやVTuberとのコラボ期待](https://news.denfaminicogamer.jp/news/230328b)
+- [商用利用無料、国内のフリーイラスト素材の総まとめ](https://coliss.com/articles/freebies/freebies-illustrations.html)
 
 # Twitch 
 
@@ -272,6 +284,7 @@
 # Mac
 
 - [個人的PCまわりセットアップまとめ - Qiita](https://qiita.com/kabechiyo13/items/82f2c97792e01c37dd8b)
+- [【Mac Info】 Macを売却/下取り/譲渡するときの正しい初期化手順](https://pc.watch.impress.co.jp/docs/column/macinfo/1481987.html)
 
 # Ryouri
 
@@ -302,3 +315,6 @@
 - [解熱鎮痛剤の「ロキソニン」と「カロナール」って何が違うの？ 救急集中治療医がイラストで解説！](https://woman.mynavi.jp/kosodate/articles/27606)
 - [東京23区火葬場シェア7割の東京博善、燃料費や人件費の高騰を理由に火葬料をまた値上げ](https://kabumatome.doorblog.jp/archives/66007957.html)
 - [「濡れたノートを復活させる方法」に10万超いいねの反響　ノートの会社のアイデアに「知らなかった」「有益な情報」](https://nlab.itmedia.co.jp/nl/articles/2304/09/news054.html)
+- [【完結】大家に「部屋を出て行って」と言われたので立ち退き料の交渉をしたら…相手の提示額が一瞬で変わった / 立ち退きバトル（第7話）](https://rocketnews24.com/2023/03/17/1799140/)
+- [「確定申告はヤバい」って聞くけど、実際何が大変なの？【開業初年のライターの場合】 - JUNERAY](https://juneray.hatenablog.com/entry/kakuteishinkoku_yabaidesuwa)
+- [ラクすぎて泣いた！　確定申告の医療費計算、マイナポータルなら“一瞬”で終わる](https://www.itmedia.co.jp/news/articles/2302/16/news084.html)
