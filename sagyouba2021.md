@@ -33,6 +33,7 @@
 
 - [同人誌のロゴデザインを作る手順が超使える！「目から鱗」「めちゃくちゃ参考になる」フォントで遊ぶのも楽しいです](https://togetter.com/li/1814212)
 - [撮影時に知っておけばバランスが良くなる構図の12つのパターンが思わず使いたくなる。「それっぽく見えるレイアウト」や「視線を誘導させるレイアウト」も](https://togetter.com/li/1809610)
+- [エンジニアに伝わるデザインを作るためのFigmaのAuto Layout入門](https://ics.media/entry/211015/)
 
 ## CSS
 
@@ -42,7 +43,7 @@
 # Game
 
 - [「ぼうけんのしょが消える」って何が起きていたの？ リセットボタンを押していた理由 | マグミクス](https://magmix.jp/post/69839)
-
+- [IPS液晶ディスプレイに古いゲーム機を接続してはいけない - MoonNote](https://moonnote.hateblo.jp/entry/2020/05/01/131018) IPS液晶は焼き付いても数分で直るので大きな問題はない
 
 # Work
 
@@ -53,6 +54,7 @@
 - [性教育いらすと – 無料イラスト素材集](https://seikyouiku-illust.com/) Twitchなど配信で見るのはリスクあり
 - [６０００種の汎用ピクトグラムアイコン「Iconsax」](http://phpspot.org/blog/archives/2021/11/iconsax.html)
 - [もうこれでUI用のアイコンには困らない！商用でも完全無料で利用できる、SVG完備のアイコン素材 -iconsax](https://coliss.com/articles/freebies/6-styles-diferents-icons-iconsax.html)
+- [かわいい網目模様パターン素材集「Basic Pattern Repository」](http://phpspot.org/blog/archives/2021/10/basic_pattern_r.html)
 
 ## Font
 
@@ -66,3 +68,5 @@
 - [身近な人が亡くなった直後に「やってはいけないこと6選」](https://diamond.jp/articles/-/289887)
 - [小学生へのAED使用 成人用使うよう呼びかけ 総務省消防庁など | NHKニュース](https://www3.nhk.or.jp/news/html/20211115/k10013347971000.html)
 - [『男性不妊を疑って泌尿器科にかかった人の話』医師が企画した啓蒙漫画が読み物として面白くて惹き込まれる皆様｢ウサ奥様がツボ｣](https://togetter.com/li/1799508)
+- [「小学生にアルファベットの筆記体を教えると混乱するからやめてほしい」と塾に要請する小学校がある、という話](https://togetter.com/li/1790260)
+- [エキノコックス報道について②｜くま｜note](https://note.com/kuma1206/n/n9a5bf1261462)
