@@ -87,6 +87,7 @@
 
 - [【特集】デフォルト設定で使ってる人は注意。配信ソフト「OBS」で見落としがちな高画質化/フレーム落ち対策のポイント - PC Watch](https://pc.watch.impress.co.jp/docs/topic/feature/1326527.html)
 - [Twitchに「プール、お風呂、ビーチ」カテゴリー爆誕。セクシー配信者への救済と、広告システム改善の第一歩 | AUTOMATON](https://automaton-media.com/articles/newsjp/20210523-162286/)
+- [35歳のSEがゲーム実況者に嫉妬して自分の人生に泣いた](https://anond.hatelabo.jp/20210326001428)
 
 # PC
 
@@ -120,3 +121,4 @@
 - [「このiPhoneはあなたに貸しています」「LINEグループには入ってはいけない」小6の娘にiPhoneを渡す際に約束書を作った話 - Togetter](https://togetter.com/li/1733492)
 - [不妊治療に300万円。心が壊れた妻は「これは何の罰？」と号泣した | 女子SPA！](https://joshi-spa.jp/1076139)
 - [保育士さんがよく使う“肯定の言い換え言葉”「俺も全肯定されたい」「大人にも使えるのでは」 - Togetter](https://togetter.com/li/1717358)
+- [東京ディズニーランド・シー園内アナウンスを変更。「Ladies and Gentlemen，Boys and Girls」廃止へ（ハフポスト日本版） - Yahoo!ニュース](https://news.yahoo.co.jp/articles/743ad3b8813904d4cd40f88c32b208368bfb54b9)
