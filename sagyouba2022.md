@@ -56,7 +56,7 @@
 - [正規表現の先読み・後読み](https://zenn.dev/usamik26/articles/regex-lookahead)
 - [45分間で「ユーザー中心のものづくり」ができるまで詰め込む](https://www.slideshare.net/storywriterjp/45-252537767)
 - [もう読んでくれる人がいなくなって、話題にも、お金にもならない『ブログ』というもの - いつか電池がきれるまで](https://fujipon.hatenablog.com/entry/2022/08/09/133300) ブログがお金にならなくなった。配信もいつかそうなる。
-
+- [Google AdSense のコンプレックス広告をブロックした方法（管理者向け） - 玖足手帖-アニメブログ-](https://nuryouguda.hatenablog.com/entry/2022/07/26/034239)
 
 ## CSS
 
