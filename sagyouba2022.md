@@ -1,4 +1,12 @@
 # News
+
+- [イーロン・マスクの「ハードコアなTwitter」についていけないと退職する社員が急増したため方針転換で一部社員を慰留＆リモートワークもOKの流れに](https://gigazine.net/news/20221118-elon-musk-softens-twitter-remote-work/)
+- [メタ、1.1万人削減を発表　全社員の13%（写真=ロイター）](https://www.nikkei.com/article/DGXZQOGN09CFT0Z01C22A1000000/)
+
+# AI
+
+- [お絵かきAI、育児で活躍　“無限塗り絵”に4歳も夢中](https://www.itmedia.co.jp/news/articles/2211/24/news104.html)
+
 # Security
 
 - [バッファロー製Wi-Fiルーターに脆弱性、アップデートを呼びかけ](https://k-tai.watch.impress.co.jp/docs/news/1462546.html)
@@ -7,7 +15,7 @@
 
 - [Firefoxユーザー必見！ ブラウジングを快適化するアドオン10選 | ライフハッカー・ジャパン](https://www.lifehacker.jp/article/2212-the-best-firefox-extensions-everyone-should-use/)
 - [誰もが使うべき「YouTube拡張機能」ベスト10 | ライフハッカー・ジャパン](https://www.lifehacker.jp/article/2212-youtube-extentions/)
-
+- [Excel、PowerPoint、Chrome、Windowsの仕事で使えるショートカットキー一覧の画像に「永久保存版出た」](https://togetter.com/li/1968214)
 
 # Figma
 # WebService
@@ -21,11 +29,17 @@
 - [シンプル図解: 正規表現の ?= とか ?! とか ?<= とか ?<! とか - Qiita](https://qiita.com/pal4de/items/7e2292cfd7ac424e0836)
 - [今は、もう、動かない、その User-Agent 文字列](https://techblog.yahoo.co.jp/entry/2022121930384728/)
 - [WCAG に準拠した色の組み合わせを簡単に作成できるWebアプリ・「Accessible color palette generator」](http://kachibito.net/useful-resource/accessible-color-palette-generator)
+- [Figmaを使いこなせ! デザイナー必須のおすすめプラグイン15選 - ICS MEDIA](https://ics.media/entry/221117/)
+- [無料SEOツール「SEO ZERO」リリース！有料級の豊富な機能を搭載](https://prtimes.jp/main/html/rd/p/000000115.000031263.html)
+- [Web・コーディング界隈で読み間違いしやすい用語一覧](https://zenn.dev/kalubi/articles/f68275fa91ebc5)
 
 ## CSS
 
 - [CSSの100vhがスマホで高さいっぱいにならない問題はこれで解決！ CSSの新しいビューポート単位の使い方と注意事項](https://coliss.com/articles/build-websites/operation/css/css-large-small-dynamic-viewport-units.html)
 -- [svh・dvhがついに全ブラウザ対応へ。iOSの画面の高さいっぱいに要素を広げたいときの最適解](https://zenn.dev/moneyforward/articles/svh-dvh-lvh-for-all-browser)
+- [任意のURLを入力するだけでCSSを解析し、品質をチェックしてくれるオープンソースのWebアプリ・「CSS Code Quality」](http://kachibito.net/useful-resource/css-code-quality)
+- [Sassなしで入れ子が可能に。CSSネストがブラウザにやってきた](https://zenn.dev/moneyforward/articles/css-nesting-without-sass)
+- [CSSの新機能を効果的にうまく使った、新時代のCSSリセット -acab/reset.css](https://coliss.com/articles/build-websites/operation/css/acab-reset-css.html)
 
 # Game
 
@@ -33,6 +47,8 @@
 
 # DIY
 # Sozai
+
+- [こいつ、動くぞ！ UIデザインでよく使用されるSVG完備のアイコン素材、しかもオープンソースで商用無料 -Potlab Icons](https://coliss.com/articles/freebies/svg-animation-icon-potlab.html)
 
 ## Font
 
@@ -44,6 +60,7 @@
 # Mac 
 # Sonota
 - [大音量でTV見てる父親に困っていたので首にかけるスピーカーを渡したら解決した](https://togetter.com/li/1983301)
+- [いずれ相続する田舎の実家をどうする？固定資産税・維持費・解体費用などポイントを紹介！ - 【SUUMO】住まいの売却ガイド](https://suumo.jp/baikyaku/guide/entry/inakanoie)
 
 # Bousai
 
