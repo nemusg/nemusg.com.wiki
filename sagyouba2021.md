@@ -36,7 +36,7 @@
 - [いろいろなHTMLのリンター | フロントエンドBlog | ミツエーリンクス](https://www.mitsue.co.jp/knowledge/blog/frontend/202106/24_2036.html)
 - [MOONGIFT更新停止のご連絡 MOONGIFT](https://www.moongift.jp/2021/06/moongift%E6%9B%B4%E6%96%B0%E5%81%9C%E6%AD%A2%E3%81%AE%E3%81%94%E9%80%A3%E7%B5%A1/)
 - [CSS製のすりガラスを見た目を確認しながら作れるWebアプリ・「css.glass」](http://kachibito.net/useful-resource/css-glass)
-
+- [地図でプログラミング！？ゼンリンが作ったプログラミング教育ツール「まなっぷ」 | TECH+](https://news.mynavi.jp/article/20210524-zenrinmanap/)
 
 ## Design
 
@@ -76,6 +76,9 @@
 - [ピクセルフォントが大好物な人に！第1・第2水準漢字まで収録された商用無料のフリーフォント -マルモニカ | コリス](https://coliss.com/articles/freebies/freefont-marumonica.html)
 
 # Stream
+
+- [【特集】デフォルト設定で使ってる人は注意。配信ソフト「OBS」で見落としがちな高画質化/フレーム落ち対策のポイント - PC Watch](https://pc.watch.impress.co.jp/docs/topic/feature/1326527.html)
+
 # PC
 
 - [Windows 10のプロダクトキーを確認する方法 | マイナビニュース](https://news.mynavi.jp/article/20210726-1930922/)
@@ -106,3 +109,4 @@
 - [スニーカーを買ったらまずこれをかけるべし！！皆の防水対策紹介「驚愕の防水性能」 - Togetter](https://togetter.com/li/1732542) 吸い込むととても危険なので注意
 - [「このiPhoneはあなたに貸しています」「LINEグループには入ってはいけない」小6の娘にiPhoneを渡す際に約束書を作った話 - Togetter](https://togetter.com/li/1733492)
 - [不妊治療に300万円。心が壊れた妻は「これは何の罰？」と号泣した | 女子SPA！](https://joshi-spa.jp/1076139)
+- [保育士さんがよく使う“肯定の言い換え言葉”「俺も全肯定されたい」「大人にも使えるのでは」 - Togetter](https://togetter.com/li/1717358)
