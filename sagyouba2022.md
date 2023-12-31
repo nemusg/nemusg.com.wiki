@@ -25,6 +25,7 @@
 - [【復興活動から離れた人】ボランティアの本音、メディアに取り上げられ使命感に圧し潰されゴールが見えず… #ねほりんぱほりん](https://togetter.com/li/1857233)
 - [「ウクライナの状況は非常に厳しい」プーチンは全面侵攻をどう終わらせる？ 専門家が見通す“最悪のシナリオ” | 文春オンライン](https://bunshun.jp/articles/-/52423)
 
+
 # AI
 
 - [お絵かきAI、育児で活躍　“無限塗り絵”に4歳も夢中](https://www.itmedia.co.jp/news/articles/2211/24/news104.html)
@@ -42,6 +43,7 @@
 - [Firefoxユーザー必見！ ブラウジングを快適化するアドオン10選 | ライフハッカー・ジャパン](https://www.lifehacker.jp/article/2212-the-best-firefox-extensions-everyone-should-use/)
 - [誰もが使うべき「YouTube拡張機能」ベスト10 | ライフハッカー・ジャパン](https://www.lifehacker.jp/article/2212-youtube-extentions/)
 - [Excel、PowerPoint、Chrome、Windowsの仕事で使えるショートカットキー一覧の画像に「永久保存版出た」](https://togetter.com/li/1968214)
+- [1.6万円で商用利用も可　AI読み上げソフト「VOICEPEAK」登場　7音源付属、Win・Mac・Linuxに対応](https://www.itmedia.co.jp/news/articles/2202/17/news169.html)
 
 # Figma
 
@@ -86,6 +88,7 @@
 - [Safari 15.4がネイティブLazy-loadをついに標準サポート](https://www.suzukikenichi.com/blog/safari-finally-supports-native-lazy-loading-by-default/)
 - [「全ての住所フォームがこうなってほしい」　SIerが公開した“使いやすい入力欄”の作り方が話題　ソースコードも掲載](https://www.itmedia.co.jp/news/articles/2203/02/news056.html)
 - [これだけは押さえよう！住所フォームの作り方 - ケンオールブログ](https://blog.kenall.jp/entry/address-form-best-practice)
+- [Googleフォントを使うと犯罪になる - Qiita](https://qiita.com/rana_kualu/items/23a844a9f9b03cb8ff28)
 
 ## CSS
 
@@ -130,7 +133,7 @@
 - [オープンソースのピクセルアートなアイコンセット・「Skware」](http://kachibito.net/useful-resource/skware)
 - [フォントが大好物な人に朗報🎉 MORISAWA BIZ UDゴシックとUD明朝がオープンソースになったぞ！！](https://coliss.com/articles/build-websites/operation/work/googlefonts-morisawa-biz-ud-gothic-and-mincho.html)
 -- https://github.com/googlefonts/morisawa-biz-ud-gothic/
-
+- [ドット絵ダウンロードサイト DOTOWN](https://dotown.maeda-design-room.net/)
 ## Font
 
 - [2022年も新しいフリーフォントがたくさんリリースされました！ 2022年、日本語の新作フリーフォントのまとめ](https://coliss.com/articles/freebies/japanese-free-fonts-dec-2022.html)
@@ -172,6 +175,8 @@
 - [変死体搬送費用、神奈川県警だけ遺族負担　有識者「おかしい」 | 毎日新聞](https://mainichi.jp/articles/20220312/k00/00m/040/150000c)
 - [ドラム式乾燥付洗濯如来様をお迎えし、洗濯地獄から解放された話に共感の声「マジで人生が変わる」「洗濯ネット大事」](https://togetter.com/li/1851549)
 - [新学期前に知りたい「結局どの名前ペンが一番にじまないの？」を文具屋さんが比較した画像がすごく参考になる](https://togetter.com/li/1848717)
+- [お子様の安全なインターネット利用を目指して、リテラシーを育むためのプログラム等を公開](http://japan.googleblog.com/2022/02/SID2022.html)
+- [｢4割が失敗するのにメリットなし｣歯医者で絶対に受けてはいけない"ある治療"【2021下半期BEST5】 ｢歯の神経｣はできるだけ残すべき](https://president.jp/articles/-/54368)
 
 # Bousai
 
