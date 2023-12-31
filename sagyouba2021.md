@@ -41,6 +41,8 @@
 - [CSS製のすりガラスを見た目を確認しながら作れるWebアプリ・「css.glass」](http://kachibito.net/useful-resource/css-glass)
 - [地図でプログラミング！？ゼンリンが作ったプログラミング教育ツール「まなっぷ」 | TECH+](https://news.mynavi.jp/article/20210524-zenrinmanap/)
 - [ウェブデザインにおけるline-heightについて | Rriver](https://parashuto.com/rriver/development/line-height-in-web-design)
+- [「ポンチ絵」知らない若手　「ポンチ」って何ですか: 日本経済新聞](https://www.nikkei.com/article/DGXZQOFK198QQ0Z10C21A3000000/)
+
 
 ## Design
 
@@ -55,6 +57,8 @@
 
 - [導入も楽々な手書き風のスタイリングが可能なスタイルシート・「doodle.css」](http://kachibito.net/useful-resource/doodle-css)
 - [CSSだけでマルチカラーなテキスト](http://kachibito.net/css/multi-colored-text-with-css)
+- [CSSで画像の上に表示するテキストをより読みやすく、より美しくするテクニック・実装方法のまとめ | コリス](https://coliss.com/articles/build-websites/operation/css/handling-text-over-images-in-css.html)
+
 
 # Game
 
