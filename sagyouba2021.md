@@ -42,6 +42,10 @@
 - [地図でプログラミング！？ゼンリンが作ったプログラミング教育ツール「まなっぷ」 | TECH+](https://news.mynavi.jp/article/20210524-zenrinmanap/)
 - [ウェブデザインにおけるline-heightについて | Rriver](https://parashuto.com/rriver/development/line-height-in-web-design)
 - [「ポンチ絵」知らない若手　「ポンチ」って何ですか: 日本経済新聞](https://www.nikkei.com/article/DGXZQOFK198QQ0Z10C21A3000000/)
+- [TrelloやAsanaなどの代替となるオープンソースのカンバンツール・「Focalboard」](http://kachibito.net/useful-resource/focalboard)
+- [正規表現の基礎｜DTP Transit 別館｜note](https://note.com/dtp_tranist/n/n30d765939ae5)
+- [HTMLのtableにクラスを加えるだけで、グラフやチャートを簡単に実装できるCSSのフレームワーク -Charts.css | コリス](https://coliss.com/articles/build-websites/operation/css/charts-css-for-data-visualization.html)
+
 
 
 ## Design
@@ -122,3 +126,6 @@
 - [不妊治療に300万円。心が壊れた妻は「これは何の罰？」と号泣した | 女子SPA！](https://joshi-spa.jp/1076139)
 - [保育士さんがよく使う“肯定の言い換え言葉”「俺も全肯定されたい」「大人にも使えるのでは」 - Togetter](https://togetter.com/li/1717358)
 - [東京ディズニーランド・シー園内アナウンスを変更。「Ladies and Gentlemen，Boys and Girls」廃止へ（ハフポスト日本版） - Yahoo!ニュース](https://news.yahoo.co.jp/articles/743ad3b8813904d4cd40f88c32b208368bfb54b9)
+- [難病ALSになったニャンちゅうの声優が「されて一番つらかった質問」とは（津久井 教生） | FRaU](https://gendai.ismedia.jp/articles/-/81319)
+
+
