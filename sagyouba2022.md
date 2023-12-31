@@ -16,6 +16,11 @@
 - [刺身に高圧電流で「アニサキス」撲滅　苦節30年、社長の執念が実った開発秘話](https://www.itmedia.co.jp/business/articles/2206/15/news056.html)
 - [IEよ、さようなら😂 IEをサポート外にした時に使用できるCSSのプロパティや機能のまとめ](https://coliss.com/articles/build-websites/operation/css/css-properties-ie-is-not-supported.html)
 - [【キャシュふる】返礼品の代わりにキャッシュがもらえるふるさと納税サイト](https://cashfuru.com/)
+- [Adobeに税金を払うとき、解約する素振りを見せると減税される、という仕組みに賛否両論](https://togetter.com/li/1895780)
+- [犬・猫へのマイクロチップ埋め込み義務化　きょうから　無責任な飼育の抑止など見込む](https://www.itmedia.co.jp/news/articles/2206/01/news100.html)
+- [『ゆっくり茶番劇』が、上海アリス幻樂団でもアンノウンXでもない第三者によって、商標登録がされてしまう](https://togetter.com/li/1887094)
+-- [「ゆっくり茶番劇」が商標登録され物議　担当弁理士事務所「皆さまに愛されているとは知らず」](https://www.itmedia.co.jp/news/articles/2205/16/news090.html)
+
 
 # AI
 
@@ -27,6 +32,7 @@
 - [バッファロー製Wi-Fiルーターに脆弱性、アップデートを呼びかけ](https://k-tai.watch.impress.co.jp/docs/news/1462546.html)
 - [見分けが不可能な偽サイトがGoogle検索最上位に堂々と表示されてしまう、「i」をURLに含む全てのサイトが信用できなくなる極悪手法](https://gigazine.net/news/20221101-google-dangerous/)
 - [最近よく見る「Cookie使用同意バナー」、実は無意味？　専門家が指摘するちぐはぐ対応](https://nlab.itmedia.co.jp/nl/articles/2204/19/news179.html)
+- [提供終了したアクセス解析ツールのドメインが他者の手に　不審なスクリプトが設置されている可能性も](https://www.itmedia.co.jp/news/articles/2205/18/news189.html)
 
 # Software
 
@@ -45,6 +51,7 @@
 - [おしゃべりひろゆきメーカー | CoeFontのAI技術でひろゆきに適当な言葉を喋らせよう！](https://hiroyuki.coefont.cloud/)
 - [爆速のアイコン検索サイトを作った](https://zenn.dev/marmooo/articles/cc6c8697c9659d)
 -- https://marmooo.github.io/icon-search/?q=fire&from=0&to=300
+- [KIYAC | わずか数分でプライバシーポリシーや利用規約を簡単作成](https://www.kiyac.app/)
 
 # Web
 
@@ -69,6 +76,10 @@
 - [もう読んでくれる人がいなくなって、話題にも、お金にもならない『ブログ』というもの - いつか電池がきれるまで](https://fujipon.hatenablog.com/entry/2022/08/09/133300) ブログがお金にならなくなった。配信もいつかそうなる。
 - [Google AdSense のコンプレックス広告をブロックした方法（管理者向け） - 玖足手帖-アニメブログ-](https://nuryouguda.hatenablog.com/entry/2022/07/26/034239)
 - [Webデザインの有料学習サイトが無料化　IllustratorやPhotoshop入門などが見放題](https://www.itmedia.co.jp/news/articles/2206/14/news184.html)
+- [面倒な設定不要で手軽にアニメーションエフェクトを付与してくれるライブラリ・「AutoAnimate」](http://kachibito.net/useful-resource/autoanimate)
+- [デザインのしたじき](https://shitajiki.net/) コ・デザインのためのシンキングシート
+- [様々なタイプのWebサイトのUIテンプレートをFigmaやPS用ファイルで無償配布する・「DopeUI」](http://kachibito.net/useful-resource/dopeui)
+- [無料コーディング練習所](https://webdesigner-go.com/coding-practice/)
 
 ## CSS
 
@@ -81,6 +92,9 @@
 - [コピペ一発！便利なCSSレイアウト生成ツールおすすめ12選（Grid ＆ Flexbox編） - PhotoshopVIP](https://photoshopvip.net/135692)
 - [これは朗報！ CSSのメディアクエリの範囲指定で、比較演算子を使用できるようになります](https://coliss.com/articles/build-websites/operation/css/media-query-range-syntax.html)
 - [覚えておこう！ CSSのconic-gradient()関数を使用した美しいグラデーションの実装方法](https://coliss.com/articles/build-websites/operation/css/css-conic-gradient-border.html)
+- [backgruond-imageを使ったCSSのアニメーションテクニック - ICS MEDIA](https://ics.media/entry/220602/)
+- [CSSでfont-sizeをレスポンシブ対応にする最新テクニック！ clamp()関数で定義する便利ツール -Min-Max Calculator](https://coliss.com/articles/build-websites/operation/css/css-clamp-calculator.html)
+- [これは便利で簡単！ モダンCSSで実装された100種類のさまざまなアニメーションのボタン -100 Modern CSS Buttons](https://coliss.com/articles/build-websites/operation/css/100-modern-css-buttons.html)
 
 # Game
 
@@ -96,6 +110,7 @@
 - [上司は「部下のやる気を上げよう」なんて考えなくていいけど、やる気を削ぐ行為は直ちにやめろ。](https://blog.tinect.jp/?p=78131)
 - [｢友達は妻だけオジサン｣中高年男の超残念な現実 | リーダーシップ・教養・資格・スキル](https://toyokeizai.net/articles/-/605153)
 - [新しい環境で働くデザイナーが最初にやるべきこと](https://yasuhisa.com/could/article/tips-for-new-designers/)
+- [あなたにとって適切な転職先か判断するための面接時の逆質問20選](https://www.chibacari.com/career/media/20-reverse-question)
 
 # Sozai
 
@@ -103,6 +118,7 @@
 - [建築素材風のおしゃれな背景画像「Architextures」](http://phpspot.org/blog/archives/2022/09/architextures.html)
 - [商用利用OKの音素材、600種以上無料公開　バトルの攻撃音も……「Springin’ Sound Stock」](https://www.itmedia.co.jp/news/articles/2206/23/news184.html)
 -- https://www.springin.org/sound-stock/
+- [ピクセルアート風の350以上のアイコンをまとめたオープンソースのSVGアイコンセット・「Pixelarticons」](http://kachibito.net/useful-resource/pixelarticons)
 
 
 ## Font
@@ -118,7 +134,9 @@
 - [『ヒカキン流、炎上回避法』がもはや聖人君子「LINEも裏アカも鍵アカも全て流出するし外出したら360度カメラに監視されていると思ってやましいことがないように振る舞おう」](https://togetter.com/li/1918751)
 - [【速報】APEXのレジェンド3体になれる『Vチューバー素材』が無料配布開始](https://apexlegends-leaksnews.com/vtubersozai/)
 - [YouTube、未成年の「ASMR動画」投稿NGに　ポリシー改訂で動画の非公開化相次ぐ](https://www.itmedia.co.jp/news/articles/2206/07/news127.html) 改定タイミングは2020年
-
+- [なぜ人気？ にじさんじVTuber壱百満天原サロメの底知れない魅力を語る](https://www.moguravr.com/vtuber-hyakumantenbara-salome/)
+- [「志摩スペイン村」微塵も人がいないのに突如トレンド入り　「にじさんじ」周央サンゴの“正直すぎるレポ”で話題に](https://nlab.itmedia.co.jp/nl/articles/2205/17/news099.html)
+- [プロゲーマーに失言が多いんじゃなくて、「配信」という業態の問題](https://anond.hatelabo.jp/20220503175511)
 
 # PC
 
@@ -133,6 +151,8 @@
 - [足の爪の端の白い部分を切らないでください。巻き爪治そうとして丸切りするのは逆効果です。切って尖った部分が足の肉に刺さってめちゃくちゃ痛くて手に負えなくなります。金具を爪に入れたりと色んな治療法があるけど治療には時間もお金もかかります。治療より予防。巻き爪外来からのお知らせでした](https://togetter.com/li/1914626)
 - [サラダが一瞬でなくなる「大葉ドレッシング」の作り方。大量消費もできる万能しそレシピ - macaroni](https://macaro-ni.jp/111607)
 - [子どもをしつこくSNSでいじめてくる相手を特定、その親に損害賠償請求をしたケース【どうする!? ネットの誹謗中傷】](https://internet.watch.impress.co.jp/docs/column/dousuru_risk/1419359.html)
+- [「棺桶の原価は7000円だけど葬儀屋の請求は10万らしい」という噂に対する葬儀屋さんの解説](https://togetter.com/li/1889567)
+- [60種類を食べ比べて選んだ安くて美味い袋麺ベスト20 - 東雲製作所](https://shinonomen.hatenablog.com/entry/2022/05/16/173044)
 
 # Bousai
 
