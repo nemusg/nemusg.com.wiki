@@ -4,6 +4,8 @@
 - [メタ、1.1万人削減を発表　全社員の13%（写真=ロイター）](https://www.nikkei.com/article/DGXZQOGN09CFT0Z01C22A1000000/)
 - [イーロン・マスク氏、Twitterを買収したら従業員の75％を削減する計画](https://www.itmedia.co.jp/news/articles/2210/21/news091.html)
 - [建築素材風のおしゃれな背景画像「Architextures」](http://phpspot.org/blog/archives/2022/09/architextures.html) 2023年に頓挫
+- [動画：パキスタン、洪水死者1100人超 国土の3分の1水没](https://www.afpbb.com/articles/-/3421211)
+
 
 # AI
 
@@ -28,6 +30,7 @@
 # WebService
 
 - [家族SNS「ウェルノート」がサービス終了　1カ月後に全削除にもかかわらずデータの一括DL不可で利用者から悲鳴](https://nlab.itmedia.co.jp/nl/articles/2212/04/news058.html) ブコメでツールを作って案内している人がいる
+- [おしゃべりひろゆきメーカー | CoeFontのAI技術でひろゆきに適当な言葉を喋らせよう！](https://hiroyuki.coefont.cloud/)
 
 
 # Web
@@ -46,7 +49,8 @@
 - [分かると、実に、おもしろい！ QRコードの仕組み](https://coliss.com/articles/build-websites/operation/work/how-qr-code-works.html)
 - [Webデザインに悩まない、心をつかむ最新サイト30選まとめ](https://photoshopvip.net/137607)
 -- https://martingauer.com/ がすごい。ゲームボーイ風。
-
+- [ちょうどいいWebデザインギャラリー](https://choooodoii.com/)
+- [ウェブ制作で React(Next) や Vue(Nuxt)、jQuery が最近どれぐらい使われているのか調べてみた - feb19](https://feb19.jp/blog/20220904_jqueryreactvue)
 
 ## CSS
 
@@ -63,7 +67,10 @@
 - [「ストIII 3rd」稼働23年目にして、禁断の「隠れドラ○もん」を実機で見る方法が確立されてしまう　「こんなのあったのか」「すごすぎる」と話題に](https://nlab.itmedia.co.jp/nl/articles/2209/09/news194.html)
 - [ゲームのネガティブレビュー騒動の経緯について｜Splatoonブキ研究所｜note](https://note.com/splatoonweapon/n/n49fc1e90f87b)
 
-# DIY
+# Work
+
+- [上司は「部下のやる気を上げよう」なんて考えなくていいけど、やる気を削ぐ行為は直ちにやめろ。](https://blog.tinect.jp/?p=78131)
+
 # Sozai
 
 - [こいつ、動くぞ！ UIデザインでよく使用されるSVG完備のアイコン素材、しかもオープンソースで商用無料 -Potlab Icons](https://coliss.com/articles/freebies/svg-animation-icon-potlab.html)
@@ -85,6 +92,7 @@
 # Sonota
 - [大音量でTV見てる父親に困っていたので首にかけるスピーカーを渡したら解決した](https://togetter.com/li/1983301)
 - [いずれ相続する田舎の実家をどうする？固定資産税・維持費・解体費用などポイントを紹介！ - 【SUUMO】住まいの売却ガイド](https://suumo.jp/baikyaku/guide/entry/inakanoie)
+- [「アクスタって何に使うの？」の言葉にモヤるオタクの皆さん、プーさんの金言に救われる](https://togetter.com/li/1940895)
 
 # Bousai
 
