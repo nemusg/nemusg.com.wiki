@@ -83,6 +83,7 @@
 
 - [Windows 10のプロダクトキーを確認する方法 | マイナビニュース](https://news.mynavi.jp/article/20210726-1930922/)
 - [Windows 10搭載PCを買ったら最初にやっておきたいこと【開発者編】 | TECH+](https://news.mynavi.jp/article/20210622-1904714/)
+- [宅内LANをDIYで10GbEにしてみた。マイホームの配線丸ごと交換は意外と簡単!? - INTERNET Watch](https://internet.watch.impress.co.jp/docs/review/1323975.html)
 
 # Mac 
 # Sonota
