@@ -119,7 +119,7 @@
 - [商用利用OKの音素材、600種以上無料公開　バトルの攻撃音も……「Springin’ Sound Stock」](https://www.itmedia.co.jp/news/articles/2206/23/news184.html)
 -- https://www.springin.org/sound-stock/
 - [ピクセルアート風の350以上のアイコンをまとめたオープンソースのSVGアイコンセット・「Pixelarticons」](http://kachibito.net/useful-resource/pixelarticons)
-
+- [オープンソースのピクセルアートなアイコンセット・「Skware」](http://kachibito.net/useful-resource/skware)
 
 ## Font
 
@@ -153,6 +153,7 @@
 - [子どもをしつこくSNSでいじめてくる相手を特定、その親に損害賠償請求をしたケース【どうする!? ネットの誹謗中傷】](https://internet.watch.impress.co.jp/docs/column/dousuru_risk/1419359.html)
 - [「棺桶の原価は7000円だけど葬儀屋の請求は10万らしい」という噂に対する葬儀屋さんの解説](https://togetter.com/li/1889567)
 - [60種類を食べ比べて選んだ安くて美味い袋麺ベスト20 - 東雲製作所](https://shinonomen.hatenablog.com/entry/2022/05/16/173044)
+- [“16TB”だけど本当は512GB？　外付けSSDの商品ページが話題に　楽天「規約違反の疑いで一時閉店」](https://www.itmedia.co.jp/news/articles/2204/22/news188.html)
 
 # Bousai
 
