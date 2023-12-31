@@ -24,7 +24,8 @@
 - [「プーチンは侵略者」 ロシアから反戦ツイート　弾圧下の投稿者11人の覚悟](https://www.nikkei.com/telling/DGXZTS00001200W2A310C2000000/)
 - [【復興活動から離れた人】ボランティアの本音、メディアに取り上げられ使命感に圧し潰されゴールが見えず… #ねほりんぱほりん](https://togetter.com/li/1857233)
 - [「ウクライナの状況は非常に厳しい」プーチンは全面侵攻をどう終わらせる？ 専門家が見通す“最悪のシナリオ” | 文春オンライン](https://bunshun.jp/articles/-/52423)
-
+- [5～11歳小児への新型コロナワクチン接種に対する考え方｜公益社団法人 日本小児科学会 JAPAN PEDIATRIC SOCIETY](http://www.jpeds.or.jp/modules/activity/index.php?content_id=404)
+- [漫画村が消え、漫画BANKは閉鎖。海賊版対策は進んだ。だが、状況は悪化している | 海賊版サイトの現在地 前編](https://natalie.mu/comic/column/458593)
 
 # AI
 
@@ -44,6 +45,7 @@
 - [誰もが使うべき「YouTube拡張機能」ベスト10 | ライフハッカー・ジャパン](https://www.lifehacker.jp/article/2212-youtube-extentions/)
 - [Excel、PowerPoint、Chrome、Windowsの仕事で使えるショートカットキー一覧の画像に「永久保存版出た」](https://togetter.com/li/1968214)
 - [1.6万円で商用利用も可　AI読み上げソフト「VOICEPEAK」登場　7音源付属、Win・Mac・Linuxに対応](https://www.itmedia.co.jp/news/articles/2202/17/news169.html)
+- [アップル無料プログラミングアプリ「Swift Playgrounds」教育用から脱皮しiPadだけでアプリ開発から公開まで (1/4)](https://ascii.jp/elem/000/004/081/4081131/)
 
 # Figma
 
@@ -89,6 +91,12 @@
 - [「全ての住所フォームがこうなってほしい」　SIerが公開した“使いやすい入力欄”の作り方が話題　ソースコードも掲載](https://www.itmedia.co.jp/news/articles/2203/02/news056.html)
 - [これだけは押さえよう！住所フォームの作り方 - ケンオールブログ](https://blog.kenall.jp/entry/address-form-best-practice)
 - [Googleフォントを使うと犯罪になる - Qiita](https://qiita.com/rana_kualu/items/23a844a9f9b03cb8ff28)
+-- [【重要】欧州などからご利用のお客様へ - Yahoo! JAPAN](https://privacy.yahoo.co.jp/notice/globalaccess.html)
+-- [Yahoo! JAPAN、欧州からの接続遮断へ　「法令順守の対応コスト面からサービス継続不能」](https://www.itmedia.co.jp/news/articles/2202/01/news107.html)
+- [クリスタでも使える高品質なブラシ素材！ Photoshopの2022年新作ブラシがAdobeから無料ダウンロードできます](https://coliss.com/articles/build-websites/operation/design/adobe-photoshop-brush-winter-2020.html)
+- [2022年、Webデザインの新しいトレンド「クレイモーフィズム」のスタイルをさまざまな要素に適用できるCSS](https://coliss.com/articles/build-websites/operation/css/claymorphism-to-any-html-element.html)
+- [「これは広告です」老舗町工場が正直すぎるSNS広告で売り上げ3倍](https://xtrend.nikkei.com/atcl/contents/18/00562/00004/)
+- [パララックスもこれで簡単に！ HTMLやCSSを変更せずにシンプルに実装できるスクリプト -simpleParallax.js](https://coliss.com/articles/build-websites/operation/javascript/vanilla-js-library-simpleparallax.html)
 
 ## CSS
 
@@ -105,6 +113,7 @@
 - [CSSでfont-sizeをレスポンシブ対応にする最新テクニック！ clamp()関数で定義する便利ツール -Min-Max Calculator](https://coliss.com/articles/build-websites/operation/css/css-clamp-calculator.html)
 - [これは便利で簡単！ モダンCSSで実装された100種類のさまざまなアニメーションのボタン -100 Modern CSS Buttons](https://coliss.com/articles/build-websites/operation/css/100-modern-css-buttons.html)
 
+
 # Game
 
 - [「Fortnite」のゲーム会社に制裁金710億円　児童保護で](https://www.nikkei.com/article/DGXZQOGN19CY90Z11C22A2000000/)
@@ -114,6 +123,8 @@
 - [20年間攻略法が不明なゲームの最後の鍵を開発者さんが回答 → 身近なところに最後の鍵があるウソのような現実の話](https://togetter.com/li/1910004)
 - [リングフィットと食事制限で17キロ減量した女性が得た財産「成し遂げた自分への圧倒的信頼感」](https://togetter.com/li/1908174)
 - [ダルビッシュが語る、心身の不調を『フォートナイト』に救われた話──『フォートナイト』は1日の終わりにひと息つける場所。メジャー最多勝よりもビクロイで「パパすごい！」と褒められるよろこび](https://news.denfaminicogamer.jp/interview/220304b)
+- [ゲームの勝敗でかんしゃくを起こす子どもにできることは大人げない大人になること｜フィンランドワークショップomena｜note](https://note.com/workshopomena/n/n55b156b4da74)
+- [“なんでもあり”な『ドラクエ3』RTAがヤバい。「ファミコンを合計350台購入」「ホットプレートで本体の温度管理」──ついにはラスボスのゾーマを倒さずにクリアするチャートが開拓される](https://originalnews.nico/347037)
 
 # Work
 
@@ -122,6 +133,8 @@
 - [新しい環境で働くデザイナーが最初にやるべきこと](https://yasuhisa.com/could/article/tips-for-new-designers/)
 - [あなたにとって適切な転職先か判断するための面接時の逆質問20選](https://www.chibacari.com/career/media/20-reverse-question)
 - [「仕事欲しい人は別垢で病んでたほうが絶対得」ツイートを理由にイラストの依頼をしなかった現場を見た人の話が生々しい](https://togetter.com/li/1855823)
+- [『仕事するときに見るやつ』がとても便利で助かると話題に「助かる」「高画質にして壁紙にしたい」](https://togetter.com/li/1835236)
+- [仕様書の参考例と、こんな内容を仕様書に最低書くといいというお話｜田辺めぐみ｜note](https://note.com/tanabemg/n/na2db89a5cbda)
 
 # Sozai
 
@@ -131,15 +144,17 @@
 -- https://www.springin.org/sound-stock/
 - [ピクセルアート風の350以上のアイコンをまとめたオープンソースのSVGアイコンセット・「Pixelarticons」](http://kachibito.net/useful-resource/pixelarticons)
 - [オープンソースのピクセルアートなアイコンセット・「Skware」](http://kachibito.net/useful-resource/skware)
-- [フォントが大好物な人に朗報🎉 MORISAWA BIZ UDゴシックとUD明朝がオープンソースになったぞ！！](https://coliss.com/articles/build-websites/operation/work/googlefonts-morisawa-biz-ud-gothic-and-mincho.html)
--- https://github.com/googlefonts/morisawa-biz-ud-gothic/
 - [ドット絵ダウンロードサイト DOTOWN](https://dotown.maeda-design-room.net/)
+- [NHKバーチャル背景ダウンロード](https://www.nhk-cs.jp/jushinryo/thanks/virtualbg.html)
+
 ## Font
 
 - [2022年も新しいフリーフォントがたくさんリリースされました！ 2022年、日本語の新作フリーフォントのまとめ](https://coliss.com/articles/freebies/japanese-free-fonts-dec-2022.html)
 - [かわいい手書き風フォント「うさぎとまんげつのサンセリフ」](http://phpspot.org/blog/archives/2022/12/post_745.html)
 - [LINE、独自の日本語フォント開発　無料でダウンロード可能　商用利用もOK](https://www.itmedia.co.jp/news/articles/2210/25/news149.html)
 -- [LINE Seed](https://seed.line.me/index_jp.html)
+- [フォントが大好物な人に朗報🎉 MORISAWA BIZ UDゴシックとUD明朝がオープンソースになったぞ！！](https://coliss.com/articles/build-websites/operation/work/googlefonts-morisawa-biz-ud-gothic-and-mincho.html)
+-- https://github.com/googlefonts/morisawa-biz-ud-gothic/
 
 # Stream
 ｰ [「AVスプラ」参加VTuber息根とめる、新チャンネルも停止　BANに関する規約違反か](https://kai-you.net/article/85041)
@@ -154,7 +169,8 @@
 - [VTuberの定番ゲーム・一過性のゲーム（2022年4月更新版）](https://anond.hatelabo.jp/20220401215805)
 - [無料で商用利用もできるAI音声読み上げツール「VOICEVOX」に新キャラ ～魅惑のウィスパーボイスを利用可能／「ノーマル」「あまあま」「ツンツン」「セクシー」「ささやき」スタイルを利用可能](https://forest.watch.impress.co.jp/docs/news/1395907.html)
 - [スマホ画面のライブ配信 映り込んだ情報を悪用する不正相次ぐ | NHKニュース](https://www3.nhk.or.jp/news/html/20220311/k10013525911000.html)
-
+- [わかめ on Twitter: "そういえば父。『教養を意識して身に付けなさい』と口煩く言うので理由を尋ねると『教養がないと冗談のレパートリーが、セクハラとパワハラと下ネタだけになる』と言われ、おーっとなった。具体的な方法を聞くと『好きなものを見つけろ、あと好きなものに囲まれている人と繋がれ』と言われ更に納得。"](https://twitter.com/senseiwakame/status/1483392094140264449)
+- [登録者数5桁の個人VTuberだが全てがクソで辞めた](https://anond.hatelabo.jp/20220106191411)
 
 # PC
 
