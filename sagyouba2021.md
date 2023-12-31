@@ -19,6 +19,10 @@
 - [コーディング用のフォントから、自分に適した一番のフォントを見つけることができるオンラインツール -Coding Font](https://coliss.com/articles/build-websites/operation/work/coding-font.html)
 - [写真の中から不要なものを自動で削除するオープンソースのWebアプリ・「CleanUp.pictures」](http://kachibito.net/useful-resource/cleanup-pictures)
 - [webpにも対応の、自動で背景を透過処理するAI搭載の背景削除ツール・「Erase.bg」](http://kachibito.net/useful-resource/erase-bg)
+- [レスポンシブデザインの確認に便利なツールが登場！複数のデバイスサイズで同時確認できる優れもの -Responsivize | コリス](https://coliss.com/articles/build-websites/operation/work/responsivize-for-develop-responsive-websites.html)
+- [チャートやダイアグラムなど、画像を手書き風に変換、スタイルの調整等も可能なWebアプリ・「INSTAD.IO」](http://kachibito.net/useful-resource/instad-io)
+- [VOICEVOX](https://voicevox.hiroshiba.jp/)
+- [ブラウザ上でCSSレイアウトを生成できる「CSS Layout Generator」​](http://phpspot.org/blog/archives/2021/07/csscss_layout_g.html)
 
 # Web
 
@@ -35,11 +39,12 @@
 - [同人誌のロゴデザインを作る手順が超使える！「目から鱗」「めちゃくちゃ参考になる」フォントで遊ぶのも楽しいです](https://togetter.com/li/1814212)
 - [撮影時に知っておけばバランスが良くなる構図の12つのパターンが思わず使いたくなる。「それっぽく見えるレイアウト」や「視線を誘導させるレイアウト」も](https://togetter.com/li/1809610)
 - [エンジニアに伝わるデザインを作るためのFigmaのAuto Layout入門](https://ics.media/entry/211015/)
+- [勉強になったFigmaのデザインシステム8選｜東 莉緒／Rio Azuma｜note](https://note.com/rio310mink/n/n4ead8d789621)
 
 ## CSS
 
 - [導入も楽々な手書き風のスタイリングが可能なスタイルシート・「doodle.css」](http://kachibito.net/useful-resource/doodle-css)
-
+- [CSSだけでマルチカラーなテキスト](http://kachibito.net/css/multi-colored-text-with-css)
 
 # Game
 
@@ -57,13 +62,18 @@
 - [もうこれでUI用のアイコンには困らない！商用でも完全無料で利用できる、SVG完備のアイコン素材 -iconsax](https://coliss.com/articles/freebies/6-styles-diferents-icons-iconsax.html)
 - [かわいい網目模様パターン素材集「Basic Pattern Repository」](http://phpspot.org/blog/archives/2021/10/basic_pattern_r.html)
 - [iOSの背景っぽい画像が色々と入手できる「Free Mesh Gradient Collection」](http://phpspot.org/blog/archives/2021/09/iosfree_mesh_gr.html)
+- [フラットで可愛いイラスト素材を無料でダウンロードできるサイト10選 | ワードプレステーマTCD](https://tcd-theme.com/2021/08/free-illustrations.html)
 
 ## Font
 
 - [丸文字が可愛いフリーフォント「ZEN丸ゴシックN」](http://phpspot.org/blog/archives/2021/12/zenn.html)
+- [ピクセルフォントが大好物な人に！第1・第2水準漢字まで収録された商用無料のフリーフォント -マルモニカ | コリス](https://coliss.com/articles/freebies/freefont-marumonica.html)
 
 # Stream
 # PC
+
+- [Windows 10のプロダクトキーを確認する方法 | マイナビニュース](https://news.mynavi.jp/article/20210726-1930922/)
+
 # Mac 
 # Sonota
 
@@ -74,3 +84,12 @@
 - [エキノコックス報道について②｜くま｜note](https://note.com/kuma1206/n/n9a5bf1261462)
 - [十条～東十条は楽しい！バングラデシュを中心とした世界の料理店＆食材店マップを作ってみたよ｜じょいっこ｜note](https://note.com/joycooo/n/n0bd0864cbc6d)
 - [「ゲーム・スマホ・PCを触らせない、動画を見せない」で育てられた子ども、ITの下地がなくてその後メチャクチャ苦労する説 - Togetter](https://togetter.com/li/1771566)
+- [ストレスフルな人に知ってほしい図解「アメリカカウンセリング学会推奨『ストレス解消法』100」…「古い友人にメールをする」「猫は神」「まずは楽しめ」など - Togetter](https://togetter.com/li/1770708)
+- [シンエヴァの造語がわかりにくすぎたので解説サイトで全部調べた](https://anond.hatelabo.jp/20210827002706)
+- [炊くチャーハン｜レシピ大百科PRO｜【味の素KK】業務用商品サイト](https://www.ajinomoto.co.jp/foodservice/recipepro/detail.aspx?recipe=24248)
+- [夏休みこども科学インターネット相談](https://kodomo-webq.studio.site/)
+- [今、小さいお子さんをお育ての親御さんたちに伝えたい事『子供たちのためにプールを用意し、かき氷をせっせと作ってあげる夏は、ある時突然終わります』 - Togetter](https://togetter.com/li/1751843)
+- [【ダメ絶対】ゴリゴリな鍵穴にクレ556を噴射したら大変なことに…！？「鍵交換で2万弱かかった」「5万円の痛い出費」 - Togetter](https://togetter.com/li/1748654)
+- [「分厚い育児本よりリアル」「産後の辛さは知られていない」里帰り・手伝いなしで出産する友達に宛てた手紙 - Togetter](https://togetter.com/li/1747630)
+- [ポイントは水に浸けること！八百屋さんに聞いた焼き枝豆は茹でるよりも味が濃厚らしい - Togetter](https://togetter.com/li/1742542)
+- [戦前＆戦時中に掲げられた標語（スローガン）をまとめました](https://www.tuberculin.net/entry/2021/07/08/%E6%88%A6%E5%89%8D%EF%BC%86%E6%88%A6%E6%99%82%E4%B8%AD%E3%81%AB%E6%8E%B2%E3%81%92%E3%82%89%E3%82%8C%E3%81%9F%E6%A8%99%E8%AA%9E%EF%BC%88%E3%82%B9%E3%83%AD%E3%83%BC%E3%82%AC%E3%83%B3%EF%BC%89%E3%82%92)
