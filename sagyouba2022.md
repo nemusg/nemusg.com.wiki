@@ -63,7 +63,10 @@
 - [LINE、独自の日本語フォント開発　無料でダウンロード可能　商用利用もOK](https://www.itmedia.co.jp/news/articles/2210/25/news149.html)
 -- [LINE Seed](https://seed.line.me/index_jp.html)
 
-# Twitch 
+# Stream
+ｰ [「AVスプラ」参加VTuber息根とめる、新チャンネルも停止　BANに関する規約違反か](https://kai-you.net/article/85041)
+ｰｰ [AVスプラの問題から、創作物と二次創作物の関係について考える～通報祭りというキャンセル活動の問題～｜手嶋海嶺｜note](https://note.com/teshima_kairei/n/n36cc7cb98dc0)
+
 # PC
 # Mac 
 # Sonota
