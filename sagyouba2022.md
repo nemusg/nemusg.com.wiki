@@ -10,6 +10,7 @@
 # Security
 
 - [バッファロー製Wi-Fiルーターに脆弱性、アップデートを呼びかけ](https://k-tai.watch.impress.co.jp/docs/news/1462546.html)
+- [見分けが不可能な偽サイトがGoogle検索最上位に堂々と表示されてしまう、「i」をURLに含む全てのサイトが信用できなくなる極悪手法](https://gigazine.net/news/20221101-google-dangerous/)
 
 # Software
 
@@ -21,7 +22,6 @@
 # WebService
 
 - [家族SNS「ウェルノート」がサービス終了　1カ月後に全削除にもかかわらずデータの一括DL不可で利用者から悲鳴](https://nlab.itmedia.co.jp/nl/articles/2212/04/news058.html) ブコメでツールを作って案内している人がいる
-- 
 
 
 # Web
@@ -32,6 +32,8 @@
 - [Figmaを使いこなせ! デザイナー必須のおすすめプラグイン15選 - ICS MEDIA](https://ics.media/entry/221117/)
 - [無料SEOツール「SEO ZERO」リリース！有料級の豊富な機能を搭載](https://prtimes.jp/main/html/rd/p/000000115.000031263.html)
 - [Web・コーディング界隈で読み間違いしやすい用語一覧](https://zenn.dev/kalubi/articles/f68275fa91ebc5)
+- [サンプルを見ながらアクセシブルなカラー配色をランダム生成できるカラーツール・「randoma11y」](http://kachibito.net/useful-resource/randoma11y)
+- [辻正浩 | Masahiro Tsuji on Twitter: "よくあるrobots.txtの誤りで、致命的なトラブルになる事もあるのにあまり知られていない仕様の紹介で連ツイート。 誤りは表に出ることが少ないので日本語で実例紹介を見たことが無いのですが、公共の面も持つサイトでの誤りを発見したので注意喚起意図で実例を紹介します。"](https://twitter.com/tsuj/status/1586223697559375874)
 
 ## CSS
 
@@ -54,6 +56,7 @@
 
 - [2022年も新しいフリーフォントがたくさんリリースされました！ 2022年、日本語の新作フリーフォントのまとめ](https://coliss.com/articles/freebies/japanese-free-fonts-dec-2022.html)
 - [かわいい手書き風フォント「うさぎとまんげつのサンセリフ」](http://phpspot.org/blog/archives/2022/12/post_745.html)
+- a
 
 # Twitch 
 # PC
