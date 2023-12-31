@@ -7,6 +7,7 @@
 - [動画：パキスタン、洪水死者1100人超 国土の3分の1水没](https://www.afpbb.com/articles/-/3421211)
 - [「何もかも嘘だった」　国外へ脱出のロシア兵、ウクライナ戦争を批判](https://www.cnn.co.jp/world/35192213.html)
 - [一方的な安倍氏への恨み、「無敵の人」はなぜ生まれた](https://www.sankei.com/article/20220713-HQEILPF4PVJFDEZQYFPI7IOUJE/)
+- [今度はAppleが「Firefox」を拒絶、サポート対象外にする動きに歯止めがかからず／UA文字列を書き換えで回避はできるが……【やじうまの杜】](https://forest.watch.impress.co.jp/docs/serial/yajiuma/1423870.html)
 
 # AI
 
