@@ -34,6 +34,9 @@
 - [モダン JavaScript チートシート | Modern JS Cheatsheet](https://mbeaudru.github.io/modern-js-cheatsheet/translations/ja-JP.html)
 - [画像内に注釈を挿入するJavaScriptライブラリ・「marker.js」](http://kachibito.net/useful-resource/marker-js)
 - [いろいろなHTMLのリンター | フロントエンドBlog | ミツエーリンクス](https://www.mitsue.co.jp/knowledge/blog/frontend/202106/24_2036.html)
+- [MOONGIFT更新停止のご連絡 MOONGIFT](https://www.moongift.jp/2021/06/moongift%E6%9B%B4%E6%96%B0%E5%81%9C%E6%AD%A2%E3%81%AE%E3%81%94%E9%80%A3%E7%B5%A1/)
+- [CSS製のすりガラスを見た目を確認しながら作れるWebアプリ・「css.glass」](http://kachibito.net/useful-resource/css-glass)
+
 
 ## Design
 
@@ -41,6 +44,8 @@
 - [撮影時に知っておけばバランスが良くなる構図の12つのパターンが思わず使いたくなる。「それっぽく見えるレイアウト」や「視線を誘導させるレイアウト」も](https://togetter.com/li/1809610)
 - [エンジニアに伝わるデザインを作るためのFigmaのAuto Layout入門](https://ics.media/entry/211015/)
 - [勉強になったFigmaのデザインシステム8選｜東 莉緒／Rio Azuma｜note](https://note.com/rio310mink/n/n4ead8d789621)
+- [これなら分かりやすい！Webサイトのデザイン仕様書・指示書の作り方 | コリス](https://coliss.com/articles/build-websites/operation/work/the-art-of-design-specing-for-ui-design.html)
+
 
 ## CSS
 
@@ -74,6 +79,7 @@
 # PC
 
 - [Windows 10のプロダクトキーを確認する方法 | マイナビニュース](https://news.mynavi.jp/article/20210726-1930922/)
+- [Windows 10搭載PCを買ったら最初にやっておきたいこと【開発者編】 | TECH+](https://news.mynavi.jp/article/20210622-1904714/)
 
 # Mac 
 # Sonota
@@ -96,3 +102,7 @@
 - [戦前＆戦時中に掲げられた標語（スローガン）をまとめました](https://www.tuberculin.net/entry/2021/07/08/%E6%88%A6%E5%89%8D%EF%BC%86%E6%88%A6%E6%99%82%E4%B8%AD%E3%81%AB%E6%8E%B2%E3%81%92%E3%82%89%E3%82%8C%E3%81%9F%E6%A8%99%E8%AA%9E%EF%BC%88%E3%82%B9%E3%83%AD%E3%83%BC%E3%82%AC%E3%83%B3%EF%BC%89%E3%82%92)
 - [今から3年前の6月にHagexさんが亡くなられてから、ネットで誰かと接点を持つことが極端に減りました - 斗比主閲子の姑日記](https://topisyu.hatenablog.com/entry/2021/06/28/073000)
 - [アイドルの仕事を辞めた。この世界は本当に糞。ファンも糞。「推し」は糞。](https://anond.hatelabo.jp/20210628015845)
+- [結婚して分かった超重要だと感じる結婚相手の条件→「結婚する前に読みたかった」「失敗している」 - Togetter](https://togetter.com/li/1734567)
+- [スニーカーを買ったらまずこれをかけるべし！！皆の防水対策紹介「驚愕の防水性能」 - Togetter](https://togetter.com/li/1732542) 吸い込むととても危険なので注意
+- [「このiPhoneはあなたに貸しています」「LINEグループには入ってはいけない」小6の娘にiPhoneを渡す際に約束書を作った話 - Togetter](https://togetter.com/li/1733492)
+- [不妊治療に300万円。心が壊れた妻は「これは何の罰？」と号泣した | 女子SPA！](https://joshi-spa.jp/1076139)
