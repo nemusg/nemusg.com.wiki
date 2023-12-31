@@ -10,6 +10,8 @@
 - [今度はAppleが「Firefox」を拒絶、サポート対象外にする動きに歯止めがかからず／UA文字列を書き換えで回避はできるが……【やじうまの杜】](https://forest.watch.impress.co.jp/docs/serial/yajiuma/1423870.html)
 - [安倍元首相銃撃の山上容疑者　優等生バスケ少年を変えた“統一教会で家庭崩壊“…事件前には近隣トラブルで絶叫【原点写真入手】 - Smart FLASH/スマフラ[光文社週刊誌]](https://smart-flash.jp/sociopolitics/190743)
 - [さらば「PayPayモール」　10月に「Yahoo!ショッピング」と統合へ](https://www.itmedia.co.jp/news/articles/2207/06/news174.html)
+- [Internet Explorer 11 はサポートを終了しました。長年のご愛顧ありがとうございました。 - Windows Blog for Japan](https://blogs.windows.com/japan/2022/06/15/internet-explorer-11-is-no-longer-supported/)
+- [【解説動画】ウクライナ 戦況厳しく“火力足りず” 重要局面か | NHK](https://www3.nhk.or.jp/news/html/20220615/k10013672281000.html)
 
 # AI
 
@@ -72,6 +74,7 @@
 - [CSSの新機能を効果的にうまく使った、新時代のCSSリセット -acab/reset.css](https://coliss.com/articles/build-websites/operation/css/acab-reset-css.html)
 - [CSSのz-index: 10000;はいらなくなる、要素を最上位に表示する「最上位レイヤー（top layer）」の基礎知識と使い方](https://coliss.com/articles/build-websites/operation/css/what-is-the-top-layer.html)
 - [コピペ一発！便利なCSSレイアウト生成ツールおすすめ12選（Grid ＆ Flexbox編） - PhotoshopVIP](https://photoshopvip.net/135692)
+- [これは朗報！ CSSのメディアクエリの範囲指定で、比較演算子を使用できるようになります](https://coliss.com/articles/build-websites/operation/css/media-query-range-syntax.html)
 
 # Game
 
@@ -80,16 +83,21 @@
 - [ゲームのネガティブレビュー騒動の経緯について｜Splatoonブキ研究所｜note](https://note.com/splatoonweapon/n/n49fc1e90f87b)
 - [Rustでゲームボーイアドバンスエミュレーターを書いた](https://zenn.dev/tanakh/articles/gba-emulator-in-rust)
 - [20年間攻略法が不明なゲームの最後の鍵を開発者さんが回答 → 身近なところに最後の鍵があるウソのような現実の話](https://togetter.com/li/1910004)
+- [リングフィットと食事制限で17キロ減量した女性が得た財産「成し遂げた自分への圧倒的信頼感」](https://togetter.com/li/1908174)
 
 # Work
 
 - [上司は「部下のやる気を上げよう」なんて考えなくていいけど、やる気を削ぐ行為は直ちにやめろ。](https://blog.tinect.jp/?p=78131)
 - [｢友達は妻だけオジサン｣中高年男の超残念な現実 | リーダーシップ・教養・資格・スキル](https://toyokeizai.net/articles/-/605153)
+- [新しい環境で働くデザイナーが最初にやるべきこと](https://yasuhisa.com/could/article/tips-for-new-designers/)
 
 # Sozai
 
 - [こいつ、動くぞ！ UIデザインでよく使用されるSVG完備のアイコン素材、しかもオープンソースで商用無料 -Potlab Icons](https://coliss.com/articles/freebies/svg-animation-icon-potlab.html)
 - [建築素材風のおしゃれな背景画像「Architextures」](http://phpspot.org/blog/archives/2022/09/architextures.html)
+- [商用利用OKの音素材、600種以上無料公開　バトルの攻撃音も……「Springin’ Sound Stock」](https://www.itmedia.co.jp/news/articles/2206/23/news184.html)
+-- https://www.springin.org/sound-stock/
+
 
 ## Font
 
