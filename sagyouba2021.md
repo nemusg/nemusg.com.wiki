@@ -23,6 +23,9 @@
 - [チャートやダイアグラムなど、画像を手書き風に変換、スタイルの調整等も可能なWebアプリ・「INSTAD.IO」](http://kachibito.net/useful-resource/instad-io)
 - [VOICEVOX](https://voicevox.hiroshiba.jp/)
 - [ブラウザ上でCSSレイアウトを生成できる「CSS Layout Generator」​](http://phpspot.org/blog/archives/2021/07/csscss_layout_g.html)
+- [細かいカスタマイズが可能なQRコード生成Webアプリ・「QR.io」](http://kachibito.net/useful-resource/qr-io)
+
+
 
 # Web
 
@@ -37,6 +40,7 @@
 - [MOONGIFT更新停止のご連絡 MOONGIFT](https://www.moongift.jp/2021/06/moongift%E6%9B%B4%E6%96%B0%E5%81%9C%E6%AD%A2%E3%81%AE%E3%81%94%E9%80%A3%E7%B5%A1/)
 - [CSS製のすりガラスを見た目を確認しながら作れるWebアプリ・「css.glass」](http://kachibito.net/useful-resource/css-glass)
 - [地図でプログラミング！？ゼンリンが作ったプログラミング教育ツール「まなっぷ」 | TECH+](https://news.mynavi.jp/article/20210524-zenrinmanap/)
+- [ウェブデザインにおけるline-heightについて | Rriver](https://parashuto.com/rriver/development/line-height-in-web-design)
 
 ## Design
 
@@ -78,6 +82,7 @@
 # Stream
 
 - [【特集】デフォルト設定で使ってる人は注意。配信ソフト「OBS」で見落としがちな高画質化/フレーム落ち対策のポイント - PC Watch](https://pc.watch.impress.co.jp/docs/topic/feature/1326527.html)
+- [Twitchに「プール、お風呂、ビーチ」カテゴリー爆誕。セクシー配信者への救済と、広告システム改善の第一歩 | AUTOMATON](https://automaton-media.com/articles/newsjp/20210523-162286/)
 
 # PC
 
