@@ -8,6 +8,8 @@
 - [「何もかも嘘だった」　国外へ脱出のロシア兵、ウクライナ戦争を批判](https://www.cnn.co.jp/world/35192213.html)
 - [一方的な安倍氏への恨み、「無敵の人」はなぜ生まれた](https://www.sankei.com/article/20220713-HQEILPF4PVJFDEZQYFPI7IOUJE/)
 - [今度はAppleが「Firefox」を拒絶、サポート対象外にする動きに歯止めがかからず／UA文字列を書き換えで回避はできるが……【やじうまの杜】](https://forest.watch.impress.co.jp/docs/serial/yajiuma/1423870.html)
+- [安倍元首相銃撃の山上容疑者　優等生バスケ少年を変えた“統一教会で家庭崩壊“…事件前には近隣トラブルで絶叫【原点写真入手】 - Smart FLASH/スマフラ[光文社週刊誌]](https://smart-flash.jp/sociopolitics/190743)
+- [さらば「PayPayモール」　10月に「Yahoo!ショッピング」と統合へ](https://www.itmedia.co.jp/news/articles/2207/06/news174.html)
 
 # AI
 
@@ -18,6 +20,7 @@
 
 - [バッファロー製Wi-Fiルーターに脆弱性、アップデートを呼びかけ](https://k-tai.watch.impress.co.jp/docs/news/1462546.html)
 - [見分けが不可能な偽サイトがGoogle検索最上位に堂々と表示されてしまう、「i」をURLに含む全てのサイトが信用できなくなる極悪手法](https://gigazine.net/news/20221101-google-dangerous/)
+- [最近よく見る「Cookie使用同意バナー」、実は無意味？　専門家が指摘するちぐはぐ対応](https://nlab.itmedia.co.jp/nl/articles/2204/19/news179.html)
 
 # Software
 
@@ -68,12 +71,15 @@
 - [Sassなしで入れ子が可能に。CSSネストがブラウザにやってきた](https://zenn.dev/moneyforward/articles/css-nesting-without-sass)
 - [CSSの新機能を効果的にうまく使った、新時代のCSSリセット -acab/reset.css](https://coliss.com/articles/build-websites/operation/css/acab-reset-css.html)
 - [CSSのz-index: 10000;はいらなくなる、要素を最上位に表示する「最上位レイヤー（top layer）」の基礎知識と使い方](https://coliss.com/articles/build-websites/operation/css/what-is-the-top-layer.html)
+- [コピペ一発！便利なCSSレイアウト生成ツールおすすめ12選（Grid ＆ Flexbox編） - PhotoshopVIP](https://photoshopvip.net/135692)
 
 # Game
 
 - [「Fortnite」のゲーム会社に制裁金710億円　児童保護で](https://www.nikkei.com/article/DGXZQOGN19CY90Z11C22A2000000/)
 - [「ストIII 3rd」稼働23年目にして、禁断の「隠れドラ○もん」を実機で見る方法が確立されてしまう　「こんなのあったのか」「すごすぎる」と話題に](https://nlab.itmedia.co.jp/nl/articles/2209/09/news194.html)
 - [ゲームのネガティブレビュー騒動の経緯について｜Splatoonブキ研究所｜note](https://note.com/splatoonweapon/n/n49fc1e90f87b)
+- [Rustでゲームボーイアドバンスエミュレーターを書いた](https://zenn.dev/tanakh/articles/gba-emulator-in-rust)
+- [20年間攻略法が不明なゲームの最後の鍵を開発者さんが回答 → 身近なところに最後の鍵があるウソのような現実の話](https://togetter.com/li/1910004)
 
 # Work
 
@@ -109,6 +115,8 @@
 - [「アクスタって何に使うの？」の言葉にモヤるオタクの皆さん、プーさんの金言に救われる](https://togetter.com/li/1940895)
 - [ペット画像の無断転載アカの目当てはカネ　「動物・癒しbot」「もふもふ動画」は即座にフォロー解除、ブロックを（まいどなニュース） - Yahoo!ニュース](https://news.yahoo.co.jp/articles/e5a031968195b0ced4250cb691ea1b1280dce8ad)
 - [足の爪の端の白い部分を切らないでください。巻き爪治そうとして丸切りするのは逆効果です。切って尖った部分が足の肉に刺さってめちゃくちゃ痛くて手に負えなくなります。金具を爪に入れたりと色んな治療法があるけど治療には時間もお金もかかります。治療より予防。巻き爪外来からのお知らせでした](https://togetter.com/li/1914626)
+- [サラダが一瞬でなくなる「大葉ドレッシング」の作り方。大量消費もできる万能しそレシピ - macaroni](https://macaro-ni.jp/111607)
+- [子どもをしつこくSNSでいじめてくる相手を特定、その親に損害賠償請求をしたケース【どうする!? ネットの誹謗中傷】](https://internet.watch.impress.co.jp/docs/column/dousuru_risk/1419359.html)
 
 # Bousai
 
