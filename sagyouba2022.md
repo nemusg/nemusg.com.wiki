@@ -33,7 +33,8 @@
 
 - [家族SNS「ウェルノート」がサービス終了　1カ月後に全削除にもかかわらずデータの一括DL不可で利用者から悲鳴](https://nlab.itmedia.co.jp/nl/articles/2212/04/news058.html) ブコメでツールを作って案内している人がいる
 - [おしゃべりひろゆきメーカー | CoeFontのAI技術でひろゆきに適当な言葉を喋らせよう！](https://hiroyuki.coefont.cloud/)
-
+- [爆速のアイコン検索サイトを作った](https://zenn.dev/marmooo/articles/cc6c8697c9659d)
+-- https://marmooo.github.io/icon-search/?q=fire&from=0&to=300
 
 # Web
 
@@ -76,6 +77,7 @@
 # Work
 
 - [上司は「部下のやる気を上げよう」なんて考えなくていいけど、やる気を削ぐ行為は直ちにやめろ。](https://blog.tinect.jp/?p=78131)
+- [｢友達は妻だけオジサン｣中高年男の超残念な現実 | リーダーシップ・教養・資格・スキル](https://toyokeizai.net/articles/-/605153)
 
 # Sozai
 
@@ -92,6 +94,7 @@
 # Stream
 ｰ [「AVスプラ」参加VTuber息根とめる、新チャンネルも停止　BANに関する規約違反か](https://kai-you.net/article/85041)
 ｰｰ [AVスプラの問題から、創作物と二次創作物の関係について考える～通報祭りというキャンセル活動の問題～｜手嶋海嶺｜note](https://note.com/teshima_kairei/n/n36cc7cb98dc0)
+- [『ヒカキン流、炎上回避法』がもはや聖人君子「LINEも裏アカも鍵アカも全て流出するし外出したら360度カメラに監視されていると思ってやましいことがないように振る舞おう」](https://togetter.com/li/1918751)
 
 # PC
 
