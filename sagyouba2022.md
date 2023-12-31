@@ -12,6 +12,10 @@
 - [さらば「PayPayモール」　10月に「Yahoo!ショッピング」と統合へ](https://www.itmedia.co.jp/news/articles/2207/06/news174.html)
 - [Internet Explorer 11 はサポートを終了しました。長年のご愛顧ありがとうございました。 - Windows Blog for Japan](https://blogs.windows.com/japan/2022/06/15/internet-explorer-11-is-no-longer-supported/)
 - [【解説動画】ウクライナ 戦況厳しく“火力足りず” 重要局面か | NHK](https://www3.nhk.or.jp/news/html/20220615/k10013672281000.html)
+- [人気漫画を文字で要約、サイトに無断掲載容疑で2人書類送検　警視庁：朝日新聞デジタル](https://www.asahi.com/articles/ASQ6G644LQ6GUTIL02P.html)
+- [刺身に高圧電流で「アニサキス」撲滅　苦節30年、社長の執念が実った開発秘話](https://www.itmedia.co.jp/business/articles/2206/15/news056.html)
+- [IEよ、さようなら😂 IEをサポート外にした時に使用できるCSSのプロパティや機能のまとめ](https://coliss.com/articles/build-websites/operation/css/css-properties-ie-is-not-supported.html)
+- [【キャシュふる】返礼品の代わりにキャッシュがもらえるふるさと納税サイト](https://cashfuru.com/)
 
 # AI
 
@@ -64,6 +68,7 @@
 - [45分間で「ユーザー中心のものづくり」ができるまで詰め込む](https://www.slideshare.net/storywriterjp/45-252537767)
 - [もう読んでくれる人がいなくなって、話題にも、お金にもならない『ブログ』というもの - いつか電池がきれるまで](https://fujipon.hatenablog.com/entry/2022/08/09/133300) ブログがお金にならなくなった。配信もいつかそうなる。
 - [Google AdSense のコンプレックス広告をブロックした方法（管理者向け） - 玖足手帖-アニメブログ-](https://nuryouguda.hatenablog.com/entry/2022/07/26/034239)
+- [Webデザインの有料学習サイトが無料化　IllustratorやPhotoshop入門などが見放題](https://www.itmedia.co.jp/news/articles/2206/14/news184.html)
 
 ## CSS
 
@@ -75,6 +80,7 @@
 - [CSSのz-index: 10000;はいらなくなる、要素を最上位に表示する「最上位レイヤー（top layer）」の基礎知識と使い方](https://coliss.com/articles/build-websites/operation/css/what-is-the-top-layer.html)
 - [コピペ一発！便利なCSSレイアウト生成ツールおすすめ12選（Grid ＆ Flexbox編） - PhotoshopVIP](https://photoshopvip.net/135692)
 - [これは朗報！ CSSのメディアクエリの範囲指定で、比較演算子を使用できるようになります](https://coliss.com/articles/build-websites/operation/css/media-query-range-syntax.html)
+- [覚えておこう！ CSSのconic-gradient()関数を使用した美しいグラデーションの実装方法](https://coliss.com/articles/build-websites/operation/css/css-conic-gradient-border.html)
 
 # Game
 
@@ -111,6 +117,8 @@
 ｰｰ [AVスプラの問題から、創作物と二次創作物の関係について考える～通報祭りというキャンセル活動の問題～｜手嶋海嶺｜note](https://note.com/teshima_kairei/n/n36cc7cb98dc0)
 - [『ヒカキン流、炎上回避法』がもはや聖人君子「LINEも裏アカも鍵アカも全て流出するし外出したら360度カメラに監視されていると思ってやましいことがないように振る舞おう」](https://togetter.com/li/1918751)
 - [【速報】APEXのレジェンド3体になれる『Vチューバー素材』が無料配布開始](https://apexlegends-leaksnews.com/vtubersozai/)
+- [YouTube、未成年の「ASMR動画」投稿NGに　ポリシー改訂で動画の非公開化相次ぐ](https://www.itmedia.co.jp/news/articles/2206/07/news127.html) 改定タイミングは2020年
+
 
 # PC
 
