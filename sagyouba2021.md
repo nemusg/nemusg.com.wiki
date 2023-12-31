@@ -2,7 +2,7 @@
 
 - [わずか500円でSwitchをゲット YouTuberが“完全攻略法”公開したクレーンゲーム機の使用禁止が相次ぐ - YouTubeニュース | ユーチュラ](https://ytranking.net/blog/archives/65266)
 - [AMPに明るい未来はあるのか？ アメブロやTwitterなど有名サイトが次々とAMPサポートを打ち切る](https://www.suzukikenichi.com/blog/is-the-future-of-amp-bright-or-bleak/)
-
+- [本サイトの AMP 提供の停止とここまでの振り返り | blog.jxck.io](https://blog.jxck.io/entries/2021-06-26/amp-tone-down.html)
 
 
 # Security
@@ -33,6 +33,7 @@
 - [VanillaなJavaScriptでページ内検索](http://kachibito.net/snippets/in-page-filtered-search)
 - [モダン JavaScript チートシート | Modern JS Cheatsheet](https://mbeaudru.github.io/modern-js-cheatsheet/translations/ja-JP.html)
 - [画像内に注釈を挿入するJavaScriptライブラリ・「marker.js」](http://kachibito.net/useful-resource/marker-js)
+- [いろいろなHTMLのリンター | フロントエンドBlog | ミツエーリンクス](https://www.mitsue.co.jp/knowledge/blog/frontend/202106/24_2036.html)
 
 ## Design
 
