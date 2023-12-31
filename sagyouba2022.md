@@ -6,7 +6,7 @@
 - [建築素材風のおしゃれな背景画像「Architextures」](http://phpspot.org/blog/archives/2022/09/architextures.html) 2023年に頓挫
 - [動画：パキスタン、洪水死者1100人超 国土の3分の1水没](https://www.afpbb.com/articles/-/3421211)
 - [「何もかも嘘だった」　国外へ脱出のロシア兵、ウクライナ戦争を批判](https://www.cnn.co.jp/world/35192213.html)
-
+- [一方的な安倍氏への恨み、「無敵の人」はなぜ生まれた](https://www.sankei.com/article/20220713-HQEILPF4PVJFDEZQYFPI7IOUJE/)
 
 # AI
 
@@ -95,6 +95,7 @@
 ｰ [「AVスプラ」参加VTuber息根とめる、新チャンネルも停止　BANに関する規約違反か](https://kai-you.net/article/85041)
 ｰｰ [AVスプラの問題から、創作物と二次創作物の関係について考える～通報祭りというキャンセル活動の問題～｜手嶋海嶺｜note](https://note.com/teshima_kairei/n/n36cc7cb98dc0)
 - [『ヒカキン流、炎上回避法』がもはや聖人君子「LINEも裏アカも鍵アカも全て流出するし外出したら360度カメラに監視されていると思ってやましいことがないように振る舞おう」](https://togetter.com/li/1918751)
+- [【速報】APEXのレジェンド3体になれる『Vチューバー素材』が無料配布開始](https://apexlegends-leaksnews.com/vtubersozai/)
 
 # PC
 
