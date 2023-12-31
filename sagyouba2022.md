@@ -2,6 +2,7 @@
 
 - [イーロン・マスクの「ハードコアなTwitter」についていけないと退職する社員が急増したため方針転換で一部社員を慰留＆リモートワークもOKの流れに](https://gigazine.net/news/20221118-elon-musk-softens-twitter-remote-work/)
 - [メタ、1.1万人削減を発表　全社員の13%（写真=ロイター）](https://www.nikkei.com/article/DGXZQOGN09CFT0Z01C22A1000000/)
+- [イーロン・マスク氏、Twitterを買収したら従業員の75％を削減する計画](https://www.itmedia.co.jp/news/articles/2210/21/news091.html)
 
 # AI
 
@@ -33,7 +34,10 @@
 - [無料SEOツール「SEO ZERO」リリース！有料級の豊富な機能を搭載](https://prtimes.jp/main/html/rd/p/000000115.000031263.html)
 - [Web・コーディング界隈で読み間違いしやすい用語一覧](https://zenn.dev/kalubi/articles/f68275fa91ebc5)
 - [サンプルを見ながらアクセシブルなカラー配色をランダム生成できるカラーツール・「randoma11y」](http://kachibito.net/useful-resource/randoma11y)
-- [辻正浩 | Masahiro Tsuji on Twitter: "よくあるrobots.txtの誤りで、致命的なトラブルになる事もあるのにあまり知られていない仕様の紹介で連ツイート。 誤りは表に出ることが少ないので日本語で実例紹介を見たことが無いのですが、公共の面も持つサイトでの誤りを発見したので注意喚起意図で実例を紹介します。"](https://twitter.com/tsuj/status/1586223697559375874)
+- [robots.txt テスターで robots.txt をテストする - Search Console ヘルプ](https://support.google.com/webmasters/answer/6062598?hl=ja)
+-- [辻正浩 | Masahiro Tsuji on Twitter: "よくあるrobots.txtの誤りで、致命的なトラブルになる事もあるのにあまり知られていない仕様の紹介で連ツイート。 誤りは表に出ることが少ないので日本語で実例紹介を見たことが無いのですが、公共の面も持つサイトでの誤りを発見したので注意喚起意図で実例を紹介します。"](https://twitter.com/tsuj/status/1586223697559375874)
+- [なにこれ便利すぎる！ WebページのURLを入力すると、編集可能なFigma用に変換できるプラグイン -html.to.design](https://coliss.com/articles/build-websites/operation/work/html-to-design-figma-plugin.html)
+- [Web制作者は要チェック！ VSCodeの便利なショートカットが、短時間で身につく魔法のチートシート -VSCheatsheet](https://coliss.com/articles/build-websites/operation/work/vscode-shortcuts-in-shortest-time.html) 気になるけどアクセスできない
 
 ## CSS
 
@@ -56,7 +60,8 @@
 
 - [2022年も新しいフリーフォントがたくさんリリースされました！ 2022年、日本語の新作フリーフォントのまとめ](https://coliss.com/articles/freebies/japanese-free-fonts-dec-2022.html)
 - [かわいい手書き風フォント「うさぎとまんげつのサンセリフ」](http://phpspot.org/blog/archives/2022/12/post_745.html)
-- a
+- [LINE、独自の日本語フォント開発　無料でダウンロード可能　商用利用もOK](https://www.itmedia.co.jp/news/articles/2210/25/news149.html)
+-- [LINE Seed](https://seed.line.me/index_jp.html)
 
 # Twitch 
 # PC
