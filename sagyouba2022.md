@@ -106,6 +106,7 @@
 - [大音量でTV見てる父親に困っていたので首にかけるスピーカーを渡したら解決した](https://togetter.com/li/1983301)
 - [いずれ相続する田舎の実家をどうする？固定資産税・維持費・解体費用などポイントを紹介！ - 【SUUMO】住まいの売却ガイド](https://suumo.jp/baikyaku/guide/entry/inakanoie)
 - [「アクスタって何に使うの？」の言葉にモヤるオタクの皆さん、プーさんの金言に救われる](https://togetter.com/li/1940895)
+- [ペット画像の無断転載アカの目当てはカネ　「動物・癒しbot」「もふもふ動画」は即座にフォロー解除、ブロックを（まいどなニュース） - Yahoo!ニュース](https://news.yahoo.co.jp/articles/e5a031968195b0ced4250cb691ea1b1280dce8ad)
 
 # Bousai
 
