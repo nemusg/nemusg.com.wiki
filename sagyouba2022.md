@@ -3,6 +3,7 @@
 - [イーロン・マスクの「ハードコアなTwitter」についていけないと退職する社員が急増したため方針転換で一部社員を慰留＆リモートワークもOKの流れに](https://gigazine.net/news/20221118-elon-musk-softens-twitter-remote-work/)
 - [メタ、1.1万人削減を発表　全社員の13%（写真=ロイター）](https://www.nikkei.com/article/DGXZQOGN09CFT0Z01C22A1000000/)
 - [イーロン・マスク氏、Twitterを買収したら従業員の75％を削減する計画](https://www.itmedia.co.jp/news/articles/2210/21/news091.html)
+- [建築素材風のおしゃれな背景画像「Architextures」](http://phpspot.org/blog/archives/2022/09/architextures.html) 2023年に頓挫
 
 # AI
 
@@ -20,6 +21,10 @@
 - [Excel、PowerPoint、Chrome、Windowsの仕事で使えるショートカットキー一覧の画像に「永久保存版出た」](https://togetter.com/li/1968214)
 
 # Figma
+
+- [デザイナーやエンジニアの作業効率が向上するFigmaの運用方法を考える｜osanai / ui designer｜note](https://note.com/katsunori_osanai/n/nb6abade5e16d)
+
+
 # WebService
 
 - [家族SNS「ウェルノート」がサービス終了　1カ月後に全削除にもかかわらずデータの一括DL不可で利用者から悲鳴](https://nlab.itmedia.co.jp/nl/articles/2212/04/news058.html) ブコメでツールを作って案内している人がいる
@@ -38,6 +43,10 @@
 -- [辻正浩 | Masahiro Tsuji on Twitter: "よくあるrobots.txtの誤りで、致命的なトラブルになる事もあるのにあまり知られていない仕様の紹介で連ツイート。 誤りは表に出ることが少ないので日本語で実例紹介を見たことが無いのですが、公共の面も持つサイトでの誤りを発見したので注意喚起意図で実例を紹介します。"](https://twitter.com/tsuj/status/1586223697559375874)
 - [なにこれ便利すぎる！ WebページのURLを入力すると、編集可能なFigma用に変換できるプラグイン -html.to.design](https://coliss.com/articles/build-websites/operation/work/html-to-design-figma-plugin.html)
 - [Web制作者は要チェック！ VSCodeの便利なショートカットが、短時間で身につく魔法のチートシート -VSCheatsheet](https://coliss.com/articles/build-websites/operation/work/vscode-shortcuts-in-shortest-time.html) 気になるけどアクセスできない
+- [分かると、実に、おもしろい！ QRコードの仕組み](https://coliss.com/articles/build-websites/operation/work/how-qr-code-works.html)
+- [Webデザインに悩まない、心をつかむ最新サイト30選まとめ](https://photoshopvip.net/137607)
+-- https://martingauer.com/ がすごい。ゲームボーイ風。
+
 
 ## CSS
 
@@ -46,15 +55,19 @@
 - [任意のURLを入力するだけでCSSを解析し、品質をチェックしてくれるオープンソースのWebアプリ・「CSS Code Quality」](http://kachibito.net/useful-resource/css-code-quality)
 - [Sassなしで入れ子が可能に。CSSネストがブラウザにやってきた](https://zenn.dev/moneyforward/articles/css-nesting-without-sass)
 - [CSSの新機能を効果的にうまく使った、新時代のCSSリセット -acab/reset.css](https://coliss.com/articles/build-websites/operation/css/acab-reset-css.html)
+- [CSSのz-index: 10000;はいらなくなる、要素を最上位に表示する「最上位レイヤー（top layer）」の基礎知識と使い方](https://coliss.com/articles/build-websites/operation/css/what-is-the-top-layer.html)
 
 # Game
 
 - [「Fortnite」のゲーム会社に制裁金710億円　児童保護で](https://www.nikkei.com/article/DGXZQOGN19CY90Z11C22A2000000/)
+- [「ストIII 3rd」稼働23年目にして、禁断の「隠れドラ○もん」を実機で見る方法が確立されてしまう　「こんなのあったのか」「すごすぎる」と話題に](https://nlab.itmedia.co.jp/nl/articles/2209/09/news194.html)
+- [ゲームのネガティブレビュー騒動の経緯について｜Splatoonブキ研究所｜note](https://note.com/splatoonweapon/n/n49fc1e90f87b)
 
 # DIY
 # Sozai
 
 - [こいつ、動くぞ！ UIデザインでよく使用されるSVG完備のアイコン素材、しかもオープンソースで商用無料 -Potlab Icons](https://coliss.com/articles/freebies/svg-animation-icon-potlab.html)
+- [建築素材風のおしゃれな背景画像「Architextures」](http://phpspot.org/blog/archives/2022/09/architextures.html)
 
 ## Font
 
