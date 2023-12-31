@@ -27,7 +27,8 @@
 -- [HTML Living Standard ｜ HTML要素チートシート](https://htmlls.docs-share.com/) こっちのが分かりやすいかな
 - [ミルクボーイがUIとUXの違いを説明したら｜広野 萌｜note](https://note.com/hajipion/n/n2d59507b2794)
 - [VanillaなJavaScriptでページ内検索](http://kachibito.net/snippets/in-page-filtered-search)
-
+- [モダン JavaScript チートシート | Modern JS Cheatsheet](https://mbeaudru.github.io/modern-js-cheatsheet/translations/ja-JP.html)
+- [画像内に注釈を挿入するJavaScriptライブラリ・「marker.js」](http://kachibito.net/useful-resource/marker-js)
 
 ## Design
 
@@ -55,6 +56,7 @@
 - [６０００種の汎用ピクトグラムアイコン「Iconsax」](http://phpspot.org/blog/archives/2021/11/iconsax.html)
 - [もうこれでUI用のアイコンには困らない！商用でも完全無料で利用できる、SVG完備のアイコン素材 -iconsax](https://coliss.com/articles/freebies/6-styles-diferents-icons-iconsax.html)
 - [かわいい網目模様パターン素材集「Basic Pattern Repository」](http://phpspot.org/blog/archives/2021/10/basic_pattern_r.html)
+- [iOSの背景っぽい画像が色々と入手できる「Free Mesh Gradient Collection」](http://phpspot.org/blog/archives/2021/09/iosfree_mesh_gr.html)
 
 ## Font
 
@@ -70,3 +72,5 @@
 - [『男性不妊を疑って泌尿器科にかかった人の話』医師が企画した啓蒙漫画が読み物として面白くて惹き込まれる皆様｢ウサ奥様がツボ｣](https://togetter.com/li/1799508)
 - [「小学生にアルファベットの筆記体を教えると混乱するからやめてほしい」と塾に要請する小学校がある、という話](https://togetter.com/li/1790260)
 - [エキノコックス報道について②｜くま｜note](https://note.com/kuma1206/n/n9a5bf1261462)
+- [十条～東十条は楽しい！バングラデシュを中心とした世界の料理店＆食材店マップを作ってみたよ｜じょいっこ｜note](https://note.com/joycooo/n/n0bd0864cbc6d)
+- [「ゲーム・スマホ・PCを触らせない、動画を見せない」で育てられた子ども、ITの下地がなくてその後メチャクチャ苦労する説 - Togetter](https://togetter.com/li/1771566)
