@@ -3,6 +3,8 @@
 - [わずか500円でSwitchをゲット YouTuberが“完全攻略法”公開したクレーンゲーム機の使用禁止が相次ぐ - YouTubeニュース | ユーチュラ](https://ytranking.net/blog/archives/65266)
 - [AMPに明るい未来はあるのか？ アメブロやTwitterなど有名サイトが次々とAMPサポートを打ち切る](https://www.suzukikenichi.com/blog/is-the-future-of-amp-bright-or-bleak/)
 - [本サイトの AMP 提供の停止とここまでの振り返り | blog.jxck.io](https://blog.jxck.io/entries/2021-06-26/amp-tone-down.html)
+- [2019年に起きたGIGAZINEの倉庫破壊問題、裁判でGIGAZINE側が敗訴した模様 - Togetter](https://togetter.com/li/1683696)
+
 
 
 # Security
