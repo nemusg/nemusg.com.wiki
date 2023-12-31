@@ -20,7 +20,10 @@
 - [犬・猫へのマイクロチップ埋め込み義務化　きょうから　無責任な飼育の抑止など見込む](https://www.itmedia.co.jp/news/articles/2206/01/news100.html)
 - [『ゆっくり茶番劇』が、上海アリス幻樂団でもアンノウンXでもない第三者によって、商標登録がされてしまう](https://togetter.com/li/1887094)
 -- [「ゆっくり茶番劇」が商標登録され物議　担当弁理士事務所「皆さまに愛されているとは知らず」](https://www.itmedia.co.jp/news/articles/2205/16/news090.html)
-
+- [国産のWikiソフト「PukiWiki」が2年ぶりにバージョンアップ、「PHP 8.0/8.1」に対応／EUC-JP版をUTF-8へ変換するツールも用意](https://forest.watch.impress.co.jp/docs/news/1399456.html)
+- [「プーチンは侵略者」 ロシアから反戦ツイート　弾圧下の投稿者11人の覚悟](https://www.nikkei.com/telling/DGXZTS00001200W2A310C2000000/)
+- [【復興活動から離れた人】ボランティアの本音、メディアに取り上げられ使命感に圧し潰されゴールが見えず… #ねほりんぱほりん](https://togetter.com/li/1857233)
+- [「ウクライナの状況は非常に厳しい」プーチンは全面侵攻をどう終わらせる？ 専門家が見通す“最悪のシナリオ” | 文春オンライン](https://bunshun.jp/articles/-/52423)
 
 # AI
 
@@ -80,6 +83,9 @@
 - [デザインのしたじき](https://shitajiki.net/) コ・デザインのためのシンキングシート
 - [様々なタイプのWebサイトのUIテンプレートをFigmaやPS用ファイルで無償配布する・「DopeUI」](http://kachibito.net/useful-resource/dopeui)
 - [無料コーディング練習所](https://webdesigner-go.com/coding-practice/)
+- [Safari 15.4がネイティブLazy-loadをついに標準サポート](https://www.suzukikenichi.com/blog/safari-finally-supports-native-lazy-loading-by-default/)
+- [「全ての住所フォームがこうなってほしい」　SIerが公開した“使いやすい入力欄”の作り方が話題　ソースコードも掲載](https://www.itmedia.co.jp/news/articles/2203/02/news056.html)
+- [これだけは押さえよう！住所フォームの作り方 - ケンオールブログ](https://blog.kenall.jp/entry/address-form-best-practice)
 
 ## CSS
 
@@ -104,6 +110,7 @@
 - [Rustでゲームボーイアドバンスエミュレーターを書いた](https://zenn.dev/tanakh/articles/gba-emulator-in-rust)
 - [20年間攻略法が不明なゲームの最後の鍵を開発者さんが回答 → 身近なところに最後の鍵があるウソのような現実の話](https://togetter.com/li/1910004)
 - [リングフィットと食事制限で17キロ減量した女性が得た財産「成し遂げた自分への圧倒的信頼感」](https://togetter.com/li/1908174)
+- [ダルビッシュが語る、心身の不調を『フォートナイト』に救われた話──『フォートナイト』は1日の終わりにひと息つける場所。メジャー最多勝よりもビクロイで「パパすごい！」と褒められるよろこび](https://news.denfaminicogamer.jp/interview/220304b)
 
 # Work
 
@@ -111,6 +118,7 @@
 - [｢友達は妻だけオジサン｣中高年男の超残念な現実 | リーダーシップ・教養・資格・スキル](https://toyokeizai.net/articles/-/605153)
 - [新しい環境で働くデザイナーが最初にやるべきこと](https://yasuhisa.com/could/article/tips-for-new-designers/)
 - [あなたにとって適切な転職先か判断するための面接時の逆質問20選](https://www.chibacari.com/career/media/20-reverse-question)
+- [「仕事欲しい人は別垢で病んでたほうが絶対得」ツイートを理由にイラストの依頼をしなかった現場を見た人の話が生々しい](https://togetter.com/li/1855823)
 
 # Sozai
 
@@ -120,6 +128,8 @@
 -- https://www.springin.org/sound-stock/
 - [ピクセルアート風の350以上のアイコンをまとめたオープンソースのSVGアイコンセット・「Pixelarticons」](http://kachibito.net/useful-resource/pixelarticons)
 - [オープンソースのピクセルアートなアイコンセット・「Skware」](http://kachibito.net/useful-resource/skware)
+- [フォントが大好物な人に朗報🎉 MORISAWA BIZ UDゴシックとUD明朝がオープンソースになったぞ！！](https://coliss.com/articles/build-websites/operation/work/googlefonts-morisawa-biz-ud-gothic-and-mincho.html)
+-- https://github.com/googlefonts/morisawa-biz-ud-gothic/
 
 ## Font
 
@@ -136,7 +146,12 @@
 - [YouTube、未成年の「ASMR動画」投稿NGに　ポリシー改訂で動画の非公開化相次ぐ](https://www.itmedia.co.jp/news/articles/2206/07/news127.html) 改定タイミングは2020年
 - [なぜ人気？ にじさんじVTuber壱百満天原サロメの底知れない魅力を語る](https://www.moguravr.com/vtuber-hyakumantenbara-salome/)
 - [「志摩スペイン村」微塵も人がいないのに突如トレンド入り　「にじさんじ」周央サンゴの“正直すぎるレポ”で話題に](https://nlab.itmedia.co.jp/nl/articles/2205/17/news099.html)
-- [プロゲーマーに失言が多いんじゃなくて、「配信」という業態の問題](https://anond.hatelabo.jp/20220503175511)
+- [【賛否両論】プロゲーマーたぬかな氏の契約解除に関する議論](https://togetter.com/li/1848941)
+-- [プロゲーマーに失言が多いんじゃなくて、「配信」という業態の問題](https://anond.hatelabo.jp/20220503175511)
+- [VTuberの定番ゲーム・一過性のゲーム（2022年4月更新版）](https://anond.hatelabo.jp/20220401215805)
+- [無料で商用利用もできるAI音声読み上げツール「VOICEVOX」に新キャラ ～魅惑のウィスパーボイスを利用可能／「ノーマル」「あまあま」「ツンツン」「セクシー」「ささやき」スタイルを利用可能](https://forest.watch.impress.co.jp/docs/news/1395907.html)
+- [スマホ画面のライブ配信 映り込んだ情報を悪用する不正相次ぐ | NHKニュース](https://www3.nhk.or.jp/news/html/20220311/k10013525911000.html)
+
 
 # PC
 
@@ -154,6 +169,9 @@
 - [「棺桶の原価は7000円だけど葬儀屋の請求は10万らしい」という噂に対する葬儀屋さんの解説](https://togetter.com/li/1889567)
 - [60種類を食べ比べて選んだ安くて美味い袋麺ベスト20 - 東雲製作所](https://shinonomen.hatenablog.com/entry/2022/05/16/173044)
 - [“16TB”だけど本当は512GB？　外付けSSDの商品ページが話題に　楽天「規約違反の疑いで一時閉店」](https://www.itmedia.co.jp/news/articles/2204/22/news188.html)
+- [変死体搬送費用、神奈川県警だけ遺族負担　有識者「おかしい」 | 毎日新聞](https://mainichi.jp/articles/20220312/k00/00m/040/150000c)
+- [ドラム式乾燥付洗濯如来様をお迎えし、洗濯地獄から解放された話に共感の声「マジで人生が変わる」「洗濯ネット大事」](https://togetter.com/li/1851549)
+- [新学期前に知りたい「結局どの名前ペンが一番にじまないの？」を文具屋さんが比較した画像がすごく参考になる](https://togetter.com/li/1848717)
 
 # Bousai
 
