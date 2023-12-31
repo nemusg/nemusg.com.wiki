@@ -5,11 +5,13 @@
 - [イーロン・マスク氏、Twitterを買収したら従業員の75％を削減する計画](https://www.itmedia.co.jp/news/articles/2210/21/news091.html)
 - [建築素材風のおしゃれな背景画像「Architextures」](http://phpspot.org/blog/archives/2022/09/architextures.html) 2023年に頓挫
 - [動画：パキスタン、洪水死者1100人超 国土の3分の1水没](https://www.afpbb.com/articles/-/3421211)
+- [「何もかも嘘だった」　国外へ脱出のロシア兵、ウクライナ戦争を批判](https://www.cnn.co.jp/world/35192213.html)
 
 
 # AI
 
 - [お絵かきAI、育児で活躍　“無限塗り絵”に4歳も夢中](https://www.itmedia.co.jp/news/articles/2211/24/news104.html)
+- [画像生成AI「Stable Diffusion」がオープンソース化　商用利用もOK](https://www.itmedia.co.jp/news/articles/2208/23/news160.html)
 
 # Security
 
@@ -51,6 +53,10 @@
 -- https://martingauer.com/ がすごい。ゲームボーイ風。
 - [ちょうどいいWebデザインギャラリー](https://choooodoii.com/)
 - [ウェブ制作で React(Next) や Vue(Nuxt)、jQuery が最近どれぐらい使われているのか調べてみた - feb19](https://feb19.jp/blog/20220904_jqueryreactvue)
+- [正規表現の先読み・後読み](https://zenn.dev/usamik26/articles/regex-lookahead)
+- [45分間で「ユーザー中心のものづくり」ができるまで詰め込む](https://www.slideshare.net/storywriterjp/45-252537767)
+- [もう読んでくれる人がいなくなって、話題にも、お金にもならない『ブログ』というもの - いつか電池がきれるまで](https://fujipon.hatenablog.com/entry/2022/08/09/133300) ブログがお金にならなくなった。配信もいつかそうなる。
+
 
 ## CSS
 
@@ -88,6 +94,9 @@
 ｰｰ [AVスプラの問題から、創作物と二次創作物の関係について考える～通報祭りというキャンセル活動の問題～｜手嶋海嶺｜note](https://note.com/teshima_kairei/n/n36cc7cb98dc0)
 
 # PC
+
+- [パソコンで「入力した文字が左上に出てくる」あの現象が話題に、対処法も](https://news.mynavi.jp/article/20220809-2421261/)
+
 # Mac 
 # Sonota
 - [大音量でTV見てる父親に困っていたので首にかけるスピーカーを渡したら解決した](https://togetter.com/li/1983301)
