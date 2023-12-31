@@ -1,6 +1,8 @@
 # News
 
 - [わずか500円でSwitchをゲット YouTuberが“完全攻略法”公開したクレーンゲーム機の使用禁止が相次ぐ - YouTubeニュース | ユーチュラ](https://ytranking.net/blog/archives/65266)
+- [AMPに明るい未来はあるのか？ アメブロやTwitterなど有名サイトが次々とAMPサポートを打ち切る](https://www.suzukikenichi.com/blog/is-the-future-of-amp-bright-or-bleak/)
+
 
 
 # Security
@@ -12,16 +14,25 @@
 # Figma
 # WebService
 
-- [おっちゃんねる](https://occhan-nel.com/) 2ch風
-
+- [おっちゃんねる](https://occhan-nel.com/) 2chみたいなもの
+- [ダミー画像をイラストで生成してくれるダミー画像生成サービス・「Doodle Ipsum」](http://kachibito.net/useful-resource/doodle-ipsum)
+- [コーディング用のフォントから、自分に適した一番のフォントを見つけることができるオンラインツール -Coding Font](https://coliss.com/articles/build-websites/operation/work/coding-font.html)
+- [写真の中から不要なものを自動で削除するオープンソースのWebアプリ・「CleanUp.pictures」](http://kachibito.net/useful-resource/cleanup-pictures)
+- [webpにも対応の、自動で背景を透過処理するAI搭載の背景削除ツール・「Erase.bg」](http://kachibito.net/useful-resource/erase-bg)
 
 # Web
 
 - [超軽量なオープンソースの静的CMS/Wiki・「Raito」](http://kachibito.net/useful-resource/raito)
+- [HTMLのタグ内に含めて良いタグかどうかを教えてくれる、HTMLタグのネスト可否チェックツール・「Can I Include」](http://kachibito.net/useful-resource/can-i-include)
+-- [HTML Living Standard ｜ HTML要素チートシート](https://htmlls.docs-share.com/) こっちのが分かりやすいかな
+- [ミルクボーイがUIとUXの違いを説明したら｜広野 萌｜note](https://note.com/hajipion/n/n2d59507b2794)
+- [VanillaなJavaScriptでページ内検索](http://kachibito.net/snippets/in-page-filtered-search)
+
 
 ## Design
 
 - [同人誌のロゴデザインを作る手順が超使える！「目から鱗」「めちゃくちゃ参考になる」フォントで遊ぶのも楽しいです](https://togetter.com/li/1814212)
+- [撮影時に知っておけばバランスが良くなる構図の12つのパターンが思わず使いたくなる。「それっぽく見えるレイアウト」や「視線を誘導させるレイアウト」も](https://togetter.com/li/1809610)
 
 ## CSS
 
@@ -29,18 +40,29 @@
 
 
 # Game
-# DIY
+
+- [「ぼうけんのしょが消える」って何が起きていたの？ リセットボタンを押していた理由 | マグミクス](https://magmix.jp/post/69839)
+
+
+# Work
+
+- [人類はWeb会議に向いていないので、もっとMiroを活用すべき - Cloud Penguins](https://jaco.udcp.info/entry/2021/12/03/083000)
+
 # Sozai
 
 - [性教育いらすと – 無料イラスト素材集](https://seikyouiku-illust.com/) Twitchなど配信で見るのはリスクあり
+- [６０００種の汎用ピクトグラムアイコン「Iconsax」](http://phpspot.org/blog/archives/2021/11/iconsax.html)
+- [もうこれでUI用のアイコンには困らない！商用でも完全無料で利用できる、SVG完備のアイコン素材 -iconsax](https://coliss.com/articles/freebies/6-styles-diferents-icons-iconsax.html)
 
 ## Font
 
 - [丸文字が可愛いフリーフォント「ZEN丸ゴシックN」](http://phpspot.org/blog/archives/2021/12/zenn.html)
 
-# Twitch 
+# Stream
 # PC
 # Mac 
 # Sonota
 
 - [身近な人が亡くなった直後に「やってはいけないこと6選」](https://diamond.jp/articles/-/289887)
+- [小学生へのAED使用 成人用使うよう呼びかけ 総務省消防庁など | NHKニュース](https://www3.nhk.or.jp/news/html/20211115/k10013347971000.html)
+- [『男性不妊を疑って泌尿器科にかかった人の話』医師が企画した啓蒙漫画が読み物として面白くて惹き込まれる皆様｢ウサ奥様がツボ｣](https://togetter.com/li/1799508)
