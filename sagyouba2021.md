@@ -7,6 +7,7 @@
 - [解約やMNP転出ページに検索サイト避けの「noindex」――総務省指摘でドコモとKDDIがタグ削除 - ケータイ Watch](https://k-tai.watch.impress.co.jp/docs/news/1308756.html)
 -- [ドコモとKDDI、解約ページに「noindex」タグ挿入　検索で非表示にしていたと判明 - Engadget 日本版](https://japanese.engadget.com/docomo-kddi-noindex-050457003.html)
 - [総務省、Anker、AUKEYのFMトランスミッターを電波法違反認定 - ITmedia NEWS](https://www.itmedia.co.jp/news/articles/2102/10/news105.html)
+- [同人誌違法アップロードサイト「同人あんてな」を作家が訴えた裁判が決着　サイト運営者はVTuber「ゲーム部」にも関与 - ねとらぼ](https://nlab.itmedia.co.jp/nl/articles/2102/02/news144.html)
 
 
 # Security
@@ -157,4 +158,8 @@
 - [東京ディズニーランド・シー園内アナウンスを変更。「Ladies and Gentlemen，Boys and Girls」廃止へ（ハフポスト日本版） - Yahoo!ニュース](https://news.yahoo.co.jp/articles/743ad3b8813904d4cd40f88c32b208368bfb54b9)
 - [難病ALSになったニャンちゅうの声優が「されて一番つらかった質問」とは（津久井 教生） | FRaU](https://gendai.ismedia.jp/articles/-/81319)
 - [「悪夢のような毎日」を目の当たりにした日本人女性が、イラストで伝えたいこと](https://www.buzzfeed.com/jp/sumirekotomita/myanmar-illustration-sns-post)
+- [発災時のNG行動 - 防災手帳 | Yahoo!天気・災害](https://c-emg.yahoo.co.jp/notebook/contents/article/earthquakeng190214.html)
+
+
+
 
