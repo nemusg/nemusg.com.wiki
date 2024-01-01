@@ -70,6 +70,7 @@
 - [「SEOに強いHTMLの書き方」についての個人的な見解](https://zenn.dev/tak_dcxi/articles/a8c9c37a0a3fe1)
 - [Googleの無料サービス「Dialogflow」ノーコードでLINEチャットボットを作ってみた | Ledge.ai](https://ledge.ai/dialogflow-try-3/)
 - [タッチデバイスにも対応した、要素を複数選択できるようにするスクリプト・「Selecto.js」](http://kachibito.net/useful-resource/selecto-js)
+- [Google Analytics代替として開発された、Cookie不使用のオープンソースの解析ツール・「Pirsch」](http://kachibito.net/useful-resource/pirsch) すでに有料化している（2024年）
 
 ## Design
 
@@ -92,7 +93,7 @@
 - [データ可視化に貢献するチャートCSSフレームワーク・「Charts.css」](http://kachibito.net/useful-resource/charts-css)
 - [すりガラス風のCSSを、プレビューで確認しながらコードを生成できる・「Glassmorphism」](http://kachibito.net/useful-resource/glassmorphism)
 - [垂直方向のマージンにはmargin-topを優先的に使う理由 - Yuhei Yasuda](https://yuheiy.com/20210127-prefer-margin-top)
-
+- [CSSの中央揃えで、最も万能で信頼できる実装テクニック | コリス](https://coliss.com/articles/build-websites/operation/css/centering-in-css.html)
 
 # Game
 
@@ -120,6 +121,8 @@
 - [開発者やデザイナー向けに作られたシンプルで丸みのあるオープンソースのアイコンセット・「Akar Icons」](http://kachibito.net/useful-resource/akar-icons)
 - [「これが無料で!?」「激アツ」　フォントワークスが8書体をGitHubで無料公開、その狙いを聞いた - ねとらぼ](https://nlab.itmedia.co.jp/nl/articles/2101/20/news136.html)
 -- https://github.com/fontworks-fonts
+- [ONE PIECEのイラスト（まとめ） | かわいいフリー素材集 いらすとや](https://www.irasutoya.com/2021/01/onepiece.html)
+
 
 ## Font
 
@@ -174,6 +177,6 @@
 - [「悪夢のような毎日」を目の当たりにした日本人女性が、イラストで伝えたいこと](https://www.buzzfeed.com/jp/sumirekotomita/myanmar-illustration-sns-post)
 - [発災時のNG行動 - 防災手帳 | Yahoo!天気・災害](https://c-emg.yahoo.co.jp/notebook/contents/article/earthquakeng190214.html)
 - [語尾が「…」ばかり「三点リーダー症候群」　相手のせいにするズルさも｜NEWSポストセブン](https://www.news-postseven.com/archives/20210115_1627800.html?DETAIL)
-
+- [競合アプリを不正に攻撃する犯人の告発と対処│Miraku](https://miraku.dev/iniquity/)
 
 
