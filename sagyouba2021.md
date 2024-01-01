@@ -61,6 +61,8 @@
 - [設定が一切不要でページロード中にプログレスバーを自動で実装してくれるスクリプト・「pace.js」](http://kachibito.net/useful-resource/pace-js)
 - [ウェブサービスで最初の1000人のユーザーを獲得するために行うべき8つのこと - GIGAZINE](https://gigazine.net/news/20210214-get-first-1000-users/)
 - [Webサイトにモーダルは必要か](https://zenn.dev/yusukehirao/articles/98397f9d7b9023)
+- [無料で使えるかわいい8bitデザインのファミコン風CSSフレームワーク「NES.css」 - GIGAZINE](https://gigazine.net/news/20210204-nes-css/)
+- [これは使わないと！レンダリングのパフォーマンスが向上する、CSSの新しいプロパティ「content-visibility」 | コリス](https://coliss.com/articles/build-websites/operation/css/css-new-property-content-visibility.html)
 
 ## Design
 
