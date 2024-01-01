@@ -4,7 +4,9 @@
 - [AMPに明るい未来はあるのか？ アメブロやTwitterなど有名サイトが次々とAMPサポートを打ち切る](https://www.suzukikenichi.com/blog/is-the-future-of-amp-bright-or-bleak/)
 - [本サイトの AMP 提供の停止とここまでの振り返り | blog.jxck.io](https://blog.jxck.io/entries/2021-06-26/amp-tone-down.html)
 - [2019年に起きたGIGAZINEの倉庫破壊問題、裁判でGIGAZINE側が敗訴した模様 - Togetter](https://togetter.com/li/1683696)
-
+- [解約やMNP転出ページに検索サイト避けの「noindex」――総務省指摘でドコモとKDDIがタグ削除 - ケータイ Watch](https://k-tai.watch.impress.co.jp/docs/news/1308756.html)
+-- [ドコモとKDDI、解約ページに「noindex」タグ挿入　検索で非表示にしていたと判明 - Engadget 日本版](https://japanese.engadget.com/docomo-kddi-noindex-050457003.html)
+- [総務省、Anker、AUKEYのFMトランスミッターを電波法違反認定 - ITmedia NEWS](https://www.itmedia.co.jp/news/articles/2102/10/news105.html)
 
 
 # Security
@@ -13,6 +15,9 @@
 
 
 # Software
+
+- [フォントや画像の管理はこれがオススメ！シンプルで使いやすい、WinMac両対応アプリ「Eagle」が神アップデート | コリス](https://coliss.com/articles/build-websites/operation/work/eagle-ver2.html)
+
 # Figma
 # WebService
 
@@ -27,6 +32,9 @@
 - [ブラウザ上でCSSレイアウトを生成できる「CSS Layout Generator」​](http://phpspot.org/blog/archives/2021/07/csscss_layout_g.html)
 - [細かいカスタマイズが可能なQRコード生成Webアプリ・「QR.io」](http://kachibito.net/useful-resource/qr-io)
 - [便利すぎて時間がとける検索コマンド　ツイッタラー向け完全保存版「Twitter検索で便利なキーワードまとめ」 - ねとらぼ](https://nlab.itmedia.co.jp/nl/articles/2103/05/news100.html)
+- [15cities | 15分・15kmマップ](https://www.5656map.jp/15cities.html)
+- [TrelloのDescription欄だけでUIを超えた手触りが良すぎて学びしかない - Make組ブログ](https://blog.hirokiky.org/entry/2021/02/27/104744)
+
 
 
 # Web
@@ -47,8 +55,11 @@
 - [TrelloやAsanaなどの代替となるオープンソースのカンバンツール・「Focalboard」](http://kachibito.net/useful-resource/focalboard)
 - [正規表現の基礎｜DTP Transit 別館｜note](https://note.com/dtp_tranist/n/n30d765939ae5)
 - [HTMLのtableにクラスを加えるだけで、グラフやチャートを簡単に実装できるCSSのフレームワーク -Charts.css | コリス](https://coliss.com/articles/build-websites/operation/css/charts-css-for-data-visualization.html)
-
-
+- [仮想キーボードを実装する非依存で軽量なJavaScriptライブラリ・「Simple-keyboard」](http://kachibito.net/useful-resource/simple-keyboard)
+- [「たとえ無料で便利でもGoogleアナリティクスを使うべきではない」という主張 - GIGAZINE](https://gigazine.net/news/20210301-stop-using-google-sevices/)
+- [設定が一切不要でページロード中にプログレスバーを自動で実装してくれるスクリプト・「pace.js」](http://kachibito.net/useful-resource/pace-js)
+- [ウェブサービスで最初の1000人のユーザーを獲得するために行うべき8つのこと - GIGAZINE](https://gigazine.net/news/20210214-get-first-1000-users/)
+- [Webサイトにモーダルは必要か](https://zenn.dev/yusukehirao/articles/98397f9d7b9023)
 
 ## Design
 
@@ -68,11 +79,17 @@
 - [CSSだけでマルチカラーなテキスト](http://kachibito.net/css/multi-colored-text-with-css)
 - [CSSで画像の上に表示するテキストをより読みやすく、より美しくするテクニック・実装方法のまとめ | コリス](https://coliss.com/articles/build-websites/operation/css/handling-text-over-images-in-css.html)
 - [CSSだけで実装できるとは！テーブルのヘッダと左端のセルの両方を固定させるCSSの極上テクニック | コリス](https://coliss.com/articles/build-websites/operation/css/table-with-both-a-sticky-header-and-a-sticky-first-column.html)
+- [データ可視化に貢献するチャートCSSフレームワーク・「Charts.css」](http://kachibito.net/useful-resource/charts-css)
+
+
 
 # Game
 
 - [「ぼうけんのしょが消える」って何が起きていたの？ リセットボタンを押していた理由 | マグミクス](https://magmix.jp/post/69839)
 - [IPS液晶ディスプレイに古いゲーム機を接続してはいけない - MoonNote](https://moonnote.hateblo.jp/entry/2020/05/01/131018) IPS液晶は焼き付いても数分で直るので大きな問題はない
+- [これからはじめる『スプラトゥーン』 | 任天堂](https://www.nintendo.co.jp/software/feature/splatoon/index.html)
+
+
 
 # Work
 
@@ -107,6 +124,11 @@
 - [宅内LANをDIYで10GbEにしてみた。マイホームの配線丸ごと交換は意外と簡単!? - INTERNET Watch](https://internet.watch.impress.co.jp/docs/review/1323975.html)
 
 # Mac 
+
+- [iPhoneのアプリアイコンを一気に移動させる鮮やかな方法が話題に - iPhone Mania](https://iphone-mania.jp/news-349612/)
+
+
+
 # Sonota
 
 - [身近な人が亡くなった直後に「やってはいけないこと6選」](https://diamond.jp/articles/-/289887)
@@ -134,5 +156,5 @@
 - [保育士さんがよく使う“肯定の言い換え言葉”「俺も全肯定されたい」「大人にも使えるのでは」 - Togetter](https://togetter.com/li/1717358)
 - [東京ディズニーランド・シー園内アナウンスを変更。「Ladies and Gentlemen，Boys and Girls」廃止へ（ハフポスト日本版） - Yahoo!ニュース](https://news.yahoo.co.jp/articles/743ad3b8813904d4cd40f88c32b208368bfb54b9)
 - [難病ALSになったニャンちゅうの声優が「されて一番つらかった質問」とは（津久井 教生） | FRaU](https://gendai.ismedia.jp/articles/-/81319)
-
+- [「悪夢のような毎日」を目の当たりにした日本人女性が、イラストで伝えたいこと](https://www.buzzfeed.com/jp/sumirekotomita/myanmar-illustration-sns-post)
 
