@@ -64,7 +64,7 @@
 - [導入も楽々な手書き風のスタイリングが可能なスタイルシート・「doodle.css」](http://kachibito.net/useful-resource/doodle-css)
 - [CSSだけでマルチカラーなテキスト](http://kachibito.net/css/multi-colored-text-with-css)
 - [CSSで画像の上に表示するテキストをより読みやすく、より美しくするテクニック・実装方法のまとめ | コリス](https://coliss.com/articles/build-websites/operation/css/handling-text-over-images-in-css.html)
-
+- [CSSだけで実装できるとは！テーブルのヘッダと左端のセルの両方を固定させるCSSの極上テクニック | コリス](https://coliss.com/articles/build-websites/operation/css/table-with-both-a-sticky-header-and-a-sticky-first-column.html)
 
 # Game
 
