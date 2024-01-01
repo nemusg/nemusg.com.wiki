@@ -26,7 +26,7 @@
 - [VOICEVOX](https://voicevox.hiroshiba.jp/)
 - [ブラウザ上でCSSレイアウトを生成できる「CSS Layout Generator」​](http://phpspot.org/blog/archives/2021/07/csscss_layout_g.html)
 - [細かいカスタマイズが可能なQRコード生成Webアプリ・「QR.io」](http://kachibito.net/useful-resource/qr-io)
-
+- [便利すぎて時間がとける検索コマンド　ツイッタラー向け完全保存版「Twitter検索で便利なキーワードまとめ」 - ねとらぼ](https://nlab.itmedia.co.jp/nl/articles/2103/05/news100.html)
 
 
 # Web
@@ -57,6 +57,9 @@
 - [エンジニアに伝わるデザインを作るためのFigmaのAuto Layout入門](https://ics.media/entry/211015/)
 - [勉強になったFigmaのデザインシステム8選｜東 莉緒／Rio Azuma｜note](https://note.com/rio310mink/n/n4ead8d789621)
 - [これなら分かりやすい！Webサイトのデザイン仕様書・指示書の作り方 | コリス](https://coliss.com/articles/build-websites/operation/work/the-art-of-design-specing-for-ui-design.html)
+- [『原色バキバキタイプ』『多色タイプ』『感じるままに選ぶタイプ』色がダサくなる理由を解説したツイートが話題に「意識するとガチで絵が映える」 - Togetter](https://togetter.com/li/1678892)
+
+
 
 
 ## CSS
