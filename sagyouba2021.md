@@ -9,11 +9,13 @@
 - [総務省、Anker、AUKEYのFMトランスミッターを電波法違反認定 - ITmedia NEWS](https://www.itmedia.co.jp/news/articles/2102/10/news105.html)
 - [同人誌違法アップロードサイト「同人あんてな」を作家が訴えた裁判が決着　サイト運営者はVTuber「ゲーム部」にも関与 - ねとらぼ](https://nlab.itmedia.co.jp/nl/articles/2102/02/news144.html)
 - [Windows 10、4月のアップデートで旧Edgeを削除、Chromiumベースに完全移行 | マイナビニュース](https://news.mynavi.jp/article/20210206-1701417/)
+- [【独自】キッズライン 補助金返還要求へ　無届けシッター75人（フジテレビ系（FNN）） - Yahoo!ニュース](https://news.yahoo.co.jp/articles/6ee9452d91bc39adfdd8e38a4cf4085c063686d8)
+
 
 # Security
 - [WordPressが改竄された時の復旧方法と絶対に改竄されない対策](https://www.vektor-inc.co.jp/post/wordpress-hacked-2021/)
 - [「Log4j」のトラブルってどうヤバいの？　非エンジニアにも分かるように副編集長に解説させた](https://www.itmedia.co.jp/news/articles/2112/16/news128.html)
-
+- [WordPressを運用中のサーバがまるごとPHPマルウェアに感染していた時の対応メモ - Qiita](https://qiita.com/Ayutanalects/items/a359df4e4b445229fcf2)
 
 # Software
 
@@ -67,6 +69,7 @@
 - [これは使わないと！レンダリングのパフォーマンスが向上する、CSSの新しいプロパティ「content-visibility」 | コリス](https://coliss.com/articles/build-websites/operation/css/css-new-property-content-visibility.html)
 - [「SEOに強いHTMLの書き方」についての個人的な見解](https://zenn.dev/tak_dcxi/articles/a8c9c37a0a3fe1)
 - [Googleの無料サービス「Dialogflow」ノーコードでLINEチャットボットを作ってみた | Ledge.ai](https://ledge.ai/dialogflow-try-3/)
+- [タッチデバイスにも対応した、要素を複数選択できるようにするスクリプト・「Selecto.js」](http://kachibito.net/useful-resource/selecto-js)
 
 ## Design
 
@@ -88,6 +91,7 @@
 - [CSSだけで実装できるとは！テーブルのヘッダと左端のセルの両方を固定させるCSSの極上テクニック | コリス](https://coliss.com/articles/build-websites/operation/css/table-with-both-a-sticky-header-and-a-sticky-first-column.html)
 - [データ可視化に貢献するチャートCSSフレームワーク・「Charts.css」](http://kachibito.net/useful-resource/charts-css)
 - [すりガラス風のCSSを、プレビューで確認しながらコードを生成できる・「Glassmorphism」](http://kachibito.net/useful-resource/glassmorphism)
+- [垂直方向のマージンにはmargin-topを優先的に使う理由 - Yuhei Yasuda](https://yuheiy.com/20210127-prefer-margin-top)
 
 
 # Game
@@ -95,7 +99,7 @@
 - [「ぼうけんのしょが消える」って何が起きていたの？ リセットボタンを押していた理由 | マグミクス](https://magmix.jp/post/69839)
 - [IPS液晶ディスプレイに古いゲーム機を接続してはいけない - MoonNote](https://moonnote.hateblo.jp/entry/2020/05/01/131018) IPS液晶は焼き付いても数分で直るので大きな問題はない
 - [これからはじめる『スプラトゥーン』 | 任天堂](https://www.nintendo.co.jp/software/feature/splatoon/index.html)
-
+- [ゲームメーカーから俺が「不買運動の発端」と言われた件について - 絶対SIMPLE主義](https://www.simplelove.co/entry/20210125/1611570839)
 
 
 # Work
@@ -114,7 +118,8 @@
 - [フラットで可愛いイラスト素材を無料でダウンロードできるサイト10選 | ワードプレステーマTCD](https://tcd-theme.com/2021/08/free-illustrations.html)
 - [「いらすとや」とは違うテイストが欲しい時に！ 商用利用も可能な無料イラストサイト厳選5選 | マイナビニュース](https://news.mynavi.jp/article/20210206-1699103/)
 - [開発者やデザイナー向けに作られたシンプルで丸みのあるオープンソースのアイコンセット・「Akar Icons」](http://kachibito.net/useful-resource/akar-icons)
-
+- [「これが無料で!?」「激アツ」　フォントワークスが8書体をGitHubで無料公開、その狙いを聞いた - ねとらぼ](https://nlab.itmedia.co.jp/nl/articles/2101/20/news136.html)
+-- https://github.com/fontworks-fonts
 
 ## Font
 
