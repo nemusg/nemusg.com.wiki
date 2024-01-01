@@ -8,7 +8,7 @@
 -- [ドコモとKDDI、解約ページに「noindex」タグ挿入　検索で非表示にしていたと判明 - Engadget 日本版](https://japanese.engadget.com/docomo-kddi-noindex-050457003.html)
 - [総務省、Anker、AUKEYのFMトランスミッターを電波法違反認定 - ITmedia NEWS](https://www.itmedia.co.jp/news/articles/2102/10/news105.html)
 - [同人誌違法アップロードサイト「同人あんてな」を作家が訴えた裁判が決着　サイト運営者はVTuber「ゲーム部」にも関与 - ねとらぼ](https://nlab.itmedia.co.jp/nl/articles/2102/02/news144.html)
-
+- [Windows 10、4月のアップデートで旧Edgeを削除、Chromiumベースに完全移行 | マイナビニュース](https://news.mynavi.jp/article/20210206-1701417/)
 
 # Security
 - [WordPressが改竄された時の復旧方法と絶対に改竄されない対策](https://www.vektor-inc.co.jp/post/wordpress-hacked-2021/)
@@ -35,7 +35,9 @@
 - [便利すぎて時間がとける検索コマンド　ツイッタラー向け完全保存版「Twitter検索で便利なキーワードまとめ」 - ねとらぼ](https://nlab.itmedia.co.jp/nl/articles/2103/05/news100.html)
 - [15cities | 15分・15kmマップ](https://www.5656map.jp/15cities.html)
 - [TrelloのDescription欄だけでUIを超えた手触りが良すぎて学びしかない - Make組ブログ](https://blog.hirokiky.org/entry/2021/02/27/104744)
-
+- [8社のイチオシ「Notion活用術」を大公開！採用、ナレッジ共有、プロジェクト管理まで | SELECK [セレック]](https://seleck.cc/1465)
+- [確定申告のe-Taxでカードリーダーが不要に！freeeの電子申告アプリが最高だった話](https://blog.nkzn.info/entry/2021/01/30/155345)
+- [カンバン形式やガントチャートなど複数形式でプロジェクト＆タスク管理が可能な「Wrike」を使ってみた - GIGAZINE](https://gigazine.net/news/20210131-wrike/)
 
 
 # Web
@@ -63,6 +65,8 @@
 - [Webサイトにモーダルは必要か](https://zenn.dev/yusukehirao/articles/98397f9d7b9023)
 - [無料で使えるかわいい8bitデザインのファミコン風CSSフレームワーク「NES.css」 - GIGAZINE](https://gigazine.net/news/20210204-nes-css/)
 - [これは使わないと！レンダリングのパフォーマンスが向上する、CSSの新しいプロパティ「content-visibility」 | コリス](https://coliss.com/articles/build-websites/operation/css/css-new-property-content-visibility.html)
+- [「SEOに強いHTMLの書き方」についての個人的な見解](https://zenn.dev/tak_dcxi/articles/a8c9c37a0a3fe1)
+- [Googleの無料サービス「Dialogflow」ノーコードでLINEチャットボットを作ってみた | Ledge.ai](https://ledge.ai/dialogflow-try-3/)
 
 ## Design
 
@@ -83,7 +87,7 @@
 - [CSSで画像の上に表示するテキストをより読みやすく、より美しくするテクニック・実装方法のまとめ | コリス](https://coliss.com/articles/build-websites/operation/css/handling-text-over-images-in-css.html)
 - [CSSだけで実装できるとは！テーブルのヘッダと左端のセルの両方を固定させるCSSの極上テクニック | コリス](https://coliss.com/articles/build-websites/operation/css/table-with-both-a-sticky-header-and-a-sticky-first-column.html)
 - [データ可視化に貢献するチャートCSSフレームワーク・「Charts.css」](http://kachibito.net/useful-resource/charts-css)
-
+- [すりガラス風のCSSを、プレビューで確認しながらコードを生成できる・「Glassmorphism」](http://kachibito.net/useful-resource/glassmorphism)
 
 
 # Game
@@ -108,6 +112,9 @@
 - [かわいい網目模様パターン素材集「Basic Pattern Repository」](http://phpspot.org/blog/archives/2021/10/basic_pattern_r.html)
 - [iOSの背景っぽい画像が色々と入手できる「Free Mesh Gradient Collection」](http://phpspot.org/blog/archives/2021/09/iosfree_mesh_gr.html)
 - [フラットで可愛いイラスト素材を無料でダウンロードできるサイト10選 | ワードプレステーマTCD](https://tcd-theme.com/2021/08/free-illustrations.html)
+- [「いらすとや」とは違うテイストが欲しい時に！ 商用利用も可能な無料イラストサイト厳選5選 | マイナビニュース](https://news.mynavi.jp/article/20210206-1699103/)
+- [開発者やデザイナー向けに作られたシンプルで丸みのあるオープンソースのアイコンセット・「Akar Icons」](http://kachibito.net/useful-resource/akar-icons)
+
 
 ## Font
 
@@ -161,7 +168,7 @@
 - [難病ALSになったニャンちゅうの声優が「されて一番つらかった質問」とは（津久井 教生） | FRaU](https://gendai.ismedia.jp/articles/-/81319)
 - [「悪夢のような毎日」を目の当たりにした日本人女性が、イラストで伝えたいこと](https://www.buzzfeed.com/jp/sumirekotomita/myanmar-illustration-sns-post)
 - [発災時のNG行動 - 防災手帳 | Yahoo!天気・災害](https://c-emg.yahoo.co.jp/notebook/contents/article/earthquakeng190214.html)
-
+- [語尾が「…」ばかり「三点リーダー症候群」　相手のせいにするズルさも｜NEWSポストセブン](https://www.news-postseven.com/archives/20210115_1627800.html?DETAIL)
 
 
 
