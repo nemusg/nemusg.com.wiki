@@ -77,6 +77,8 @@
 # Work
 
 - [人類はWeb会議に向いていないので、もっとMiroを活用すべき - Cloud Penguins](https://jaco.udcp.info/entry/2021/12/03/083000)
+- [フルリモートでエンジニアを採用中の企業をまとめたカオスマップが公開 | Ledge.ai](https://ledge.ai/selva-202102/)
+-- https://github.com/remote-jp/remote-in-japan
 
 # Sozai
 
