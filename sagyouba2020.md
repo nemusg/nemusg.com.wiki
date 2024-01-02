@@ -6,6 +6,9 @@
 - [吉野家HD 今年度中に最大150店舗閉店へ 新型コロナで業績悪化 | NHKニュース](https://www3.nhk.or.jp/news/html/20200728/k10012537061000.html)
 - [【速報】 中国完全死亡、ファーウェイに続き、OPPO、シャオミもGooglePlayサービス全削除へ:哲学ニュースnwk](http://blog.livedoor.jp/nwknews/archives/5671779.html)
 - [Mozillaが大規模リストラ。「すべてが無料だった古いモデルには結論が出た」として今後は新たなビジネスモデルを模索すると － Publickey](https://www.publickey1.jp/blog/20/mozilla.html)
+- [ヤフー、全社テレワークに10月から正式移行　　:日本経済新聞](https://www.nikkei.com/article/DGXMZO64345560Y0A920C2916M00/)
+- [ドコモ口座で被害の男性「サービス停止しないのは異常」　11万円なくなり、慌てて銀行口座解約 - 毎日新聞](https://mainichi.jp/articles/20200912/k00/00m/040/260000c)
+- [「ドコモ口座」不正預金引き出し、記者会見の一問一答まとめ - ITmedia NEWS](https://www.itmedia.co.jp/news/articles/2009/10/news154.html)
 
 # Security
 - [ワコムのペンタブ用ドライバーがPC上で起動したすべてのアプリの名前を収集しているという報告 - GIGAZINE](https://gigazine.net/news/20200206-wacom-driver-track-application/)
@@ -20,7 +23,8 @@
 - [正規表現が嫌いな人のための正規表現チートシート・「I Hate Regex」](http://kachibito.net/useful-resource/i-hate-regex)
 - [noteからコンテンツをエクスポートする方法がないというリスク｜ほりまさたけ｜note](https://note.com/mehori/n/n476499f52eff)
 - [任意のSVGアイコンを一括で管理、スタイルの変更、エクスポートできるSVGマネージャ兼エディタ・「Norde Source」](http://kachibito.net/useful-resource/norde-source)
-
+- [nano系の広告ブロックは速やかに削除しましょう | 280blocker](https://280blocker.net/blog/20201011/2568/)
+- [ドラッグ&ドロップで作れるオープンソースのHTMLメールビルダー・「Mosaico」](http://kachibito.net/useful-resource/mosaico)
 
 # Web
 - [「Webデザイナーはコーディングできるべきか」という議論に対する私の考え | Stocker.jp / diary](https://stocker.jp/diary/designer-coding/)
@@ -42,6 +46,13 @@
 - [たった1行のCSSでこれなら簡単！すでに制作済みのWebサイト・スマホアプリをダークモードに対応させる方法 | コリス](https://coliss.com/articles/build-websites/operation/css/one-line-dark-mode-using-css.html)
 - [こんなことができるんだ！CSSのボーダーを破線や点線にするスタイルシートのテクニック | コリス](https://coliss.com/articles/build-websites/operation/css/css-borders-with-background-image.html)
 - [複数サンプルも用意されているBootstrap 5ベースのオープンソースの管理画面テンプレート・「Volt」](http://kachibito.net/useful-resource/volt)
+- [テックブログは続かない - 何サイトか潰した後にブログが有名な企業に転職しての気づきと反省｜久松　剛／LIGのくま｜note](https://note.com/makaibito/n/n2d9e84a959c0)
+- [Moment.jsライクに使える2KBほどの軽量な日付操作ライブラリ・「Day.js」](http://kachibito.net/useful-resource/day-js)
+-- [JavaScript での時刻操作に Moment.js ではなく Day.js を利用し続けている理由 | potato4d D(iary)](https://d.potato4d.me/entry/20200921-migrate-to-dayjs/)
+- [ヘッダーデザインのよくあるサンプル集「Headers.css」](http://phpspot.org/blog/archives/2020/09/headerscss.html)
+- [海外へWebコンテンツを配信する際はアクセシビリティの法律に気をつけるべし - モヒカンメモ](https://blog.pinkumohikan.com/entry/be-careful-of-accessibility-laws)
+- [「動き」のあるWebサイトを支えるCSSアニメーション技術｜yui540｜note](https://note.com/yui540/n/nff49218b2307)
+- [ヨッピー on Twitter: "昔、楽天のえらい人に「楽天の通販ページはなんであんなにゴチャゴチャしてんの？」って聞いたら「ABテストを死ぬほど繰り返しても、結局ああいうスタイルの売上が一番高い」って言われたの思い出すな。 もちろん、そういうページを好きな人が楽… https://t.co/c4lxBgtSHS"](https://twitter.com/yoppymodel/status/1227445967215120386)
 
 # Game
 - [2010年代のゲームを振り返ろう！ここ10年で最高の30本はこれだ！](https://jp.ign.com/games/41122/feature/20101030)
@@ -60,18 +71,29 @@
 - [最強の振り返りメソッド「KPT法」で、失敗を反省するどころか、長所も希望も見つかった話 - STUDY HACKER｜これからの学びを考える、勉強法のハッキングメディア](https://studyhacker.net/kpt-jissen-hokoku)
 - [メルカリ社内Slack利用ガイドラインを一挙公開しました〜！！#メルカリな日々 | mercan (メルカン)](https://mercan.mercari.com/articles/23325/)
 - [新卒・就活中のUXデザイナーに伝えたこと](https://yasuhisa.com/could/article/job-interview/)
+- [派遣会社のマージン率（ピンハネ率）はどのくらい？大手を一覧で比較 | 派遣会社カタログ](https://haken-catalog.com/haken-margin/)
+- [UIUX デザイナーと仕事をする際にプロダクトマネージャーとして持っておきたい 8 つのマインドセット｜Fritz | Product Manager @ Mercari｜note](https://note.com/fmkpro1984/n/n9184ce8fc00e)
+
+
 # Sozai
 - [CC0で配布のゆるい手書き風の絵文字フォント・「beedii」](http://kachibito.net/useful-resource/beedii)
 - [商用利用無料！手書きの日本語フリーフォント、筆文字・毛筆の日本語フリーフォントの総まとめ | コリス](https://coliss.com/articles/freebies/handwriting-japanese-free-fonts.html)
 - [マンガ向けフリーフォントのざっくりまとめ - Togetter](https://togetter.com/li/1556278)
 - [商用無料！UIデザインに最適なSVGアイコンが1,130個、小さいスペースにも配置できる極小サイズ対応の優れもの | コリス](https://coliss.com/articles/freebies/teenyicons-tiny-minimal-1px-svg-icons.html)
-
+- [RoughJSを使ったラフなタッチのFontAwesome・「Rough Awesome Font」](http://kachibito.net/useful-resource/rough-awesome-font)
+- [3300以上のフリーアイコンが詰まった「Unicons」](http://phpspot.org/blog/archives/2020/09/3300unicons.html)
+- [商用利用無料、UIデザイン用のSVGアイコンが1100種類！Adobe XDやFigmaのツールも完備されてて、これは便利 | コリス](https://coliss.com/articles/freebies/perfect-svg-icons-unicons.html)
 
 # Stream
 - [ライブ配信プラットフォーム「Mildom」における、当社コンテンツを使った投稿・配信の禁止について | 株式会社Cygames](https://www.cygames.co.jp/press/press-20563/)
-
+- [Vtuber向けの最低限困らないで済むフリーフォントのリストを一挙公開。動画投稿者じゃなくてもオススメできます！ - Togetter](https://togetter.com/li/1595329)
+- [「ほぼ違法」から「適時適法」の時代へ。ゲーム実況の過去・現在・未来を振り返る【CEDEC2020レポート】](https://news.denfaminicogamer.jp/kikakuthetower/200904k)
 
 # PC
+
+- [最近良く見る 1000 円くらいの HDMI キャプチャーカードについてのメモ - polamjaggy](https://polamjag.hatenablog.jp/entry/2020/09/10/120000)
+
+
 # Mac 
 # Sonota
 - [長座体前屈を一瞬で柔らかくする方法３選：効果とやり方について解説！ - 姿勢とボディメイクを考える](https://www.bodymakerpt.work/entry/20200308/1583662523)
@@ -82,3 +104,8 @@
 - [エアコンの室外機をぬれタオルで冷やす方法が拡散 → 本当に効果あるのかダイキンに聞いてみた - ねとらぼ](https://nlab.itmedia.co.jp/nl/articles/2008/18/news057.html)
 - [「プログラミング的思考」で問題解決できる子どもを増やしたい。NHKのプログラミング教育番組が目指す未来とは。 | アンドエンジニア](https://and-engineer.com/articles/XwkkThEAACMAnCeY)
 - [この利用規約がすごい 2020 【Uber Eats編】 - フジイユウジ::ドットネット](https://fujii-yuji.net/2020/08/24/112506)
+- [「もっと早く知りたかった」。“性教育は恥ずかしい”人へ向けたマンガがある。](https://www.buzzfeed.com/jp/rihotakatsuto/kodomo-to-oya)
+- [子どもがなんｊ語を使いこなすようになっていた - シロクマの屑籠](https://p-shirokuma.hatenadiary.com/entry/20200929/1601388000)
+- [なんだろう、ウィーアー!するのやめてもらっていいですか？](https://www.nicovideo.jp/watch/sm37537704)
+- [個人サイトについて](https://r7kamura.com/articles/2020-09-21-personal-website)
+- [お知らせ：『ビビッドアーミー』などゲーム内容を勘違いさせる広告が問題であるという記事に関して、CTW社より訴えがあり表記を修正しました。](http://www.gamecast-blog.com/archives/65958121.html)
