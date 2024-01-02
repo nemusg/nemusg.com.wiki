@@ -26,6 +26,10 @@
 - [「ウクライナの状況は非常に厳しい」プーチンは全面侵攻をどう終わらせる？ 専門家が見通す“最悪のシナリオ” | 文春オンライン](https://bunshun.jp/articles/-/52423)
 - [5～11歳小児への新型コロナワクチン接種に対する考え方｜公益社団法人 日本小児科学会 JAPAN PEDIATRIC SOCIETY](http://www.jpeds.or.jp/modules/activity/index.php?content_id=404)
 - [漫画村が消え、漫画BANKは閉鎖。海賊版対策は進んだ。だが、状況は悪化している | 海賊版サイトの現在地 前編](https://natalie.mu/comic/column/458593)
+- [ニコニコ動画、ストレージをAWS・オンプレ併用から変更　データ転送コストを9割削減 - ITmedia NEWS](https://www.itmedia.co.jp/news/articles/2012/10/news091.html)
+- [「ゴノレゴ」「ペリー」「人生オワタ」まで――　「Flashと歩んだ青春」を描いたサントリーのWeb動画が泣ける (1/2) - ねとらぼ](https://nlab.itmedia.co.jp/nl/articles/2012/10/news090.html)
+
+
 
 # AI
 
@@ -59,6 +63,7 @@
 - [爆速のアイコン検索サイトを作った](https://zenn.dev/marmooo/articles/cc6c8697c9659d)
 -- https://marmooo.github.io/icon-search/?q=fire&from=0&to=300
 - [KIYAC | わずか数分でプライバシーポリシーや利用規約を簡単作成](https://www.kiyac.app/)
+- [任意のカラーの組み合わせが問題無いかを確認できるOSSのシンプルなアクセシビリティチェックツール・「Colour Contrast Checker」](http://kachibito.net/useful-resource/colour-contrast-checker)
 
 # Web
 
@@ -97,6 +102,8 @@
 - [2022年、Webデザインの新しいトレンド「クレイモーフィズム」のスタイルをさまざまな要素に適用できるCSS](https://coliss.com/articles/build-websites/operation/css/claymorphism-to-any-html-element.html)
 - [「これは広告です」老舗町工場が正直すぎるSNS広告で売り上げ3倍](https://xtrend.nikkei.com/atcl/contents/18/00562/00004/)
 - [パララックスもこれで簡単に！ HTMLやCSSを変更せずにシンプルに実装できるスクリプト -simpleParallax.js](https://coliss.com/articles/build-websites/operation/javascript/vanilla-js-library-simpleparallax.html)
+- [JavaScriptの基礎知識をGIFアニメで分かりやすく解説 -総まとめ | コリス](https://coliss.com/articles/build-websites/operation/javascript/javascript-visualized.html)
+- [アウトプットの品質を下げておくと気軽に書けるようになる - hitode909の日記](https://blog.sushi.money/entry/2020/12/10/092803)
 
 ## CSS
 
@@ -113,7 +120,7 @@
 - [CSSでfont-sizeをレスポンシブ対応にする最新テクニック！ clamp()関数で定義する便利ツール -Min-Max Calculator](https://coliss.com/articles/build-websites/operation/css/css-clamp-calculator.html)
 - [これは便利で簡単！ モダンCSSで実装された100種類のさまざまなアニメーションのボタン -100 Modern CSS Buttons](https://coliss.com/articles/build-websites/operation/css/100-modern-css-buttons.html)
 - [CSSの見過ごしがちだけど興味深い実装テクニック、ホバーでラインを引いて逆方向で元の状態に戻すエフェクト | コリス](https://coliss.com/articles/build-websites/operation/css/one-way-hover-effect.html)
-
+- [ウェブデザインの余白に規則性を持たせるためのパターン · GitHub](https://gist.github.com/yuheiy/89ba79fd0510f98613c217a7dbeb8d03)
 
 # Game
 
@@ -159,8 +166,8 @@
 -- https://github.com/googlefonts/morisawa-biz-ud-gothic/
 
 # Stream
-ｰ [「AVスプラ」参加VTuber息根とめる、新チャンネルも停止　BANに関する規約違反か](https://kai-you.net/article/85041)
-ｰｰ [AVスプラの問題から、創作物と二次創作物の関係について考える～通報祭りというキャンセル活動の問題～｜手嶋海嶺｜note](https://note.com/teshima_kairei/n/n36cc7cb98dc0)
+- [「AVスプラ」参加VTuber息根とめる、新チャンネルも停止　BANに関する規約違反か](https://kai-you.net/article/85041)
+-- [AVスプラの問題から、創作物と二次創作物の関係について考える～通報祭りというキャンセル活動の問題～｜手嶋海嶺｜note](https://note.com/teshima_kairei/n/n36cc7cb98dc0)
 - [『ヒカキン流、炎上回避法』がもはや聖人君子「LINEも裏アカも鍵アカも全て流出するし外出したら360度カメラに監視されていると思ってやましいことがないように振る舞おう」](https://togetter.com/li/1918751)
 - [【速報】APEXのレジェンド3体になれる『Vチューバー素材』が無料配布開始](https://apexlegends-leaksnews.com/vtubersozai/)
 - [YouTube、未成年の「ASMR動画」投稿NGに　ポリシー改訂で動画の非公開化相次ぐ](https://www.itmedia.co.jp/news/articles/2206/07/news127.html) 改定タイミングは2020年
