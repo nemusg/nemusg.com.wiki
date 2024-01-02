@@ -116,6 +116,8 @@
 -- https://michyo.net/amber/flair/
 - [「可愛くしてください！」「おしゃれにしてください！」それは具体的にどうすれば？クライアントからのふわっとした要望に応えるデザイン書 | コリス](https://coliss.com/articles/book-review/isbn10-4802612877.html)
 - [成果を出す人がGoogleアナリティクスで使う機能は10個だけ。アクセス解析の実態調査｜WACUL TECHNOLOGY & MARKETING LAB | 株式会社WACUL](https://wacul.co.jp/lab/google-analytics-important-10-points/)
+- [Webページ高速化に必須の知識！ブラウザがWebページをどのようにレンダリングしているか、図を用いて解説 | コリス](https://coliss.com/articles/build-websites/operation/work/how-the-browser-renders-a-web-page.html)
+- [最近のアイコンが似通ってきている問題 | デザイン会社 ビートラックス: ブログ freshtrax](https://blog.btrax.com/jp/icon-trends/)
 
 
 ## CSS
@@ -161,6 +163,7 @@
 - [「ちょっとLTやってよ」と突然言われた時に抑えたい５つのポイント - Qiita](https://qiita.com/shogotgm/items/c769cfc7d6fc2ef8f003)
 - [Webディレクターのスキルツリー - NMY](https://ninomiyateppei.com/entry/2020/12/01/090000)
 - [部下の困りごとをマネジャーが解決しすぎない方が良い - $shibayu36->blog;](https://blog.shibayu36.org/entry/2020/11/20/180000)
+- [管理職のきみと、いつか管理職になるきみと、管理職が苦手なきみへ | サイボウズ式](https://cybozushiki.cybozu.co.jp/articles/m005882.html)
 
 # Sozai
 
