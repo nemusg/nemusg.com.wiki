@@ -9,6 +9,8 @@
 - [ヤフー、全社テレワークに10月から正式移行　　:日本経済新聞](https://www.nikkei.com/article/DGXMZO64345560Y0A920C2916M00/)
 - [ドコモ口座で被害の男性「サービス停止しないのは異常」　11万円なくなり、慌てて銀行口座解約 - 毎日新聞](https://mainichi.jp/articles/20200912/k00/00m/040/260000c)
 - [「ドコモ口座」不正預金引き出し、記者会見の一問一答まとめ - ITmedia NEWS](https://www.itmedia.co.jp/news/articles/2009/10/news154.html)
+- [ニコニコ動画、ストレージをAWS・オンプレ併用から変更　データ転送コストを9割削減 - ITmedia NEWS](https://www.itmedia.co.jp/news/articles/2012/10/news091.html)
+- [「ゴノレゴ」「ペリー」「人生オワタ」まで――　「Flashと歩んだ青春」を描いたサントリーのWeb動画が泣ける - ねとらぼ](https://nlab.itmedia.co.jp/nl/articles/2012/10/news090.html)
 
 # Security
 - [ワコムのペンタブ用ドライバーがPC上で起動したすべてのアプリの名前を収集しているという報告 - GIGAZINE](https://gigazine.net/news/20200206-wacom-driver-track-application/)
@@ -53,6 +55,23 @@
 - [海外へWebコンテンツを配信する際はアクセシビリティの法律に気をつけるべし - モヒカンメモ](https://blog.pinkumohikan.com/entry/be-careful-of-accessibility-laws)
 - [「動き」のあるWebサイトを支えるCSSアニメーション技術｜yui540｜note](https://note.com/yui540/n/nff49218b2307)
 - [ヨッピー on Twitter: "昔、楽天のえらい人に「楽天の通販ページはなんであんなにゴチャゴチャしてんの？」って聞いたら「ABテストを死ぬほど繰り返しても、結局ああいうスタイルの売上が一番高い」って言われたの思い出すな。 もちろん、そういうページを好きな人が楽… https://t.co/c4lxBgtSHS"](https://twitter.com/yoppymodel/status/1227445967215120386)
+- [クリスタでも使える高品質なブラシ素材！ Photoshopの2022年新作ブラシがAdobeから無料ダウンロードできます](https://coliss.com/articles/build-websites/operation/design/adobe-photoshop-brush-winter-2020.html)
+- [2022年、Webデザインの新しいトレンド「クレイモーフィズム」のスタイルをさまざまな要素に適用できるCSS](https://coliss.com/articles/build-websites/operation/css/claymorphism-to-any-html-element.html)
+- [「これは広告です」老舗町工場が正直すぎるSNS広告で売り上げ3倍](https://xtrend.nikkei.com/atcl/contents/18/00562/00004/)
+- [パララックスもこれで簡単に！ HTMLやCSSを変更せずにシンプルに実装できるスクリプト -simpleParallax.js](https://coliss.com/articles/build-websites/operation/javascript/vanilla-js-library-simpleparallax.html)
+- [JavaScriptの基礎知識をGIFアニメで分かりやすく解説 -総まとめ | コリス](https://coliss.com/articles/build-websites/operation/javascript/javascript-visualized.html)
+- [アウトプットの品質を下げておくと気軽に書けるようになる - hitode909の日記](https://blog.sushi.money/entry/2020/12/10/092803)
+- [Googleの無料サービス「Dialogflow」を使ってノーコードでチャットボットを作ってみた | Ledge.ai](https://ledge.ai/dialogflow-try/)
+- [キーボード操作を意識したHTML/CSSコーディング](https://zenn.dev/tak_dcxi/articles/f958e96888ee47)
+- [シンプルなタブUIを実現できる「Skeletabs」](http://phpspot.org/blog/archives/2020/12/uiskeletabs.html)
+- [テキストを省略してブロックを小さくできる「Cuttr.js」](http://phpspot.org/blog/archives/2020/11/cuttrjs.html)
+- [Webデザイナーが覚えておきたい写真の基本構図 | 東京のWeb制作会社QUOITWORKS（クオートワークス）](https://quoitworks.com/blog/archives/680)
+- [Flash終了間近！ 「ふらっしゅえぁえぐぜ」でEXEに変換してずっと遊べるようにしよう【レビュー】 - 窓の杜](https://forest.watch.impress.co.jp/docs/review/1291844.html)
+-- https://michyo.net/amber/flair/
+- [「可愛くしてください！」「おしゃれにしてください！」それは具体的にどうすれば？クライアントからのふわっとした要望に応えるデザイン書 | コリス](https://coliss.com/articles/book-review/isbn10-4802612877.html)
+- [成果を出す人がGoogleアナリティクスで使う機能は10個だけ。アクセス解析の実態調査｜WACUL TECHNOLOGY & MARKETING LAB | 株式会社WACUL](https://wacul.co.jp/lab/google-analytics-important-10-points/)
+- [Webページ高速化に必須の知識！ブラウザがWebページをどのようにレンダリングしているか、図を用いて解説 | コリス](https://coliss.com/articles/build-websites/operation/work/how-the-browser-renders-a-web-page.html)
+- [最近のアイコンが似通ってきている問題 | デザイン会社 ビートラックス: ブログ freshtrax](https://blog.btrax.com/jp/icon-trends/)
 
 # Game
 - [2010年代のゲームを振り返ろう！ここ10年で最高の30本はこれだ！](https://jp.ign.com/games/41122/feature/20101030)
@@ -73,6 +92,9 @@
 - [新卒・就活中のUXデザイナーに伝えたこと](https://yasuhisa.com/could/article/job-interview/)
 - [派遣会社のマージン率（ピンハネ率）はどのくらい？大手を一覧で比較 | 派遣会社カタログ](https://haken-catalog.com/haken-margin/)
 - [UIUX デザイナーと仕事をする際にプロダクトマネージャーとして持っておきたい 8 つのマインドセット｜Fritz | Product Manager @ Mercari｜note](https://note.com/fmkpro1984/n/n9184ce8fc00e)
+- [Webディレクターのスキルツリー - NMY](https://ninomiyateppei.com/entry/2020/12/01/090000)
+- [部下の困りごとをマネジャーが解決しすぎない方が良い - $shibayu36->blog;](https://blog.shibayu36.org/entry/2020/11/20/180000)
+- [管理職のきみと、いつか管理職になるきみと、管理職が苦手なきみへ | サイボウズ式](https://cybozushiki.cybozu.co.jp/articles/m005882.html)
 
 
 # Sozai
