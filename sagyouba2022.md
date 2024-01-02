@@ -135,6 +135,7 @@
 - [「仕事欲しい人は別垢で病んでたほうが絶対得」ツイートを理由にイラストの依頼をしなかった現場を見た人の話が生々しい](https://togetter.com/li/1855823)
 - [『仕事するときに見るやつ』がとても便利で助かると話題に「助かる」「高画質にして壁紙にしたい」](https://togetter.com/li/1835236)
 - [仕様書の参考例と、こんな内容を仕様書に最低書くといいというお話｜田辺めぐみ｜note](https://note.com/tanabemg/n/na2db89a5cbda)
+- [「ちょっとLTやってよ」と突然言われた時に抑えたい５つのポイント - Qiita](https://qiita.com/shogotgm/items/c769cfc7d6fc2ef8f003)
 
 # Sozai
 
