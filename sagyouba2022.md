@@ -42,6 +42,7 @@
 - [見分けが不可能な偽サイトがGoogle検索最上位に堂々と表示されてしまう、「i」をURLに含む全てのサイトが信用できなくなる極悪手法](https://gigazine.net/news/20221101-google-dangerous/)
 - [最近よく見る「Cookie使用同意バナー」、実は無意味？　専門家が指摘するちぐはぐ対応](https://nlab.itmedia.co.jp/nl/articles/2204/19/news179.html)
 - [提供終了したアクセス解析ツールのドメインが他者の手に　不審なスクリプトが設置されている可能性も](https://www.itmedia.co.jp/news/articles/2205/18/news189.html)
+- [無料の SSL 証明書が得られる ZeroSSL を使ってみた](https://zenn.dev/mattn/articles/b2c4c92c9116b1)
 
 # Software
 
@@ -121,6 +122,7 @@
 - [これは便利で簡単！ モダンCSSで実装された100種類のさまざまなアニメーションのボタン -100 Modern CSS Buttons](https://coliss.com/articles/build-websites/operation/css/100-modern-css-buttons.html)
 - [CSSの見過ごしがちだけど興味深い実装テクニック、ホバーでラインを引いて逆方向で元の状態に戻すエフェクト | コリス](https://coliss.com/articles/build-websites/operation/css/one-way-hover-effect.html)
 - [ウェブデザインの余白に規則性を持たせるためのパターン · GitHub](https://gist.github.com/yuheiy/89ba79fd0510f98613c217a7dbeb8d03)
+- [Webデザイナーが覚えておきたい写真の基本構図 | 東京のWeb制作会社QUOITWORKS（クオートワークス）](https://quoitworks.com/blog/archives/680)
 
 # Game
 
