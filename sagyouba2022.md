@@ -26,9 +26,6 @@
 - [「ウクライナの状況は非常に厳しい」プーチンは全面侵攻をどう終わらせる？ 専門家が見通す“最悪のシナリオ” | 文春オンライン](https://bunshun.jp/articles/-/52423)
 - [5～11歳小児への新型コロナワクチン接種に対する考え方｜公益社団法人 日本小児科学会 JAPAN PEDIATRIC SOCIETY](http://www.jpeds.or.jp/modules/activity/index.php?content_id=404)
 - [漫画村が消え、漫画BANKは閉鎖。海賊版対策は進んだ。だが、状況は悪化している | 海賊版サイトの現在地 前編](https://natalie.mu/comic/column/458593)
-- [ニコニコ動画、ストレージをAWS・オンプレ併用から変更　データ転送コストを9割削減 - ITmedia NEWS](https://www.itmedia.co.jp/news/articles/2012/10/news091.html)
-- [「ゴノレゴ」「ペリー」「人生オワタ」まで――　「Flashと歩んだ青春」を描いたサントリーのWeb動画が泣ける (1/2) - ねとらぼ](https://nlab.itmedia.co.jp/nl/articles/2012/10/news090.html)
-
 
 
 # AI
@@ -101,23 +98,7 @@
 - [Googleフォントを使うと犯罪になる - Qiita](https://qiita.com/rana_kualu/items/23a844a9f9b03cb8ff28)
 -- [【重要】欧州などからご利用のお客様へ - Yahoo! JAPAN](https://privacy.yahoo.co.jp/notice/globalaccess.html)
 -- [Yahoo! JAPAN、欧州からの接続遮断へ　「法令順守の対応コスト面からサービス継続不能」](https://www.itmedia.co.jp/news/articles/2202/01/news107.html)
-- [クリスタでも使える高品質なブラシ素材！ Photoshopの2022年新作ブラシがAdobeから無料ダウンロードできます](https://coliss.com/articles/build-websites/operation/design/adobe-photoshop-brush-winter-2020.html)
-- [2022年、Webデザインの新しいトレンド「クレイモーフィズム」のスタイルをさまざまな要素に適用できるCSS](https://coliss.com/articles/build-websites/operation/css/claymorphism-to-any-html-element.html)
-- [「これは広告です」老舗町工場が正直すぎるSNS広告で売り上げ3倍](https://xtrend.nikkei.com/atcl/contents/18/00562/00004/)
-- [パララックスもこれで簡単に！ HTMLやCSSを変更せずにシンプルに実装できるスクリプト -simpleParallax.js](https://coliss.com/articles/build-websites/operation/javascript/vanilla-js-library-simpleparallax.html)
-- [JavaScriptの基礎知識をGIFアニメで分かりやすく解説 -総まとめ | コリス](https://coliss.com/articles/build-websites/operation/javascript/javascript-visualized.html)
-- [アウトプットの品質を下げておくと気軽に書けるようになる - hitode909の日記](https://blog.sushi.money/entry/2020/12/10/092803)
-- [Googleの無料サービス「Dialogflow」を使ってノーコードでチャットボットを作ってみた | Ledge.ai](https://ledge.ai/dialogflow-try/)
-- [キーボード操作を意識したHTML/CSSコーディング](https://zenn.dev/tak_dcxi/articles/f958e96888ee47)
-- [シンプルなタブUIを実現できる「Skeletabs」](http://phpspot.org/blog/archives/2020/12/uiskeletabs.html)
-- [テキストを省略してブロックを小さくできる「Cuttr.js」](http://phpspot.org/blog/archives/2020/11/cuttrjs.html)
-- [Webデザイナーが覚えておきたい写真の基本構図 | 東京のWeb制作会社QUOITWORKS（クオートワークス）](https://quoitworks.com/blog/archives/680)
-- [Flash終了間近！ 「ふらっしゅえぁえぐぜ」でEXEに変換してずっと遊べるようにしよう【レビュー】 - 窓の杜](https://forest.watch.impress.co.jp/docs/review/1291844.html)
--- https://michyo.net/amber/flair/
-- [「可愛くしてください！」「おしゃれにしてください！」それは具体的にどうすれば？クライアントからのふわっとした要望に応えるデザイン書 | コリス](https://coliss.com/articles/book-review/isbn10-4802612877.html)
-- [成果を出す人がGoogleアナリティクスで使う機能は10個だけ。アクセス解析の実態調査｜WACUL TECHNOLOGY & MARKETING LAB | 株式会社WACUL](https://wacul.co.jp/lab/google-analytics-important-10-points/)
-- [Webページ高速化に必須の知識！ブラウザがWebページをどのようにレンダリングしているか、図を用いて解説 | コリス](https://coliss.com/articles/build-websites/operation/work/how-the-browser-renders-a-web-page.html)
-- [最近のアイコンが似通ってきている問題 | デザイン会社 ビートラックス: ブログ freshtrax](https://blog.btrax.com/jp/icon-trends/)
+
 
 
 ## CSS
@@ -161,9 +142,7 @@
 - [『仕事するときに見るやつ』がとても便利で助かると話題に「助かる」「高画質にして壁紙にしたい」](https://togetter.com/li/1835236)
 - [仕様書の参考例と、こんな内容を仕様書に最低書くといいというお話｜田辺めぐみ｜note](https://note.com/tanabemg/n/na2db89a5cbda)
 - [「ちょっとLTやってよ」と突然言われた時に抑えたい５つのポイント - Qiita](https://qiita.com/shogotgm/items/c769cfc7d6fc2ef8f003)
-- [Webディレクターのスキルツリー - NMY](https://ninomiyateppei.com/entry/2020/12/01/090000)
-- [部下の困りごとをマネジャーが解決しすぎない方が良い - $shibayu36->blog;](https://blog.shibayu36.org/entry/2020/11/20/180000)
-- [管理職のきみと、いつか管理職になるきみと、管理職が苦手なきみへ | サイボウズ式](https://cybozushiki.cybozu.co.jp/articles/m005882.html)
+
 
 # Sozai
 
