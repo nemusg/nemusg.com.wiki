@@ -43,6 +43,8 @@
 - [最近よく見る「Cookie使用同意バナー」、実は無意味？　専門家が指摘するちぐはぐ対応](https://nlab.itmedia.co.jp/nl/articles/2204/19/news179.html)
 - [提供終了したアクセス解析ツールのドメインが他者の手に　不審なスクリプトが設置されている可能性も](https://www.itmedia.co.jp/news/articles/2205/18/news189.html)
 - [無料の SSL 証明書が得られる ZeroSSL を使ってみた](https://zenn.dev/mattn/articles/b2c4c92c9116b1)
+- [霞ヶ関でパスワード付きzipファイルを廃止へ　平井デジタル相 - ITmedia NEWS](https://www.itmedia.co.jp/news/articles/2011/17/news150.html)
+-- [「ZIPで送ります。パスワードはあとで送ります」は、一体なぜダメなのか - ITmedia エンタープライズ](https://www.itmedia.co.jp/enterprise/articles/2011/24/news020.html)
 
 # Software
 
@@ -105,6 +107,16 @@
 - [パララックスもこれで簡単に！ HTMLやCSSを変更せずにシンプルに実装できるスクリプト -simpleParallax.js](https://coliss.com/articles/build-websites/operation/javascript/vanilla-js-library-simpleparallax.html)
 - [JavaScriptの基礎知識をGIFアニメで分かりやすく解説 -総まとめ | コリス](https://coliss.com/articles/build-websites/operation/javascript/javascript-visualized.html)
 - [アウトプットの品質を下げておくと気軽に書けるようになる - hitode909の日記](https://blog.sushi.money/entry/2020/12/10/092803)
+- [Googleの無料サービス「Dialogflow」を使ってノーコードでチャットボットを作ってみた | Ledge.ai](https://ledge.ai/dialogflow-try/)
+- [キーボード操作を意識したHTML/CSSコーディング](https://zenn.dev/tak_dcxi/articles/f958e96888ee47)
+- [シンプルなタブUIを実現できる「Skeletabs」](http://phpspot.org/blog/archives/2020/12/uiskeletabs.html)
+- [テキストを省略してブロックを小さくできる「Cuttr.js」](http://phpspot.org/blog/archives/2020/11/cuttrjs.html)
+- [Webデザイナーが覚えておきたい写真の基本構図 | 東京のWeb制作会社QUOITWORKS（クオートワークス）](https://quoitworks.com/blog/archives/680)
+- [Flash終了間近！ 「ふらっしゅえぁえぐぜ」でEXEに変換してずっと遊べるようにしよう【レビュー】 - 窓の杜](https://forest.watch.impress.co.jp/docs/review/1291844.html)
+-- https://michyo.net/amber/flair/
+- [「可愛くしてください！」「おしゃれにしてください！」それは具体的にどうすれば？クライアントからのふわっとした要望に応えるデザイン書 | コリス](https://coliss.com/articles/book-review/isbn10-4802612877.html)
+- [成果を出す人がGoogleアナリティクスで使う機能は10個だけ。アクセス解析の実態調査｜WACUL TECHNOLOGY & MARKETING LAB | 株式会社WACUL](https://wacul.co.jp/lab/google-analytics-important-10-points/)
+
 
 ## CSS
 
@@ -122,7 +134,7 @@
 - [これは便利で簡単！ モダンCSSで実装された100種類のさまざまなアニメーションのボタン -100 Modern CSS Buttons](https://coliss.com/articles/build-websites/operation/css/100-modern-css-buttons.html)
 - [CSSの見過ごしがちだけど興味深い実装テクニック、ホバーでラインを引いて逆方向で元の状態に戻すエフェクト | コリス](https://coliss.com/articles/build-websites/operation/css/one-way-hover-effect.html)
 - [ウェブデザインの余白に規則性を持たせるためのパターン · GitHub](https://gist.github.com/yuheiy/89ba79fd0510f98613c217a7dbeb8d03)
-- [Webデザイナーが覚えておきたい写真の基本構図 | 東京のWeb制作会社QUOITWORKS（クオートワークス）](https://quoitworks.com/blog/archives/680)
+
 
 # Game
 
@@ -135,6 +147,7 @@
 - [ダルビッシュが語る、心身の不調を『フォートナイト』に救われた話──『フォートナイト』は1日の終わりにひと息つける場所。メジャー最多勝よりもビクロイで「パパすごい！」と褒められるよろこび](https://news.denfaminicogamer.jp/interview/220304b)
 - [ゲームの勝敗でかんしゃくを起こす子どもにできることは大人げない大人になること｜フィンランドワークショップomena｜note](https://note.com/workshopomena/n/n55b156b4da74)
 - [“なんでもあり”な『ドラクエ3』RTAがヤバい。「ファミコンを合計350台購入」「ホットプレートで本体の温度管理」──ついにはラスボスのゾーマを倒さずにクリアするチャートが開拓される](https://originalnews.nico/347037)
+- [やりこみゲーマーはなぜ苦行に挑み続けるのか──「普通に辛いです」それでも縛りプレイに身を捧げる理由【おやつの人インタビュー】](https://originalnews.nico/284602)
 
 # Work
 
@@ -146,6 +159,8 @@
 - [『仕事するときに見るやつ』がとても便利で助かると話題に「助かる」「高画質にして壁紙にしたい」](https://togetter.com/li/1835236)
 - [仕様書の参考例と、こんな内容を仕様書に最低書くといいというお話｜田辺めぐみ｜note](https://note.com/tanabemg/n/na2db89a5cbda)
 - [「ちょっとLTやってよ」と突然言われた時に抑えたい５つのポイント - Qiita](https://qiita.com/shogotgm/items/c769cfc7d6fc2ef8f003)
+- [Webディレクターのスキルツリー - NMY](https://ninomiyateppei.com/entry/2020/12/01/090000)
+- [部下の困りごとをマネジャーが解決しすぎない方が良い - $shibayu36->blog;](https://blog.shibayu36.org/entry/2020/11/20/180000)
 
 # Sozai
 
@@ -166,6 +181,7 @@
 -- [LINE Seed](https://seed.line.me/index_jp.html)
 - [フォントが大好物な人に朗報🎉 MORISAWA BIZ UDゴシックとUD明朝がオープンソースになったぞ！！](https://coliss.com/articles/build-websites/operation/work/googlefonts-morisawa-biz-ud-gothic-and-mincho.html)
 -- https://github.com/googlefonts/morisawa-biz-ud-gothic/
+- [各SNSやWebアプリなどのアイコンを全て1KB以下で作られた軽量SVGアイコン集・「Super Tiny Icons」](http://kachibito.net/useful-resource/super-tiny-icons)
 
 # Stream
 - [「AVスプラ」参加VTuber息根とめる、新チャンネルも停止　BANに関する規約違反か](https://kai-you.net/article/85041)
@@ -205,6 +221,10 @@
 - [お子様の安全なインターネット利用を目指して、リテラシーを育むためのプログラム等を公開](http://japan.googleblog.com/2022/02/SID2022.html)
 - [｢4割が失敗するのにメリットなし｣歯医者で絶対に受けてはいけない"ある治療"【2021下半期BEST5】 ｢歯の神経｣はできるだけ残すべき](https://president.jp/articles/-/54368)
 - [子供の服にはマスキングテープで名前を書くと、剥がせるし滲まない！介護にも応用可能なライフハック「最近の中で1番有益な情報」 - Togetter](https://togetter.com/li/1637493)
+- [知らないとヤバイ！「源泉徴収票」の大事なポイント | 知らないと大損する！　定年前後のお金の正解 | ダイヤモンド・オンライン](https://diamond.jp/articles/-/255592)
+- [子育て漫画「自由が苦手な子」で描かれた母のアドバイスが保育士も感心するほど適切。自身の体験とリンクする人達も - Togetter](https://togetter.com/li/1630482)
+- [“Amazon”での買い物トラブルを減らすGoogle Chrome拡張機能「AmazonSeller Filter」【レビュー】 - 窓の杜](https://forest.watch.impress.co.jp/docs/review/1292011.html)
+- [コロナ禍で破産申請した定番食器メーカー『Duralex』とむしろ注文が殺到した『Pyrex』の違い「50年選手だぞ」 - Togetter](https://togetter.com/li/1624384)
 
 # Bousai
 
