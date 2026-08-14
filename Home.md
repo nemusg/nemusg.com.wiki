@@ -12,3 +12,13 @@ https://note.nemusg.com/
 * 箇条書きだよ
 
 1. 連番だよ
+
+```
+&ref(./◯◯◯.png,50%);
+#ref(./◯◯◯.png,50%)
+
+&ref(specialthanks/◯◯◯◯/◯◯◯.png,50%);
+#ref(specialthanks/◯◯◯◯/◯◯◯.png,50%)
+~
+&br;
+```
